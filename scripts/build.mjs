@@ -1,5 +1,5 @@
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
-import { LANGS, T } from '../src/i18n.mjs';
+import { LANGS, T, X } from '../src/i18n.mjs';
 const data = JSON.parse(await readFile('data/models.json', 'utf8'));
 const OUT = 'public';
 await rm(OUT, { recursive: true, force: true });
@@ -13,7 +13,7 @@ const models = data.models.map((m, i) => {
   return { ...m, est, fit, isNew: now - new Date(m.created) < 30 * 864e5 };
 });
 const mslug = id => id.replace(/[^A-Za-z0-9._-]+/g, '--');
-const issue = Math.floor((now - Date.UTC(2026, 10, 1)) / (6 * 3600e3)) + 1;
+
 const SITE = 'https://siinxu.github.io/local-model-lab';
 await writeFile(`${OUT}/models.json`, JSON.stringify(data));
 
@@ -22,10 +22,10 @@ const js = await readFile('src/app.js', 'utf8');
 await mkdir(`${OUT}/assets`, { recursive: true });
 await writeFile(`${OUT}/assets/style.css`, css); await writeFile(`${OUT}/assets/app.js`, js);
 const VER = Date.now().toString(36);
-const svg = await readFile('src/hero.svg', 'utf8');
+
 
 for (const [slug, code, auto] of LANGS) {
-  const t = T[slug];
+  const t = { ...T[slug], ...X[slug] };
   const nf = new Intl.NumberFormat(code, { maximumFractionDigits: 1 });
   const cf = new Intl.NumberFormat(code, { notation: 'compact', maximumFractionDigits: 1 });
   const df = new Intl.DateTimeFormat(code, { year: 'numeric', month: 'short', day: 'numeric' });
@@ -33,7 +33,7 @@ for (const [slug, code, auto] of LANGS) {
   const fitLabel = { phone: t.fitPhone, l8: t.fit8, l16: t.fit16, big: t.fitBig };
   const cards = models.map((m, i) => `
 <article class="card" data-id="${esc(m.id)}" data-fit="${m.fit}" data-perm="${m.permissive ? 1 : 0}" data-dl="${m.downloads}" data-created="${esc(m.created)}" data-size="${m.rec.size}" data-q="${esc((m.id + ' ' + (m.arch || '') + ' ' + m.license).toLowerCase())}">
-  <div class="card-top"><span class="no">№ ${String(i + 1).padStart(3, '0')}</span>${m.isNew ? `<span class="tag new">${esc(t.newB)}</span>` : ''}${m.vision ? `<span class="tag">${esc(t.vision)}</span>` : ''}</div>
+  <div class="card-top"><span class="no">#${String(i + 1).padStart(3, '0')}</span>${m.isNew ? `<span class="tag new">${esc(t.newB)}</span>` : ''}${m.vision ? `<span class="tag">${esc(t.vision)}</span>` : ''}</div>
   <h3 class="name"><a class="stretch" href="m/${mslug(m.id)}/" aria-haspopup="dialog">${esc(m.name)}</a></h3>
   <p class="author">${esc(m.author)}${m.arch ? ` · <span class="mono">${esc(m.arch)}</span>` : ''}</p>
   <dl class="specs">
@@ -42,6 +42,7 @@ for (const [slug, code, auto] of LANGS) {
     <div><dt>${esc(t.file)}</dt><dd>${nf.format(GB(m.rec.size))} GB</dd></div>
     <div><dt>${esc(t.ram)}</dt><dd>≈ ${nf.format(m.est)} GB</dd></div>
   </dl>
+  <div class="bar" role="img" aria-label="${esc(t.mem)}: ≈ ${nf.format(m.est)} GB"><span style="width:${Math.min(100, m.est / 16 * 100).toFixed(1)}%"></span><i style="left:25%"></i><i style="left:50%"></i></div>
   <div class="card-foot"><span class="fit fit-${m.fit}">${esc(fitLabel[m.fit])}</span><span class="lic">${esc(m.license)}</span></div>
   <p class="meta">${esc(t.created)} ${esc(df.format(new Date(m.created)))} · ${esc(cf.format(m.downloads))} ${esc(t.downloads)}</p>
 </article>`).join('');
@@ -53,14 +54,14 @@ for (const [slug, code, auto] of LANGS) {
 <html lang="${code}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${SITE}/${canon}">${LANGS.map(([s, c]) => `<link rel="alternate" hreflang="${c}" href="${SITE}/${canon.replace(/^[^/]+/, s)}">`).join('')}
-<meta name="theme-color" content="#f1eadb" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0c0c0b" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='3' width='18' height='26' rx='3' fill='none' stroke='%231d1a16' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23b4532a'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0a1a13">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='3' width='18' height='26' rx='3' fill='none' stroke='%23c6ff3d' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23c6ff3d'/%3E%3C/svg%3E">
 <script>try{var th=localStorage.getItem('lml-theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
 <link rel="stylesheet" href="${up}../assets/style.css?v=${VER}"><script defer src="https://stats.incidental.site/events.js" data-site="local"></script></head>
 <body class="${isCJK ? 'cjk' : ''}">
 <a class="skip" href="#main">${esc(t.all)}</a>
 <header class="top"><div class="wrap top-in">
-  <a class="brand" href="${up || './'}"><span class="brand-mark" aria-hidden="true"></span>${esc(t.brand)}</a>
+  <a class="brand" href="${up || './'}"><span class="brand-mark" aria-hidden="true">&gt;_</span>${esc(t.brand)}</a>
   <div class="top-tools">
     <details class="langs"><summary aria-label="${esc(t.lang)}">${esc(auto)}</summary><nav>${langLinksAt(up, canon)}</nav></details>
     <button class="theme" type="button" aria-label="Light / dark">◐</button>
@@ -99,15 +100,24 @@ for (const [slug, code, auto] of LANGS) {
 <main id="main">
 <section class="hero wrap">
   <div class="hero-text">
-    <p class="kicker">${esc(t.kicker.replace('{n}', issue))}</p>
+    <p class="prompt"><span class="ps">lml@local:~$</span> scan --params "&lt;=9.5B" --license explicit<span class="cur" aria-hidden="true"></span></p>
     <h1>${esc(t.h1)}</h1>
     <p class="lede">${esc(t.lede)}</p>
-    <p class="stamp">${esc(t.last)}: <time datetime="${data.generated}">${esc(dtf.format(new Date(data.generated)))} UTC</time> · <span class="mono">huggingface.co/api</span></p>
   </div>
-  <div class="hero-art" aria-hidden="true">${svg}</div>
+  <aside class="status" aria-label="${esc(t.st)}">
+    <p class="status-h">// ${esc(t.st)} <span class="led" aria-hidden="true"></span></p>
+    <dl>
+      <div><dt>${esc(t.stModels)}</dt><dd>${models.length}</dd></div>
+      <div><dt>${esc(t.stPhone)}</dt><dd>${models.filter(m => m.fit === 'phone').length}</dd></div>
+      <div><dt>${esc(t.stPerm)}</dt><dd>${models.filter(m => m.permissive).length}</dd></div>
+      <div><dt>${esc(t.stSched)}</dt><dd>${esc(t.hourly)}</dd></div>
+      <div><dt>${esc(t.stSrc)}</dt><dd><a href="https://huggingface.co/models?library=gguf" target="_blank" rel="noopener">huggingface.co/api</a></dd></div>
+      <div class="upd"><dt>${esc(t.last)}</dt><dd><time class="rel" datetime="${data.generated}" title="${esc(dtf.format(new Date(data.generated)))} UTC">${esc(dtf.format(new Date(data.generated)))} UTC</time></dd></div>
+    </dl>
+  </aside>
 </section>
 <section class="controls wrap" aria-label="Filter">
-  <input id="q" type="search" placeholder="${esc(t.search)}" aria-label="${esc(t.search)}">
+  <label class="search"><input id="q" type="search" placeholder="${esc(t.search)}" aria-label="${esc(t.search)}"></label>
   <div class="chips" role="group" id="dev">
     <button type="button" data-v="all" aria-pressed="true">${esc(t.devAll)}</button>
     <button type="button" data-v="phone" aria-pressed="false">${esc(t.devPhone)}</button>
@@ -126,7 +136,7 @@ for (const [slug, code, auto] of LANGS) {
 </main>
 ` + foot('', `${slug}/`) + `
 <div class="modal" id="modal" hidden><div class="backdrop" data-close></div><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="m-title" tabindex="-1"><button class="x" type="button" data-close aria-label="${esc(t.close)}">×</button><div id="m-body"></div></div></div>
-<script>window.LML=${JSON.stringify({ copied: t.copied, copy: t.copy, count: t.count })};</script>
+<script>window.LML=${JSON.stringify({ copied: t.copied, copy: t.copy, count: t.count, code })};</script>
 <script src="../assets/app.js?v=${VER}"></script>
 </body></html>`;
   await mkdir(`${OUT}/${slug}`, { recursive: true });

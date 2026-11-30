@@ -1,0 +1,31 @@
+name: Keepalive (prevent 60-day schedule auto-disable)
+on:
+  schedule:
+    - cron: '23 4 * * 1'   # weekly, Monday 04:23 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Re-enable scheduled workflows (no-op if already enabled)
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          for wf in build.yml keepalive.yml; do
+            gh api -X PUT "repos/${{ github.repository }}/actions/workflows/$wf/enable" || true
+          done
+      - name: Keepalive commit if last commit is older than 45 days
+        run: |
+          last=$(git log -1 --format=%ct); now=$(date +%s)
+          if [ $(( (now - last) / 86400 )) -ge 45 ]; then
+            git config user.name "local-model-lab-bot"
+            git config user.email "actions@users.noreply.github.com"
+            date -u +%FT%TZ > .keepalive
+            git add .keepalive && git commit -m "chore: keepalive" && git push
+          else
+            echo "Recent activity found; no keepalive commit needed."
+          fi

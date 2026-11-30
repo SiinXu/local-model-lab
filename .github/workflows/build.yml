@@ -1,7 +1,7 @@
 name: Refresh data & deploy
 on:
   schedule:
-    - cron: '17 */6 * * *'   # every 6 hours (UTC)
+    - cron: '7 * * * *'   # hourly at :07 UTC
   workflow_dispatch:
   push:
     branches: [main]
@@ -13,19 +13,37 @@ concurrency: { group: pages, cancel-in-progress: false }
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      fetch: ${{ steps.fetch.outputs.status }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - name: Fetch models from Hugging Face Hub API
-        run: node scripts/fetch.mjs || echo "fetch failed, keeping previous data/models.json"
-      - name: Commit refreshed data
+      - name: Fetch models from Hugging Face Hub API (3 attempts, keep last good data on failure)
+        id: fetch
+        run: |
+          for i in 1 2 3; do
+            if node scripts/fetch.mjs; then echo "status=ok" >> "$GITHUB_OUTPUT"; exit 0; fi
+            echo "::warning::fetch attempt $i failed"; sleep $((i*30))
+          done
+          git checkout -- data/models.json || true
+          echo "status=failed" >> "$GITHUB_OUTPUT"
+          echo "::error::All fetch attempts failed; deploying last good data/models.json"
+          echo "Fetch failed at $(date -u +%FT%TZ); site rebuilt from last good data." >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit data only when the model list changed
+        if: steps.fetch.outputs.status == 'ok'
         run: |
           git config user.name "local-model-lab-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/models.json
-          git diff --cached --quiet || (git commit -m "data: refresh $(date -u +%FT%TZ)" && git push)
-      - run: node scripts/build.mjs
+          if git diff --quiet -I '"generated"' -- data/models.json; then
+            echo "No content change (timestamp only); not committing."
+          else
+            git add data/models.json
+            git commit -m "data: refresh $(date -u +%FT%TZ)"
+            git pull --rebase -q && git push
+          fi
+      - run: node scripts/build.mjs && python3 scripts/check-i18n.py
       - uses: actions/upload-pages-artifact@v3
         with: { path: public }
   deploy:
@@ -35,3 +53,11 @@ jobs:
     steps:
       - id: d
         uses: actions/deploy-pages@v4
+  notify-on-fetch-failure:
+    needs: [build, deploy]
+    if: needs.build.outputs.fetch == 'failed'
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::Hugging Face fetch failed in all attempts. The site is still online with the last good data. GitHub emails the repo owner about this failed run."
+          exit 1

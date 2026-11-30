@@ -52,7 +52,7 @@
 | ⚖️ **Compare** | Put 2–3 models side by side (params, quant, memory, benchmarks, license). The selection lives in the URL, so it is shareable. |
 | 🧪 **Try it in your browser** | Runs SmolLM2-135M / 360M Instruct locally with transformers.js on WebGPU (WASM fallback), loaded only after you click and after a download-size warning. |
 | 📋 **Install snippets** | Copy-ready Ollama and llama.cpp commands for macOS, Windows and Linux on every model page. |
-| 🌍 **10 languages** | 简体中文, 繁體中文, English, 日本語, 한국어, Español, Français, Deutsch, Português, Русский. A CI check blocks Chinese text on non-Chinese pages. |
+| 🌍 **10 languages** | Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish, French, German, Portuguese, Russian. A CI check blocks Chinese text on non-Chinese pages. |
 
 Each card shows the parameter count as a large numeral whose colour runs from gold (tiny) to red (≈ 9B), the org avatar from the Hugging Face API, quantization, file size, an estimated memory bar against your budget, and the benchmark average only when one exists.
 

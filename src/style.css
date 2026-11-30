@@ -241,3 +241,4 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,
 @media (max-width:760px){body.cjk .mega,.mega{max-width:none}.mc-foot span:nth-child(2){margin-right:auto}.mc .mc-num{font-size:34px}.mc .cmp-btn{width:36px;height:36px}}
 @media (max-width:400px){.grid{grid-template-columns:1fr 1fr}}
 @media (max-width:340px){.grid{grid-template-columns:1fr}}
+.pod-param,.pod.p1 .pod-param{font-size:34px;letter-spacing:-.04em;opacity:.8;top:18px}

@@ -18,7 +18,7 @@ var BY={};M.forEach(function(m){BY[m.s]=m});
 var PRE={phone:[6,8,12,16],laptop:[8,16,32],mac:[8,16,24,36,64]};
 var st={kind:'laptop',ram:16,auto:true,uc:'all',rank:'score'};
 var dm=navigator.deviceMemory,mob=/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent),mac=/Macintosh/.test(navigator.userAgent);
-var detectEl=d.getElementById('detect'),gpu=!!navigator.gpu;
+var detectEl=d.getElementById('detect'),gpu=false;
 function setDetect(){var s=dm?T.detected.replace('{n}',dm):T.noDetect;detectEl.textContent=s+' · '+(gpu?T.webgpuY:T.webgpuN)}
 if(st.auto){st.kind=mob?'phone':mac?'mac':'laptop';st.ram=dm?Math.max(dm,mob?8:dm):(mob?8:16)}
 function budget(){var r=st.ram;return st.kind==='phone'?r*.5:st.kind==='mac'?r*.7:Math.max(1,r-3)}
@@ -93,4 +93,5 @@ drun.addEventListener('click',function(){if(!gen||busy||!din.value.trim())return
  var streamer=new gen.tf.TextStreamer(gen.g.tokenizer,{skip_prompt:true,skip_special_tokens:true,callback_function:function(x){n++;dout.textContent+=x}});
  gen.g([{role:'user',content:din.value.trim()}],{max_new_tokens:200,do_sample:false,streamer:streamer}).then(function(){var s=(performance.now()-st0)/1e3;dst.textContent=T.demoReady+' · ~'+nf.format(n/s)+' tok/s ('+(gpu?'WebGPU':'WASM')+', '+esc(T.demoModel)+')';busy=false;drun.disabled=false;ev('demo_generate',{})}).catch(function(err){busy=false;drun.disabled=false;dout.textContent=String(err&&err.message||err).slice(0,200)})});
 drawWarn();all();saveCmp();fromHash();
+if(navigator.gpu&&navigator.gpu.requestAdapter){navigator.gpu.requestAdapter().then(function(a){gpu=!!a;setDetect();drawWarn()}).catch(function(){})}
 })();

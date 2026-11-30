@@ -9,7 +9,7 @@ await rm(OUT, { recursive: true, force: true });
 await mkdir(`${OUT}/assets`, { recursive: true });
 const css = await readFile('src/style.css', 'utf8'), js = await readFile('src/app.js', 'utf8');
 await writeFile(`${OUT}/assets/style.css`, css); await writeFile(`${OUT}/assets/app.js`, js);
-await copyFile('src/img/hero.webp', `${OUT}/assets/hero.webp`); await copyFile('src/img/hero-sm.webp', `${OUT}/assets/hero-sm.webp`);
+await copyFile('src/img/hero.webp', `${OUT}/assets/hero.webp`); await writeFile(`${OUT}/assets/fx.js`, await readFile('src/fx.js', 'utf8'));
 const VER = Date.now().toString(36);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const GB = b => b / 1e9, now = Date.now();
@@ -51,10 +51,10 @@ for (const [slug, code, auto] of LANGS) {
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
 <meta name="robots" content="index,follow,noai,noimageai">
 <link rel="canonical" href="${SITE}/${canon}">${LANGS.map(([s, c]) => `<link rel="alternate" hreflang="${c}" href="${SITE}/${canon.replace(/^[^/]+/, s)}">`).join('')}
-<meta name="theme-color" content="#0f0e0d"><meta property="og:image" content="${SITE}/assets/hero.webp">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231a1816'/%3E%3Crect x='9' y='9' width='14' height='14' rx='3' fill='%23e8a557'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#060505"><meta property="og:image" content="${SITE}/assets/hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23060505'/%3E%3Crect x='9' y='9' width='14' height='14' rx='3' fill='%23ff4d1f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,600;0,800;0,900;1,800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;600&display=swap">
 <script>try{var th=localStorage.getItem('lml-theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
 <link rel="stylesheet" href="${up}../assets/style.css?v=${VER}"><script defer src="https://stats.incidental.site/events.js" data-site="local"></script></head>
 <body class="${isCJK ? 'cjk' : ''} ${slug}">
@@ -102,23 +102,27 @@ for (const [slug, code, auto] of LANGS) {
   const newest = [...models].sort((a, b) => b.created < a.created ? -1 : 1)[0];
   const html = head(t.title, t.lede, `${slug}/`, 0, true) + `
 <main id="main">
-<section class="hero">
-  <picture class="hero-img" aria-hidden="true"><source media="(max-width:700px)" srcset="../assets/hero-sm.webp"><img src="../assets/hero.webp" alt="" width="1280" height="720" fetchpriority="high"></picture>
-  <div class="hero-grain" aria-hidden="true"></div>
+<section class="hero" id="hero">
+  <canvas id="heat" aria-hidden="true"></canvas>
+  <div class="hero-fallback" aria-hidden="true"></div>
+  <div class="hero-vig" aria-hidden="true"></div>
   <div class="wrap hero-in">
-    <p class="prompt"><span class="ps">lml@local</span><span class="pd">:~$</span> scan --params "&lt;=9.5B" --license explicit<span class="cur" aria-hidden="true"></span></p>
-    <h1>${esc(t.h1)}</h1>
+    <p class="prompt"><span class="dot"></span><span class="ps">lml@local</span><span class="pd">:~$</span> scan --params "&lt;=9.5B" --license explicit<span class="cur" aria-hidden="true"></span></p>
+    <h1 class="mega"><span class="ln"><span>${esc(t.h1)}</span></span></h1>
     <p class="lede">${esc(t.lede)}</p>
-    <div class="hero-cta"><a class="btn primary" href="#run">${esc(t.wir)} →</a><a class="btn ghost" href="#rank">${esc(t.viewRank)}</a></div>
+    <div class="hero-cta"><a class="btn primary magnet" href="#run"><span>${esc(t.wir)}</span><i aria-hidden="true">→</i></a><a class="btn glass magnet" href="#rank"><span>${esc(t.viewRank)}</span></a></div>
   </div>
+  <div class="hero-live glass" aria-hidden="true"><i class="led"></i><span><time class="rel" datetime="${data.generated}">${esc(dtf.format(new Date(data.generated)))}</time></span><b>${models.length}</b></div>
+  <a class="scrollcue" href="#stats" aria-label="${esc(t.st)}"><span></span></a>
 </section>
-<section class="band wrap" aria-label="${esc(t.st)}">
-  <div class="stat big"><span class="k">${esc(t.stModels)}</span><b>${models.length}</b><span class="s">${esc(t.stSrc)}: huggingface.co/api</span></div>
-  <div class="stat"><span class="k">${esc(t.stPhone)}</span><b>${models.filter(m => m.fit === 'phone').length}</b></div>
-  <div class="stat"><span class="k">${esc(t.benchT)}</span><b>${nb}</b><span class="s">Open LLM Leaderboard</span></div>
-  <div class="stat"><span class="k">${esc(t.stPerm)}</span><b>${models.filter(m => m.permissive).length}</b></div>
-  <div class="stat live"><span class="k"><i class="led"></i>${esc(t.last)}</span><b><time class="rel" datetime="${data.generated}" title="${esc(dtf.format(new Date(data.generated)))} UTC">${esc(dtf.format(new Date(data.generated)))}</time></b><span class="s">${esc(t.stSched)}: ${esc(t.hourly)} · ${esc(newest.name)}</span></div>
+<section class="band wrap" id="stats" aria-label="${esc(t.st)}">
+  <div class="stat big"><span class="k">${esc(t.stModels)}</span><b data-count="${models.length}">${models.length}</b><span class="s">${esc(t.stSrc)}: huggingface.co/api</span></div>
+  <div class="stat"><span class="k">${esc(t.stPhone)}</span><b data-count="${models.filter(m => m.fit === 'phone').length}">${models.filter(m => m.fit === 'phone').length}</b></div>
+  <div class="stat"><span class="k">${esc(t.benchT)}</span><b data-count="${nb}">${nb}</b><span class="s">Open LLM Leaderboard</span></div>
+  <div class="stat"><span class="k">${esc(t.stPerm)}</span><b data-count="${models.filter(m => m.permissive).length}">${models.filter(m => m.permissive).length}</b></div>
+  <div class="stat live"><span class="k"><i class="led"></i>${esc(t.last)}</span><b><time class="rel" datetime="${data.generated}" title="${esc(dtf.format(new Date(data.generated)))} UTC">${esc(dtf.format(new Date(data.generated)))}</time></b><span class="s">${esc(t.stSched)}: ${esc(t.hourly)}</span></div>
 </section>
+<div class="marquee" aria-hidden="true"><div class="track">${(() => { const items = [...models].sort((a, b) => b.created < a.created ? -1 : 1).slice(0, 14).map(m => `<span class="mq"><em>${esc(t.newB)}</em>${esc(m.name)}<small>${nf.format(m.params / 1e9)}B · ${nf.format(m.est)} GB</small></span>`).join('<i>✦</i>'); return items + '<i>✦</i>' + items + '<i>✦</i>'; })()}</div></div>
 <section id="run" class="panel wrap reveal">
   <div class="panel-h"><p class="eyebrow">01</p><h2>${esc(t.wir)}</h2><p class="sub" id="detect"></p></div>
   <div class="wir">
@@ -126,13 +130,13 @@ for (const [slug, code, auto] of LANGS) {
       <button type="button" data-k="auto" aria-pressed="true">${esc(t.auto)}</button><button type="button" data-k="phone" aria-pressed="false">${esc(t.phone)}</button><button type="button" data-k="laptop" aria-pressed="false">${esc(t.laptop)}</button><button type="button" data-k="mac" aria-pressed="false">${esc(t.mac)}</button>
     </div>
     <div class="ramrow"><label for="ram">${esc(t.customRam)}</label><input id="ram" type="range" min="2" max="128" step="1" value="16"><output id="ramv">16 GB</output><div class="presets" id="presets"></div></div>
-    <div class="meter"><div class="meter-bar"><span id="budgetbar"></span></div><p id="budget" class="budget"></p></div>
+    <div class="meter"><svg class="gauge" viewBox="0 0 220 130" aria-hidden="true"><defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#ffd166"/><stop offset=".55" stop-color="#ff8a1f"/><stop offset="1" stop-color="#ff3b1f"/></linearGradient></defs><path class="g-bg" d="M20 120 A90 90 0 0 1 200 120" pathLength="100"/><path id="gaugearc" class="g-fg" d="M20 120 A90 90 0 0 1 200 120" pathLength="100" stroke-dasharray="0 100"/></svg><div class="gauge-v"><b id="gaugenum">0</b><span>GB</span></div><span id="budgetbar" hidden></span><p id="budget" class="budget"></p></div>
     <div class="tally" id="tally"></div>
   </div>
   <p class="note">${esc(t.heur)}</p>
 </section>
 <section id="picks" class="wrap reveal">
-  <div class="sec-h"><p class="eyebrow">02</p><h2>${esc(t.picks)}</h2></div>
+  <div class="sec-h"><p class="eyebrow">02</p><h2>${esc(t.picks.split(/[（(]/)[0].trim())}</h2><p class="sub">${esc((t.picks.match(/[（(](.*)[）)]/) || [, ""])[1])}</p></div>
   <div class="seg uc" role="group" aria-label="${esc(t.useCase)}" id="uc">${['all', 'chat', 'code', 'vision', 'multi', 'tiny'].map((u, i) => `<button type="button" data-u="${u}" aria-pressed="${i === 0}">${esc(t['uc_' + u])}</button>`).join('')}</div>
   <div class="bento" id="bento"></div>
   <p class="note">${esc(t.ucNote)}</p>
@@ -140,7 +144,7 @@ for (const [slug, code, auto] of LANGS) {
 <section id="rank" class="wrap reveal">
   <div class="sec-h"><p class="eyebrow">03</p><h2>${esc(t.viewRank)}</h2><p class="sub">${esc(t.benchCov.replace('{n}', nb))}</p></div>
   <div class="seg" role="group" aria-label="${esc(t.rankBy)}" id="rankby"><button type="button" data-r="score" aria-pressed="true">${esc(t.colScore)}</button><button type="button" data-r="pergb" aria-pressed="false">${esc(t.colPerGB)}</button><button type="button" data-r="dl" aria-pressed="false">${esc(t.downloads)}</button><button type="button" data-r="lk" aria-pressed="false">${esc(t.likes)}</button></div>
-  <ol class="rank" id="ranklist"></ol>
+  <div class="podium" id="podium"></div><ol class="rank" id="ranklist"></ol>
   <p class="note">${esc(t.benchSrc.replace('{d}', S.lbDate))} <a href="https://huggingface.co/datasets/open-llm-leaderboard/contents" target="_blank" rel="noopener">huggingface.co/datasets/open-llm-leaderboard/contents ↗</a></p>
 </section>
 <section id="catalog" class="wrap reveal">
@@ -168,7 +172,7 @@ for (const [slug, code, auto] of LANGS) {
 ` + foot('', `${slug}/`) + `
 <div class="modal" id="modal" hidden><div class="backdrop" data-close></div><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="m-title" tabindex="-1"><button class="x" type="button" data-close aria-label="${esc(t.close)}">×</button><div id="m-body"></div></div></div>
 <script>window.LML=${JSON.stringify({ t: S, m: C }).replace(/</g, '\\u003c')};</script>
-<script src="../assets/app.js?v=${VER}"></script>
+<script src="../assets/app.js?v=${VER}"></script><script src="../assets/fx.js?v=${VER}" defer></script>
 </body></html>`;
   await mkdir(`${OUT}/${slug}`, { recursive: true });
   await writeFile(`${OUT}/${slug}/index.html`, html);

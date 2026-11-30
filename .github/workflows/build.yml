@@ -31,15 +31,18 @@ jobs:
           echo "status=failed" >> "$GITHUB_OUTPUT"
           echo "::error::All fetch attempts failed; deploying last good data/models.json"
           echo "Fetch failed at $(date -u +%FT%TZ); site rebuilt from last good data." >> "$GITHUB_STEP_SUMMARY"
+      - name: Benchmarks (Open LLM Leaderboard, archived; cached 7 days, keeps cache on failure)
+        run: node scripts/bench.mjs || echo "::warning::leaderboard fetch failed, keeping cache"
       - name: Commit data only when the model list changed
         if: steps.fetch.outputs.status == 'ok'
         run: |
           git config user.name "local-model-lab-bot"
           git config user.email "actions@users.noreply.github.com"
-          if git diff --quiet -I '"generated"' -- data/models.json; then
+          git add data/leaderboard.json 2>/dev/null || true
+          if git diff --quiet -I '"generated"' -- data/models.json && git diff --cached --quiet; then
             echo "No content change (timestamp only); not committing."
           else
-            git add data/models.json
+            git add data/models.json data/leaderboard.json
             git commit -m "data: refresh $(date -u +%FT%TZ)"
             git pull --rebase -q && git push
           fi

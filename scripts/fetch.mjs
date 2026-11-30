@@ -87,13 +87,19 @@ async function worker() {
       params: c.params, arch: g.architecture || null, ctx: g.context_length || null,
       license: c.lic, licenseLink: c.licLink, permissive: c.permissive, base: c.base,
       downloads: c.m.downloads || 0, likes: c.m.likes || 0, created: c.m.createdAt, modified: c.m.lastModified,
-      vision: hasVision, rec: { q: rec.q, file: rec.file, size: rec.size },
+      vision: hasVision, langs: Array.isArray(c.m.cardData?.language) ? c.m.cardData.language.length : (c.m.cardData?.language ? 1 : 0), code: /cod(er|e-|ing)|starcoder|devstral/i.test(c.m.id), rec: { q: rec.q, file: rec.file, size: rec.size },
       quants: quants.map(x => ({ q: x.q, size: x.size })),
     });
   }
 }
 await Promise.all(Array.from({ length: 8 }, worker));
 out.sort((a,b)=> (b.downloads) - (a.downloads));
+// author avatars from the public HF API (org first, then user)
+const authors = [...new Set(out.map(m => m.author))]; const av = {};
+let ai = 0; await Promise.all(Array.from({ length: 8 }, async () => { while (ai < authors.length) { const a = authors[ai++];
+  const o = await j(`https://huggingface.co/api/organizations/${a}/avatar`) || await j(`https://huggingface.co/api/users/${a}/avatar`);
+  if (o && /^https:\/\/cdn-avatars\.huggingface\.co\//.test(o.avatarUrl || '')) av[a] = o.avatarUrl; } }));
+for (const m of out) m.avatar = av[m.author] || null;
 if (out.length < 20) { console.error('too few models, aborting to keep previous data', out.length); process.exit(1); }
 await mkdir('data', { recursive: true });
 await writeFile('data/models.json', JSON.stringify({ generated: new Date().toISOString(), source: 'https://huggingface.co/api/models', count: out.length, models: out }, null, 1));

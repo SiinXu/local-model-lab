@@ -116,7 +116,7 @@ for (const [slug, code, auto] of LANGS) {
   </div>
   <div class="selects">
     <select id="lic" aria-label="${esc(t.license)}"><option value="all">${esc(t.licAll)}</option><option value="perm">${esc(t.licPerm)}</option></select>
-    <select id="sort" aria-label="Sort"><option value="new">${esc(t.sortNew)}</option><option value="dl">${esc(t.sortDl)}</option><option value="small">${esc(t.sortSmall)}</option></select>
+    <select id="sort" aria-label="Sort"><option value="dl">${esc(t.sortDl)}</option><option value="new">${esc(t.sortNew)}</option><option value="small">${esc(t.sortSmall)}</option></select>
   </div>
   <p class="count" id="count" aria-live="polite"></p>
 </section>

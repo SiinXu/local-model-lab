@@ -38,7 +38,7 @@ const OS = m => [
 const BK = [['ifeval', 'IFEval'], ['bbh', 'BBH'], ['math', 'MATH Lvl 5'], ['gpqa', 'GPQA'], ['musr', 'MuSR'], ['mmlupro', 'MMLU-PRO']];
 
 for (const [slug, code, auto] of LANGS) {
-  const t = { ...T[slug], ...X[slug], ...Y[slug] };
+  const t = { ...T[slug], ...X[slug], ...Y[slug] }; t.detected = t.detected.replace(/\s*[（(][^）)]*[）)]/, '');
   const nf = new Intl.NumberFormat(code, { maximumFractionDigits: 1 });
   const cf = new Intl.NumberFormat(code, { notation: 'compact', maximumFractionDigits: 1 });
   const df = new Intl.DateTimeFormat(code, { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });

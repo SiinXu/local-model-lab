@@ -11,7 +11,7 @@ if(cv){var gl=null;try{gl=cv.getContext('webgl',{antialias:false,alpha:false,pow
  'float fb(vec2 p){float v=0.,a=.5;for(int i=0;i<4;i++){v+=a*n(p);p*=2.03;a*=.5;}return v;}',
  'vec3 ramp(float x){x=clamp(x,0.,1.);vec3 c=mix(vec3(.012,.008,.008),vec3(.30,.03,.015),smoothstep(.05,.38,x));c=mix(c,vec3(1.,.22,.06),smoothstep(.34,.62,x));c=mix(c,vec3(1.,.58,.10),smoothstep(.58,.82,x));c=mix(c,vec3(1.,.92,.62),smoothstep(.82,1.,x));return c;}',
  'void main(){vec2 uv=gl_FragCoord.xy/R;vec2 p=uv-.5;p.x*=R.x/R.y;',
- 'float tilt=.55;float z=1.+(p.y+.35)*tilt;float mob=step(R.x,R.y);vec2 q=vec2(p.x-.38*(1.-mob),p.y+.02-.32*mob+S*.25)/z;', /* perspective plane */
+ 'float tilt=.55;float z=1.+(p.y+.35)*tilt;float mob=step(R.x,R.y);vec2 q=vec2(p.x-.52*(1.-mob),p.y+.02-.32*mob+S*.25)/z;', /* perspective plane */
  'q=mat2(.94,-.34,.34,.94)*q;',
  'vec2 g=q*vec2(22.,22.);vec2 cell=floor(g),f=fract(g)-.5;',
  'float t=T*.18;float heat=pow(fb(cell*.09+vec2(t,-t*.6)),1.6)*1.25;',
@@ -24,7 +24,7 @@ if(cv){var gl=null;try{gl=cv.getContext('webgl',{antialias:false,alpha:false,pow
  'vec3 col=ramp(heat)*(box*.85+core*.25);',
  'col+=ramp(heat*.9)*.28*(1.-box);', /* glow between cells */
  'col+=vec3(1.,.3,.08)*.22*exp(-length(p-vec2(.4,0.))*2.4);',
- 'col*=smoothstep(1.3,.2,length((p-vec2(.25,0.))*vec2(.8,1.1)));',
+ 'col*=smoothstep(1.3,.2,length((p-vec2(.25,0.))*vec2(.8,1.1)));col*=mix(1.,smoothstep(-.15,.45,p.x),.85*(1.-mob));',
  'col*=1.+.04*(h(gl_FragCoord.xy+T)-.5);',
  'gl_FragColor=vec4(col,1.);}'].join('\n');
  function sh(t,src){var o=gl.createShader(t);gl.shaderSource(o,src);gl.compileShader(o);return o}

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:18:19.072Z",
+ "generated": "2026-11-30T06:28:19.188Z",
  "source": "https://huggingface.co/api/models",
  "count": 120,
  "models": [
@@ -4994,7 +4994,7 @@
    "permissive": true,
    "base": null,
    "downloads": 73917,
-   "likes": 53,
+   "likes": 54,
    "created": "2024-05-22T18:52:35.000Z",
    "modified": "2024-05-22T19:09:41.000Z",
    "vision": false,
@@ -5357,7 +5357,7 @@
    "permissive": false,
    "base": "LiquidAI/d1-2B",
    "downloads": 48587,
-   "likes": 55,
+   "likes": 56,
    "created": "2026-10-27T19:03:14.000Z",
    "modified": "2026-11-04T18:33:23.000Z",
    "vision": true,

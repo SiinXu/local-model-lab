@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T03:26:45.145Z",
+ "generated": "2026-11-30T03:33:05.870Z",
  "source": "https://huggingface.co/api/models",
  "count": 120,
  "models": [
@@ -8036,118 +8036,6 @@
    ]
   },
   {
-   "id": "bartowski/occ-ai_OCC-4B-GGUF",
-   "author": "bartowski",
-   "name": "occ-ai_OCC-4B",
-   "params": 4326350848,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": "https://huggingface.co/occ-ai/OCC-4B/blob/main/LICENSE",
-   "permissive": true,
-   "base": "occ-ai/OCC-4B",
-   "downloads": 0,
-   "likes": 0,
-   "created": "2026-11-29T08:17:24.000Z",
-   "modified": "2026-11-29T08:24:30.000Z",
-   "vision": true,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "occ-ai_OCC-4B-Q4_K_M.gguf",
-    "size": 2804466944
-   },
-   "quants": [
-    {
-     "q": "IQ2_M",
-     "size": 1653828864
-    },
-    {
-     "q": "Q2_K",
-     "size": 1802769664
-    },
-    {
-     "q": "IQ3_XXS",
-     "size": 1975579904
-    },
-    {
-     "q": "Q3_K_S",
-     "size": 2035463424
-    },
-    {
-     "q": "IQ3_XS",
-     "size": 2050209024
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 2146956544
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 2244564224
-    },
-    {
-     "q": "IQ3_M",
-     "size": 2334717184
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 2501649664
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 2617279744
-    },
-    {
-     "q": "Q4_0",
-     "size": 2702220544
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 2786465024
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 2804466944
-    },
-    {
-     "q": "Q4_1",
-     "size": 2906283264
-    },
-    {
-     "q": "Q4_K_L",
-     "size": 2982233344
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 3154746624
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 3357007104
-    },
-    {
-     "q": "Q6_K_S",
-     "size": 3611737344
-    },
-    {
-     "q": "Q6_K",
-     "size": 3757759744
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 3920289024
-    },
-    {
-     "q": "Q8_0",
-     "size": 4610577664
-    },
-    {
-     "q": "BF16",
-     "size": 8665617408
-    }
-   ]
-  },
-  {
    "id": "bartowski/fabriciocarraro_LFM3-1.7B-BR-GGUF",
    "author": "bartowski",
    "name": "fabriciocarraro_LFM3-1.7B-BR",
@@ -8256,6 +8144,118 @@
     {
      "q": "BF16",
      "size": 3466626304
+    }
+   ]
+  },
+  {
+   "id": "bartowski/occ-ai_OCC-4B-GGUF",
+   "author": "bartowski",
+   "name": "occ-ai_OCC-4B",
+   "params": 4326350848,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": "https://huggingface.co/occ-ai/OCC-4B/blob/main/LICENSE",
+   "permissive": true,
+   "base": "occ-ai/OCC-4B",
+   "downloads": 0,
+   "likes": 0,
+   "created": "2026-11-29T08:17:24.000Z",
+   "modified": "2026-11-29T08:24:30.000Z",
+   "vision": true,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "occ-ai_OCC-4B-Q4_K_M.gguf",
+    "size": 2804466944
+   },
+   "quants": [
+    {
+     "q": "IQ2_M",
+     "size": 1653828864
+    },
+    {
+     "q": "Q2_K",
+     "size": 1802769664
+    },
+    {
+     "q": "IQ3_XXS",
+     "size": 1975579904
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 2035463424
+    },
+    {
+     "q": "IQ3_XS",
+     "size": 2050209024
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 2146956544
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 2244564224
+    },
+    {
+     "q": "IQ3_M",
+     "size": 2334717184
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 2501649664
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 2617279744
+    },
+    {
+     "q": "Q4_0",
+     "size": 2702220544
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 2786465024
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 2804466944
+    },
+    {
+     "q": "Q4_1",
+     "size": 2906283264
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 2982233344
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 3154746624
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 3357007104
+    },
+    {
+     "q": "Q6_K_S",
+     "size": 3611737344
+    },
+    {
+     "q": "Q6_K",
+     "size": 3757759744
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 3920289024
+    },
+    {
+     "q": "Q8_0",
+     "size": 4610577664
+    },
+    {
+     "q": "BF16",
+     "size": 8665617408
     }
    ]
   }

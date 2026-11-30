@@ -15,7 +15,6 @@ const models = data.models.map((m, i) => {
 const mslug = id => id.replace(/[^A-Za-z0-9._-]+/g, '--');
 
 const SITE = 'https://siinxu.github.io/local-model-lab';
-await writeFile(`${OUT}/models.json`, JSON.stringify(data));
 
 const css = await readFile('src/style.css', 'utf8');
 const js = await readFile('src/app.js', 'utf8');
@@ -53,6 +52,7 @@ for (const [slug, code, auto] of LANGS) {
   const head = (title, desc, canon, depth) => { const up = '../'.repeat(depth); return `<!doctype html>
 <html lang="${code}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
+<meta name="robots" content="index,follow,noai,noimageai">
 <link rel="canonical" href="${SITE}/${canon}">${LANGS.map(([s, c]) => `<link rel="alternate" hreflang="${c}" href="${SITE}/${canon.replace(/^[^/]+/, s)}">`).join('')}
 <meta name="theme-color" content="#0a1a13">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='3' width='18' height='26' rx='3' fill='none' stroke='%23c6ff3d' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23c6ff3d'/%3E%3C/svg%3E">
@@ -147,5 +147,5 @@ await writeFile(`${OUT}/index.html`, `<!doctype html><html lang="en"><head><meta
 <script>(function(){var m=${map};var l=(navigator.languages||[navigator.language||'en']);for(var i=0;i<l.length;i++){var x=l[i].toLowerCase();if(/^zh-(tw|hk|mo)|hant/.test(x)){location.replace('zh-tw/');return}if(/^zh/.test(x)){location.replace('zh-cn/');return}var b=x.split('-')[0];for(var k in m){if(k.split('-')[0]===b){location.replace(m[k]+'/');return}}}location.replace('en/')})();</script></head>
 <body><ul>${LANGS.map(([s, c, a]) => `<li><a href="${s}/" lang="${c}">${a}</a></li>`).join('')}</ul></body></html>`);
 await writeFile(`${OUT}/.nojekyll`, '');
-await writeFile(`${OUT}/robots.txt`, 'User-agent: *\nAllow: /\n');
+await writeFile(`${OUT}/robots.txt`, 'User-agent: GPTBot\nUser-agent: ChatGPT-User\nUser-agent: OAI-SearchBot\nUser-agent: CCBot\nUser-agent: ClaudeBot\nUser-agent: Claude-Web\nUser-agent: anthropic-ai\nUser-agent: Bytespider\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: PerplexityBot\nUser-agent: Meta-ExternalAgent\nUser-agent: FacebookBot\nUser-agent: Amazonbot\nUser-agent: Diffbot\nUser-agent: omgili\nUser-agent: ImagesiftBot\nUser-agent: cohere-ai\nUser-agent: Timpibot\nUser-agent: YouBot\nUser-agent: AI2Bot\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: Googlebot\nUser-agent: Bingbot\nAllow: /\n\nUser-agent: *\nAllow: /\n');
 console.log('built', LANGS.length, 'locales,', models.length, 'models');

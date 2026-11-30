@@ -13,7 +13,7 @@ main{flex:1}a{color:inherit}.mono{font-family:var(--mono)}
 .brand-mark{color:var(--acc-ink);background:var(--acc);padding:1px 6px;font-size:13px;border-radius:2px}
 .top-tools{display:flex;gap:8px;align-items:center}
 .langs{position:relative}.langs summary{list-style:none;cursor:pointer;border:1px solid var(--line);padding:8px 12px;font-size:13px;min-height:40px;display:flex;align-items:center}
-.langs summary:before{content:"$ lang ";color:var(--dim)}
+.langs summary:before{content:"$ lang\00a0";color:var(--dim)}
 .langs summary::-webkit-details-marker{display:none}.langs nav{position:absolute;right:0;top:46px;background:var(--panel);border:1px solid var(--acc);padding:4px;display:grid;min-width:170px}
 .langs nav a,.foot-langs a{text-decoration:none;padding:9px 12px;font-size:14px;min-height:40px;display:flex;align-items:center}.langs nav a:hover,.langs nav a[aria-current]{background:var(--acc);color:var(--acc-ink)}
 .theme{background:none;border:1px solid var(--line);color:var(--ink);width:42px;height:42px;cursor:pointer;font-size:16px;font-family:var(--mono)}
@@ -74,3 +74,4 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
 @media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:26px;gap:22px}.controls{grid-template-columns:1fr}.selects{justify-content:flex-start}.d-grid{grid-template-columns:1fr 1fr}
 .modal{padding:0;align-items:stretch}.sheet{max-width:none;max-height:none;height:100%;padding:20px 16px 28px;border:0}.x{margin:-6px -4px 0 0;top:-6px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.status dd a{display:inline-flex;align-items:center;min-height:40px;margin:-10px 0}

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04T22:27:20.136Z",
+ "generated": "2026-12-05T04:13:45.003Z",
  "source": "https://huggingface.co/api/models",
- "count": 121,
+ "count": 122,
  "models": [
   {
    "id": "ornith-ai/Ornith-1.5-9B-GGUF",
@@ -14,8 +14,8 @@
    "licenseLink": "https://huggingface.co/ornith-ai/Ornith-1.5-9B/blob/main/LICENSE",
    "permissive": true,
    "base": null,
-   "downloads": 4977204,
-   "likes": 1711,
+   "downloads": 5040204,
+   "likes": 1829,
    "created": "2026-08-19T00:02:44.000Z",
    "modified": "2026-08-24T02:45:24.000Z",
    "vision": true,
@@ -100,8 +100,8 @@
    "licenseLink": "https://huggingface.co/Qwen/Qwen3.5-9B/blob/main/LICENSE",
    "permissive": true,
    "base": "Qwen/Qwen3.5-9B",
-   "downloads": 2706223,
-   "likes": 1143,
+   "downloads": 2750838,
+   "likes": 1144,
    "created": "2026-02-28T14:04:29.000Z",
    "modified": "2026-03-02T14:08:36.000Z",
    "vision": true,
@@ -215,7 +215,7 @@
    "licenseLink": "https://ai.google.dev/gemma/docs/gemma_4_license",
    "permissive": true,
    "base": "google/gemma-4-E2B-it-qat-q4_0-unquantized",
-   "downloads": 2192426,
+   "downloads": 2244271,
    "likes": 19,
    "created": "2026-10-12T20:52:18.000Z",
    "modified": "2026-11-16T12:08:35.000Z",
@@ -258,7 +258,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "Qwen/Qwen3.5-2B",
-   "downloads": 2083964,
+   "downloads": 2150429,
    "likes": 64,
    "created": "2026-09-23T05:51:42.000Z",
    "modified": "2026-11-04T22:31:37.000Z",
@@ -293,7 +293,7 @@
    "licenseLink": "https://huggingface.co/deepreinforce-ai/Ornith-1.0-9B-GGUF/blob/main/LICENSE",
    "permissive": true,
    "base": null,
-   "downloads": 1798975,
+   "downloads": 1830152,
    "likes": 685,
    "created": "2026-06-25T04:56:13.000Z",
    "modified": "2026-06-25T14:12:12.000Z",
@@ -340,7 +340,7 @@
    "licenseLink": "https://ai.google.dev/gemma/docs/gemma_4_license",
    "permissive": true,
    "base": "google/gemma-4-E4B-it-qat-q4_0-unquantized",
-   "downloads": 1705012,
+   "downloads": 1745357,
    "likes": 19,
    "created": "2026-10-12T13:07:26.000Z",
    "modified": "2026-11-16T12:08:20.000Z",
@@ -379,8 +379,8 @@
    "licenseLink": "https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/LICENSE",
    "permissive": true,
    "base": "Qwen/Qwen3.5-4B",
-   "downloads": 1704051,
-   "likes": 619,
+   "downloads": 1726883,
+   "likes": 618,
    "created": "2026-03-02T05:46:32.000Z",
    "modified": "2026-03-02T14:08:17.000Z",
    "vision": true,
@@ -494,7 +494,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "IFM/K2-Horizon-7B",
-   "downloads": 1372176,
+   "downloads": 1404515,
    "likes": 2,
    "created": "2026-10-15T03:13:13.000Z",
    "modified": "2026-10-15T03:56:03.000Z",
@@ -533,7 +533,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "XHToken/Spark-X2.6-4B",
-   "downloads": 966709,
+   "downloads": 981384,
    "likes": 325,
    "created": "2026-10-19T09:49:37.000Z",
    "modified": "2026-12-03T06:11:34.000Z",
@@ -627,7 +627,7 @@
    "licenseLink": "https://ai.google.dev/gemma/docs/gemma_4_license",
    "permissive": true,
    "base": "google/gemma-4-E2B-it",
-   "downloads": 950264,
+   "downloads": 956887,
    "likes": 375,
    "created": "2026-04-01T14:40:57.000Z",
    "modified": "2026-07-17T12:46:32.000Z",
@@ -728,6 +728,41 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/E4lkPz1TZNLzIFr_dR273.png"
   },
   {
+   "id": "turintech/Qwen3.5-0.8B-Artemis-GGUF",
+   "author": "turintech",
+   "name": "Qwen3.5-0.8B-Artemis",
+   "params": 752393024,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": "https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/main/LICENSE",
+   "permissive": true,
+   "base": "Qwen/Qwen3.5-0.8B",
+   "downloads": 953279,
+   "likes": 23,
+   "created": "2026-10-15T01:32:21.000Z",
+   "modified": "2026-11-16T12:09:00.000Z",
+   "vision": true,
+   "langs": 0,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Qwen3.5-0.8B-Artemis-Q4_K_M.gguf",
+    "size": 532402496
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 532402496
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 569082048
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1677057979218-631f46dba6bd81a35966cc87.png"
+  },
+  {
    "id": "Qwen/Qwen3-4B-GGUF",
    "author": "Qwen",
    "name": "Qwen3-4B",
@@ -773,41 +808,6 @@
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6215ca5692c0ecfba9186921/hrRM50-6XcdWgg2AKpENG.jpeg"
-  },
-  {
-   "id": "turintech/Qwen3.5-0.8B-Artemis-GGUF",
-   "author": "turintech",
-   "name": "Qwen3.5-0.8B-Artemis",
-   "params": 752393024,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": "https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/main/LICENSE",
-   "permissive": true,
-   "base": "Qwen/Qwen3.5-0.8B",
-   "downloads": 931335,
-   "likes": 23,
-   "created": "2026-10-15T01:32:21.000Z",
-   "modified": "2026-11-16T12:09:00.000Z",
-   "vision": true,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Qwen3.5-0.8B-Artemis-Q4_K_M.gguf",
-    "size": 532402496
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 532402496
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 569082048
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1677057979218-631f46dba6bd81a35966cc87.png"
   },
   {
    "id": "Qwen/Qwen3-8B-GGUF",
@@ -867,7 +867,7 @@
    "licenseLink": "https://ai.google.dev/gemma/docs/gemma_4_license",
    "permissive": true,
    "base": "google/gemma-4-E4B-it",
-   "downloads": 797720,
+   "downloads": 797633,
    "likes": 707,
    "created": "2026-04-01T14:42:04.000Z",
    "modified": "2026-07-17T12:49:21.000Z",
@@ -978,7 +978,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": null,
-   "downloads": 776836,
+   "downloads": 794067,
    "likes": 385,
    "created": "2026-09-05T01:44:34.000Z",
    "modified": "2026-11-11T03:36:23.000Z",
@@ -1115,7 +1115,7 @@
    "licenseLink": "https://openmdw.ai/license/1-1/",
    "permissive": false,
    "base": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
-   "downloads": 646318,
+   "downloads": 647195,
    "likes": 243,
    "created": "2026-10-23T09:47:55.000Z",
    "modified": "2026-10-24T04:00:15.000Z",
@@ -1182,8 +1182,8 @@
    "licenseLink": null,
    "permissive": true,
    "base": "empero-ai/Qwen3.8-4B",
-   "downloads": 573684,
-   "likes": 216,
+   "downloads": 585988,
+   "likes": 217,
    "created": "2026-08-15T18:08:45.000Z",
    "modified": "2026-08-16T01:00:50.000Z",
    "vision": false,
@@ -1284,7 +1284,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "empero-ai/Qwen3.8-9B",
-   "downloads": 514163,
+   "downloads": 520548,
    "likes": 371,
    "created": "2026-08-15T18:08:44.000Z",
    "modified": "2026-08-16T01:00:49.000Z",
@@ -1331,7 +1331,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "empero-ai/Qwen3.8-2B",
-   "downloads": 511361,
+   "downloads": 519437,
    "likes": 188,
    "created": "2026-08-15T18:08:46.000Z",
    "modified": "2026-08-16T01:00:50.000Z",
@@ -1379,7 +1379,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3-1.7B",
    "downloads": 460851,
-   "likes": 88,
+   "likes": 89,
    "created": "2025-04-28T12:22:37.000Z",
    "modified": "2025-06-08T08:08:38.000Z",
    "vision": false,
@@ -1568,7 +1568,7 @@
    "licenseLink": "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B-GGUF/blob/main/LICENSE",
    "permissive": false,
    "base": "LiquidAI/LFM2.5-Audio-1.5B",
-   "downloads": 420673,
+   "downloads": 427849,
    "likes": 130,
    "created": "2026-01-06T01:39:14.000Z",
    "modified": "2026-03-30T13:27:35.000Z",
@@ -1747,6 +1747,53 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6215ca5692c0ecfba9186921/hrRM50-6XcdWgg2AKpENG.jpeg"
   },
   {
+   "id": "abenzerps/Spark-X2.5-4B-GGUF",
+   "author": "abenzerps",
+   "name": "Spark-X2.5-4B",
+   "params": 4112079360,
+   "arch": "spark2_5",
+   "ctx": 1048576,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "XHToken/Spark-X2.5-4B",
+   "downloads": 382338,
+   "likes": 28,
+   "created": "2026-09-01T20:18:20.000Z",
+   "modified": "2026-10-11T12:04:06.000Z",
+   "vision": false,
+   "langs": 0,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Spark-X2.5-4B-Q4_K_M.gguf",
+    "size": 2600223552
+   },
+   "quants": [
+    {
+     "q": "Q4_0",
+     "size": 2405581632
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 2600223552
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 2977895232
+    },
+    {
+     "q": "Q6_K",
+     "size": 3379171392
+    },
+    {
+     "q": "Q8_0",
+     "size": 4375020352
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6a8cc0f9e2316b246a85879f/6dSWWDKsUxwL7vbyffQ4z.png"
+  },
+  {
    "id": "Qwen/Qwen2.5-7B-Instruct-GGUF",
    "author": "Qwen",
    "name": "Qwen2.5-7B-Instruct",
@@ -1792,7 +1839,7 @@
    "licenseLink": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/blob/main/LICENSE",
    "permissive": false,
    "base": "LiquidAI/LFM3-1.7B",
-   "downloads": 374100,
+   "downloads": 377206,
    "likes": 354,
    "created": "2026-10-24T00:46:40.000Z",
    "modified": "2026-11-03T14:48:57.000Z",
@@ -1837,53 +1884,6 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61b8e2ba285851687028d395/EsTgVtnM2IqVRKgPdfqcB.png"
   },
   {
-   "id": "abenzerps/Spark-X2.5-4B-GGUF",
-   "author": "abenzerps",
-   "name": "Spark-X2.5-4B",
-   "params": 4112079360,
-   "arch": "spark2_5",
-   "ctx": 1048576,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "XHToken/Spark-X2.5-4B",
-   "downloads": 369993,
-   "likes": 28,
-   "created": "2026-09-01T20:18:20.000Z",
-   "modified": "2026-10-11T12:04:06.000Z",
-   "vision": false,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Spark-X2.5-4B-Q4_K_M.gguf",
-    "size": 2600223552
-   },
-   "quants": [
-    {
-     "q": "Q4_0",
-     "size": 2405581632
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 2600223552
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 2977895232
-    },
-    {
-     "q": "Q6_K",
-     "size": 3379171392
-    },
-    {
-     "q": "Q8_0",
-     "size": 4375020352
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6a8cc0f9e2316b246a85879f/6dSWWDKsUxwL7vbyffQ4z.png"
-  },
-  {
    "id": "taronaeo/Granite-4.2-3B-BE-GGUF",
    "author": "taronaeo",
    "name": "Granite-4.2-3B-BE",
@@ -1894,7 +1894,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "ibm-granite/granite-4.2-3b",
-   "downloads": 358598,
+   "downloads": 358927,
    "likes": 1,
    "created": "2026-10-18T08:31:03.000Z",
    "modified": "2026-10-18T08:50:34.000Z",
@@ -2120,7 +2120,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "janhq/Jan-v3-4B-base-instruct",
-   "downloads": 330227,
+   "downloads": 332907,
    "likes": 43,
    "created": "2026-03-23T08:25:59.000Z",
    "modified": "2026-03-24T01:29:29.000Z",
@@ -2421,7 +2421,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "ibm-granite/granite-4.2-8b",
-   "downloads": 303177,
+   "downloads": 312230,
    "likes": 52,
    "created": "2026-08-12T15:58:45.000Z",
    "modified": "2026-11-30T21:16:14.000Z",
@@ -2496,6 +2496,53 @@
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/639bcaa2445b133a4e942436/CEW-OjXkRkDNmTxSu8Egh.png"
+  },
+  {
+   "id": "webAI-Official/TwIL-LM3",
+   "author": "webAI-Official",
+   "name": "TwIL-LM3",
+   "params": 3075098624,
+   "arch": "smollm3",
+   "ctx": 65536,
+   "license": "webai-non-commercial-license-ver.-1.0",
+   "licenseLink": "https://huggingface.co/webAI-Official/TwIL-LM3/blob/main/LICENSE.md",
+   "permissive": false,
+   "base": "HuggingFaceTB/SmolLM3-3B",
+   "downloads": 292556,
+   "likes": 102,
+   "created": "2026-08-03T20:53:55.000Z",
+   "modified": "2026-10-08T16:21:47.000Z",
+   "vision": false,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "TwIL-LM3-Q4_K_M.gguf",
+    "size": 1915306144
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 1915306144
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 2213757088
+    },
+    {
+     "q": "Q6_K",
+     "size": 2530861216
+    },
+    {
+     "q": "Q8_0",
+     "size": 3275575456
+    },
+    {
+     "q": "F16",
+     "size": 6158340256
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6483b6ffa7e293d5722577cd/Dh0hsjEncJ0NOAIZzEahN.png"
   },
   {
    "id": "unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
@@ -2629,156 +2676,6 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/E4lkPz1TZNLzIFr_dR273.png"
   },
   {
-   "id": "webAI-Official/TwIL-LM3",
-   "author": "webAI-Official",
-   "name": "TwIL-LM3",
-   "params": 3075098624,
-   "arch": "smollm3",
-   "ctx": 65536,
-   "license": "webai-non-commercial-license-ver.-1.0",
-   "licenseLink": "https://huggingface.co/webAI-Official/TwIL-LM3/blob/main/LICENSE.md",
-   "permissive": false,
-   "base": "HuggingFaceTB/SmolLM3-3B",
-   "downloads": 283502,
-   "likes": 102,
-   "created": "2026-08-03T20:53:55.000Z",
-   "modified": "2026-10-08T16:21:47.000Z",
-   "vision": false,
-   "langs": 1,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "TwIL-LM3-Q4_K_M.gguf",
-    "size": 1915306144
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 1915306144
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 2213757088
-    },
-    {
-     "q": "Q6_K",
-     "size": 2530861216
-    },
-    {
-     "q": "Q8_0",
-     "size": 3275575456
-    },
-    {
-     "q": "F16",
-     "size": 6158340256
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6483b6ffa7e293d5722577cd/Dh0hsjEncJ0NOAIZzEahN.png"
-  },
-  {
-   "id": "taronaeo/Granite-4.0-3B-Vision-BE-GGUF",
-   "author": "taronaeo",
-   "name": "Granite-4.0-3B-Vision-BE",
-   "params": 3659742720,
-   "arch": "granite",
-   "ctx": 131072,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "ibm-granite/granite-4.0-3b-vision",
-   "downloads": 267111,
-   "likes": 0,
-   "created": "2026-10-18T09:01:24.000Z",
-   "modified": "2026-10-18T09:17:20.000Z",
-   "vision": true,
-   "langs": 1,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Granite-4.0-3B-Vision-BE-Q4_K_M.gguf",
-    "size": 2244018976
-   },
-   "quants": [
-    {
-     "q": "Q2_K",
-     "size": 1455743200
-    },
-    {
-     "q": "Q3_K_S",
-     "size": 1677214176
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 1835975136
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 1974583776
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 2047369952
-    },
-    {
-     "q": "Q4_0",
-     "size": 2129126176
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 2142888736
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 2148786976
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 2244018976
-    },
-    {
-     "q": "Q4_1",
-     "size": 2341790656
-    },
-    {
-     "q": "Q5_0",
-     "size": 2554455136
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 2554455136
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 2613642336
-    },
-    {
-     "q": "Q5_1",
-     "size": 2767119616
-    },
-    {
-     "q": "Q6_K",
-     "size": 3006367168
-    },
-    {
-     "q": "Q8_0",
-     "size": 3892660864
-    },
-    {
-     "q": "BF16",
-     "size": 7323475264
-    },
-    {
-     "q": "F16",
-     "size": 7323475264
-    },
-    {
-     "q": "F32",
-     "size": 14642545984
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/672724a81b84aec86e50b9af/cqnZMjC6T_u-PNnjIbiZl.jpeg"
-  },
-  {
    "id": "XHToken/Spark-X2.5-1.7B-GGUF",
    "author": "XHToken",
    "name": "Spark-X2.5-1.7B",
@@ -2789,7 +2686,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "XHToken/Spark-X2.5-1.7B",
-   "downloads": 263983,
+   "downloads": 270807,
    "likes": 64,
    "created": "2026-08-28T11:29:35.000Z",
    "modified": "2026-09-20T08:09:06.000Z",
@@ -2824,7 +2721,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "inclusionAI/Ling-3.0-tiny",
-   "downloads": 262234,
+   "downloads": 269668,
    "likes": 122,
    "created": "2026-08-11T04:35:55.000Z",
    "modified": "2026-11-24T00:38:59.000Z",
@@ -2949,6 +2846,144 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/699d00c91cd36f6419a23110/idcWavIGXTDQYkXmXZvr-.jpeg"
   },
   {
+   "id": "taronaeo/Granite-4.0-3B-Vision-BE-GGUF",
+   "author": "taronaeo",
+   "name": "Granite-4.0-3B-Vision-BE",
+   "params": 3659742720,
+   "arch": "granite",
+   "ctx": 131072,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "ibm-granite/granite-4.0-3b-vision",
+   "downloads": 267451,
+   "likes": 0,
+   "created": "2026-10-18T09:01:24.000Z",
+   "modified": "2026-10-18T09:17:20.000Z",
+   "vision": true,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Granite-4.0-3B-Vision-BE-Q4_K_M.gguf",
+    "size": 2244018976
+   },
+   "quants": [
+    {
+     "q": "Q2_K",
+     "size": 1455743200
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 1677214176
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 1835975136
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 1974583776
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 2047369952
+    },
+    {
+     "q": "Q4_0",
+     "size": 2129126176
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 2142888736
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 2148786976
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 2244018976
+    },
+    {
+     "q": "Q4_1",
+     "size": 2341790656
+    },
+    {
+     "q": "Q5_0",
+     "size": 2554455136
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 2554455136
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 2613642336
+    },
+    {
+     "q": "Q5_1",
+     "size": 2767119616
+    },
+    {
+     "q": "Q6_K",
+     "size": 3006367168
+    },
+    {
+     "q": "Q8_0",
+     "size": 3892660864
+    },
+    {
+     "q": "BF16",
+     "size": 7323475264
+    },
+    {
+     "q": "F16",
+     "size": 7323475264
+    },
+    {
+     "q": "F32",
+     "size": 14642545984
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/672724a81b84aec86e50b9af/cqnZMjC6T_u-PNnjIbiZl.jpeg"
+  },
+  {
+   "id": "superwhisper/s1-mini-GGUF",
+   "author": "superwhisper",
+   "name": "s1-mini",
+   "params": 751632384,
+   "arch": "qwen3",
+   "ctx": 40960,
+   "license": "s1-mini-license",
+   "licenseLink": "https://huggingface.co/superwhisper/s1-mini-GGUF/blob/main/LICENSE",
+   "permissive": false,
+   "base": "superwhisper/s1-mini",
+   "downloads": 266079,
+   "likes": 47,
+   "created": "2026-08-12T16:35:03.000Z",
+   "modified": "2026-08-28T14:00:47.000Z",
+   "vision": false,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "s1-mini-q4_k_m.gguf",
+    "size": 484219808
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 484219808
+    },
+    {
+     "q": "F16",
+     "size": 1509347232
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/637cefc1ca8c4cc8d0e7bff5/JXubA5zevq3aZJBTE95Qk.png"
+  },
+  {
    "id": "lmstudio-community/gemma-3-1b-it-GGUF",
    "author": "lmstudio-community",
    "name": "gemma-3-1b-it",
@@ -2992,41 +3027,6 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/64445e5f1bc692d87b27e183/Quwh3tlKXa1y7aduVfxZi.png"
   },
   {
-   "id": "superwhisper/s1-mini-GGUF",
-   "author": "superwhisper",
-   "name": "s1-mini",
-   "params": 751632384,
-   "arch": "qwen3",
-   "ctx": 40960,
-   "license": "s1-mini-license",
-   "licenseLink": "https://huggingface.co/superwhisper/s1-mini-GGUF/blob/main/LICENSE",
-   "permissive": false,
-   "base": "superwhisper/s1-mini",
-   "downloads": 257600,
-   "likes": 47,
-   "created": "2026-08-12T16:35:03.000Z",
-   "modified": "2026-08-28T14:00:47.000Z",
-   "vision": false,
-   "langs": 1,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "s1-mini-q4_k_m.gguf",
-    "size": 484219808
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 484219808
-    },
-    {
-     "q": "F16",
-     "size": 1509347232
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/637cefc1ca8c4cc8d0e7bff5/JXubA5zevq3aZJBTE95Qk.png"
-  },
-  {
    "id": "LiquidAI/LFM2.5-350M-GGUF",
    "author": "LiquidAI",
    "name": "LFM2.5-350M",
@@ -3037,7 +3037,7 @@
    "licenseLink": "https://huggingface.co/LiquidAI/LFM2.5-350M-GGUF/blob/main/LICENSE",
    "permissive": false,
    "base": "LiquidAI/LFM2.5-350M",
-   "downloads": 246068,
+   "downloads": 249173,
    "likes": 118,
    "created": "2026-03-25T02:45:48.000Z",
    "modified": "2026-09-22T20:41:28.000Z",
@@ -3335,76 +3335,6 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
   },
   {
-   "id": "datalab-to/surya-ocr-2.5-gguf",
-   "author": "datalab-to",
-   "name": "surya-ocr-2.5",
-   "params": 588763968,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "openrail",
-   "licenseLink": "https://huggingface.co/datalab-to/surya-ocr-2.5-gguf/blob/main/LICENSE",
-   "permissive": true,
-   "base": "datalab-to/surya-ocr-2.5",
-   "downloads": 186585,
-   "likes": 13,
-   "created": "2026-10-25T20:58:17.000Z",
-   "modified": "2026-12-04T00:41:33.000Z",
-   "vision": true,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q8_0",
-    "file": "surya-2.5-Q8_0.gguf",
-    "size": 628680096
-   },
-   "quants": [
-    {
-     "q": "Q8_0",
-     "size": 628680096
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/67ab6afe315e622f597bf9e8/YOgg0gVYVXZC1PDIHFTWK.png"
-  },
-  {
-   "id": "Ma7ee7/Qwen3.8_4B_Distilled_GGUF",
-   "author": "Ma7ee7",
-   "name": "Qwen3.8_4B_Distilled_GGUF",
-   "params": 4022468096,
-   "arch": "qwen3",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "Ma7ee7/Qwen3.8_4B_Distilled",
-   "downloads": 186493,
-   "likes": 37,
-   "created": "2026-07-30T01:03:45.000Z",
-   "modified": "2026-08-05T16:45:33.000Z",
-   "vision": false,
-   "langs": 1,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "qwen3-4b-thinking-2507.Q4_K_M.gguf",
-    "size": 2497280320
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 2497280320
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 2889513280
-    },
-    {
-     "q": "Q8_0",
-     "size": 4280404800
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6466047a326128fd2c693cfa/VyL4Xous2mrozarDDXAGo.webp"
-  },
-  {
    "id": "sensenova/SenseNova-Loop-9B-GGUF",
    "author": "sensenova",
    "name": "SenseNova-Loop-9B",
@@ -3415,7 +3345,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "sensenova/SenseNova-Loop-9B",
-   "downloads": 185441,
+   "downloads": 192242,
    "likes": 176,
    "created": "2026-11-18T06:47:11.000Z",
    "modified": "2026-11-30T11:32:51.000Z",
@@ -3446,6 +3376,163 @@
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/652d06833b5997ed71ce5c46/k66xcOMf4NVbMSFulUjHY.png"
+  },
+  {
+   "id": "datalab-to/surya-ocr-2.5-gguf",
+   "author": "datalab-to",
+   "name": "surya-ocr-2.5",
+   "params": 588763968,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "openrail",
+   "licenseLink": "https://huggingface.co/datalab-to/surya-ocr-2.5-gguf/blob/main/LICENSE",
+   "permissive": true,
+   "base": "datalab-to/surya-ocr-2.5",
+   "downloads": 190217,
+   "likes": 13,
+   "created": "2026-10-25T20:58:17.000Z",
+   "modified": "2026-12-04T00:41:33.000Z",
+   "vision": true,
+   "langs": 0,
+   "code": false,
+   "rec": {
+    "q": "Q8_0",
+    "file": "surya-2.5-Q8_0.gguf",
+    "size": 628680096
+   },
+   "quants": [
+    {
+     "q": "Q8_0",
+     "size": 628680096
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/67ab6afe315e622f597bf9e8/YOgg0gVYVXZC1PDIHFTWK.png"
+  },
+  {
+   "id": "openbmb/MiniCPM-V-4.7-1B-gguf",
+   "author": "openbmb",
+   "name": "MiniCPM-V-4.7-1B",
+   "params": 1006209856,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "openbmb/MiniCPM-V-4.7-1B",
+   "downloads": 187463,
+   "likes": 113,
+   "created": "2026-10-06T18:05:12.000Z",
+   "modified": "2026-11-11T03:36:07.000Z",
+   "vision": true,
+   "langs": 0,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "MiniCPM-V-4_7-1B-Q4_K_M.gguf",
+    "size": 672003680
+   },
+   "quants": [
+    {
+     "q": "IQ3_XS",
+     "size": 552267168
+    },
+    {
+     "q": "IQ3_M",
+     "size": 562920864
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 638856128
+    },
+    {
+     "q": "Q4_0",
+     "size": 644159072
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 647960160
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 658708352
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 672003680
+    },
+    {
+     "q": "Q4_1",
+     "size": 691138016
+    },
+    {
+     "q": "Q5_0",
+     "size": 738116960
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 738116960
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 752461152
+    },
+    {
+     "q": "Q5_1",
+     "size": 785095904
+    },
+    {
+     "q": "Q6_K",
+     "size": 837947232
+    },
+    {
+     "q": "Q8_0",
+     "size": 1081517920
+    },
+    {
+     "q": "F16",
+     "size": 2024372320
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1670387859384-633fe7784b362488336bbfad.png"
+  },
+  {
+   "id": "Ma7ee7/Qwen3.8_4B_Distilled_GGUF",
+   "author": "Ma7ee7",
+   "name": "Qwen3.8_4B_Distilled_GGUF",
+   "params": 4022468096,
+   "arch": "qwen3",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "Ma7ee7/Qwen3.8_4B_Distilled",
+   "downloads": 186903,
+   "likes": 37,
+   "created": "2026-07-30T01:03:45.000Z",
+   "modified": "2026-08-05T16:45:33.000Z",
+   "vision": false,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "qwen3-4b-thinking-2507.Q4_K_M.gguf",
+    "size": 2497280320
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 2497280320
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 2889513280
+    },
+    {
+     "q": "Q8_0",
+     "size": 4280404800
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6466047a326128fd2c693cfa/VyL4Xous2mrozarDDXAGo.webp"
   },
   {
    "id": "unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
@@ -3543,124 +3630,6 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/E4lkPz1TZNLzIFr_dR273.png"
   },
   {
-   "id": "openbmb/MiniCPM-V-4.7-1B-gguf",
-   "author": "openbmb",
-   "name": "MiniCPM-V-4.7-1B",
-   "params": 1006209856,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "openbmb/MiniCPM-V-4.7-1B",
-   "downloads": 179397,
-   "likes": 113,
-   "created": "2026-10-06T18:05:12.000Z",
-   "modified": "2026-11-11T03:36:07.000Z",
-   "vision": true,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "MiniCPM-V-4_7-1B-Q4_K_M.gguf",
-    "size": 672003680
-   },
-   "quants": [
-    {
-     "q": "IQ3_XS",
-     "size": 552267168
-    },
-    {
-     "q": "IQ3_M",
-     "size": 562920864
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 638856128
-    },
-    {
-     "q": "Q4_0",
-     "size": 644159072
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 647960160
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 658708352
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 672003680
-    },
-    {
-     "q": "Q4_1",
-     "size": 691138016
-    },
-    {
-     "q": "Q5_0",
-     "size": 738116960
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 738116960
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 752461152
-    },
-    {
-     "q": "Q5_1",
-     "size": 785095904
-    },
-    {
-     "q": "Q6_K",
-     "size": 837947232
-    },
-    {
-     "q": "Q8_0",
-     "size": 1081517920
-    },
-    {
-     "q": "F16",
-     "size": 2024372320
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1670387859384-633fe7784b362488336bbfad.png"
-  },
-  {
-   "id": "prism-ml/Bonsai-1.7B-gguf",
-   "author": "prism-ml",
-   "name": "Bonsai-1.7B",
-   "params": 1720028160,
-   "arch": "qwen3",
-   "ctx": 32768,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "prism-ml/Bonsai-1.7B-unpacked",
-   "downloads": 167495,
-   "likes": 101,
-   "created": "2026-03-29T05:24:56.000Z",
-   "modified": "2026-04-18T20:51:56.000Z",
-   "vision": false,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q1_0",
-    "file": "Bonsai-1.7B-Q1_0.gguf",
-    "size": 248302272
-   },
-   "quants": [
-    {
-     "q": "Q1_0",
-     "size": 248302272
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6920b71747acb07530915d41/mEaEo0tgAYZn-NB6S-nuP.png"
-  },
-  {
    "id": "empero-ai/Qwythos-9B-v2-GGUF",
    "author": "empero-ai",
    "name": "Qwythos-9B-v2",
@@ -3671,7 +3640,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "empero-ai/Qwythos-9B-v2",
-   "downloads": 166481,
+   "downloads": 172469,
    "likes": 338,
    "created": "2026-07-09T23:19:33.000Z",
    "modified": "2026-07-12T00:58:46.000Z",
@@ -3708,6 +3677,37 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/69987d75170a75bffd51a19a/halrHWh2hZXJ823MW4VRB.png"
   },
   {
+   "id": "prism-ml/Bonsai-1.7B-gguf",
+   "author": "prism-ml",
+   "name": "Bonsai-1.7B",
+   "params": 1720028160,
+   "arch": "qwen3",
+   "ctx": 32768,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "prism-ml/Bonsai-1.7B-unpacked",
+   "downloads": 162676,
+   "likes": 101,
+   "created": "2026-03-29T05:24:56.000Z",
+   "modified": "2026-04-18T20:51:56.000Z",
+   "vision": false,
+   "langs": 0,
+   "code": false,
+   "rec": {
+    "q": "Q1_0",
+    "file": "Bonsai-1.7B-Q1_0.gguf",
+    "size": 248302272
+   },
+   "quants": [
+    {
+     "q": "Q1_0",
+     "size": 248302272
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6920b71747acb07530915d41/mEaEo0tgAYZn-NB6S-nuP.png"
+  },
+  {
    "id": "LiquidAI/LFM3-VL-2B-GGUF",
    "author": "LiquidAI",
    "name": "LFM3-VL-2B",
@@ -3718,7 +3718,7 @@
    "licenseLink": "https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF/blob/main/LICENSE",
    "permissive": false,
    "base": "LiquidAI/LFM3-VL-2B",
-   "downloads": 153246,
+   "downloads": 160443,
    "likes": 81,
    "created": "2026-10-19T20:29:48.000Z",
    "modified": "2026-11-03T14:49:00.000Z",
@@ -3773,7 +3773,7 @@
    "licenseLink": "https://huggingface.co/LiquidAI/LFM2.5-8B-A1B-GGUF/blob/main/LICENSE",
    "permissive": false,
    "base": "LiquidAI/LFM2.5-8B-A1B",
-   "downloads": 148832,
+   "downloads": 155989,
    "likes": 338,
    "created": "2026-05-24T22:16:45.000Z",
    "modified": "2026-08-24T19:41:51.000Z",
@@ -3887,7 +3887,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "empero-ai/Qwythos-9B-Claude-Mythos-5-1M",
-   "downloads": 137338,
+   "downloads": 136707,
    "likes": 2967,
    "created": "2026-06-19T14:32:14.000Z",
    "modified": "2026-07-14T13:12:53.000Z",
@@ -3922,6 +3922,41 @@
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/69987d75170a75bffd51a19a/halrHWh2hZXJ823MW4VRB.png"
+  },
+  {
+   "id": "prism-ml/Ternary-Bonsai-8B-gguf",
+   "author": "prism-ml",
+   "name": "Ternary-Bonsai-8B",
+   "params": 8188548096,
+   "arch": "qwen3",
+   "ctx": 65536,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "prism-ml/Ternary-Bonsai-8B-unpacked",
+   "downloads": 122553,
+   "likes": 180,
+   "created": "2026-04-18T04:58:23.000Z",
+   "modified": "2026-06-10T22:41:30.000Z",
+   "vision": false,
+   "langs": 0,
+   "code": false,
+   "rec": {
+    "q": "F16",
+    "file": "Ternary-Bonsai-8B-F16.gguf",
+    "size": 16383663200
+   },
+   "quants": [
+    {
+     "q": "Q2_0",
+     "size": 2182184672
+    },
+    {
+     "q": "F16",
+     "size": 16383663200
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6920b71747acb07530915d41/mEaEo0tgAYZn-NB6S-nuP.png"
   },
   {
    "id": "bartowski/SmolLM2-135M-Instruct-GGUF",
@@ -4042,7 +4077,7 @@
    "permissive": true,
    "base": "microsoft/Phi-4-mini-instruct",
    "downloads": 116096,
-   "likes": 169,
+   "likes": 170,
    "created": "2025-02-28T22:22:06.000Z",
    "modified": "2025-03-03T00:53:59.000Z",
    "vision": false,
@@ -4090,96 +4125,6 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/E4lkPz1TZNLzIFr_dR273.png"
   },
   {
-   "id": "prithivMLmods/Qwen-Image-2.1-PE-I2I-GGUF",
-   "author": "prithivMLmods",
-   "name": "Qwen-Image-2.1-PE-I2I",
-   "params": 8953803264,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "qwen-research",
-   "licenseLink": "https://huggingface.co/Qwen/Qwen-Image-2.1-PE-I2I/blob/main/LICENSE",
-   "permissive": false,
-   "base": "Qwen/Qwen-Image-2.1-PE-I2I",
-   "downloads": 115763,
-   "likes": 21,
-   "created": "2026-09-20T13:24:59.000Z",
-   "modified": "2026-09-20T15:34:05.000Z",
-   "vision": true,
-   "langs": 1,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Qwen-Image-2.1-PE-I2I.Q4_K_M.gguf",
-    "size": 5629108864
-   },
-   "quants": [
-    {
-     "q": "Q3_K_M",
-     "size": 4623524480
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 4925514368
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 5351629440
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 5629108864
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 6305309312
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 6467969664
-    },
-    {
-     "q": "BF16",
-     "size": 17920696960
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65bb837dbfb878f46c77de4c/23gZ_lBEwyoqjexFy9QLD.jpeg"
-  },
-  {
-   "id": "prism-ml/Ternary-Bonsai-8B-gguf",
-   "author": "prism-ml",
-   "name": "Ternary-Bonsai-8B",
-   "params": 8188548096,
-   "arch": "qwen3",
-   "ctx": 65536,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "prism-ml/Ternary-Bonsai-8B-unpacked",
-   "downloads": 114008,
-   "likes": 180,
-   "created": "2026-04-18T04:58:23.000Z",
-   "modified": "2026-06-10T22:41:30.000Z",
-   "vision": false,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "F16",
-    "file": "Ternary-Bonsai-8B-F16.gguf",
-    "size": 16383663200
-   },
-   "quants": [
-    {
-     "q": "Q2_0",
-     "size": 2182184672
-    },
-    {
-     "q": "F16",
-     "size": 16383663200
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6920b71747acb07530915d41/mEaEo0tgAYZn-NB6S-nuP.png"
-  },
-  {
    "id": "unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF",
    "author": "unsloth",
    "name": "DeepSeek-R1-0528-Qwen3-8B",
@@ -4191,7 +4136,7 @@
    "permissive": true,
    "base": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
    "downloads": 111717,
-   "likes": 485,
+   "likes": 486,
    "created": "2025-05-29T14:17:25.000Z",
    "modified": "2025-06-16T00:09:18.000Z",
    "vision": false,
@@ -4311,6 +4256,37 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/E4lkPz1TZNLzIFr_dR273.png"
   },
   {
+   "id": "SupraLabs/Supra2-100M-Instruct",
+   "author": "SupraLabs",
+   "name": "Supra2-100M-Instruct",
+   "params": 100684032,
+   "arch": "qwen3",
+   "ctx": 2048,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "SupraLabs/Supra2-100M",
+   "downloads": 110461,
+   "likes": 64,
+   "created": "2026-08-03T12:18:47.000Z",
+   "modified": "2026-08-05T10:34:14.000Z",
+   "vision": false,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "F16",
+    "file": "Supra2-100M-SFT-F16.gguf",
+    "size": 202580384
+   },
+   "quants": [
+    {
+     "q": "F16",
+     "size": 202580384
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/697f2832c2c5e4daa93cece7/IQMtz5gg-vLFP7Gn75POT.png"
+  },
+  {
    "id": "mistralai/Ministral-3-8B-Instruct-2512-GGUF",
    "author": "mistralai",
    "name": "Ministral-3-8B-Instruct-2512",
@@ -4354,35 +4330,63 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/634c17653d11eaedd88b314d/9OgyfKstSZtbmsmuG8MbU.png"
   },
   {
-   "id": "SupraLabs/Supra2-100M-Instruct",
-   "author": "SupraLabs",
-   "name": "Supra2-100M-Instruct",
-   "params": 100684032,
-   "arch": "qwen3",
-   "ctx": 2048,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "SupraLabs/Supra2-100M",
-   "downloads": 106765,
-   "likes": 64,
-   "created": "2026-08-03T12:18:47.000Z",
-   "modified": "2026-08-05T10:34:14.000Z",
-   "vision": false,
-   "langs": 1,
+   "id": "LiquidAI/LFM2.5-VL-450M-GGUF",
+   "author": "LiquidAI",
+   "name": "LFM2.5-VL-450M",
+   "params": 354483968,
+   "arch": "lfm2",
+   "ctx": 128000,
+   "license": "lfm1.0",
+   "licenseLink": "https://huggingface.co/LiquidAI/LFM2.5-VL-450M-GGUF/blob/main/LICENSE",
+   "permissive": false,
+   "base": "LiquidAI/LFM2.5-VL-450M",
+   "downloads": 104008,
+   "likes": 76,
+   "created": "2026-04-04T12:58:32.000Z",
+   "modified": "2026-08-24T19:46:23.000Z",
+   "vision": true,
+   "langs": 8,
    "code": false,
    "rec": {
-    "q": "F16",
-    "file": "Supra2-100M-SFT-F16.gguf",
-    "size": 202580384
+    "q": "Q4_K_M",
+    "file": "LFM2.5-VL-450M-Q4_K_M.gguf",
+    "size": 229313568
    },
    "quants": [
     {
+     "q": "Q4_0",
+     "size": 219311264
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 229313568
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 260377632
+    },
+    {
+     "q": "Q6_K",
+     "size": 293383200
+    },
+    {
+     "q": "Q8_0",
+     "size": 379219104
+    },
+    {
+     "q": "BF16",
+     "size": 711486496
+    },
+    {
      "q": "F16",
-     "size": 202580384
+     "size": 711486624
+    },
+    {
+     "q": "F32",
+     "size": 1420324000
     }
    ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/697f2832c2c5e4daa93cece7/IQMtz5gg-vLFP7Gn75POT.png"
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61b8e2ba285851687028d395/EsTgVtnM2IqVRKgPdfqcB.png"
   },
   {
    "id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
@@ -4444,55 +4448,47 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6215ca5692c0ecfba9186921/hrRM50-6XcdWgg2AKpENG.jpeg"
   },
   {
-   "id": "LiquidAI/LFM2-350M-Extract-GGUF",
-   "author": "LiquidAI",
-   "name": "LFM2-350M-Extract",
-   "params": 354483968,
-   "arch": "lfm2",
-   "ctx": 128000,
-   "license": "lfm1.0",
-   "licenseLink": "https://huggingface.co/LiquidAI/LFM2-350M-Extract-GGUF/blob/main/LICENSE",
-   "permissive": false,
-   "base": "LiquidAI/LFM2-350M-Extract",
-   "downloads": 93187,
-   "likes": 40,
-   "created": "2025-09-05T15:50:52.000Z",
-   "modified": "2026-08-05T21:15:06.000Z",
-   "vision": false,
-   "langs": 8,
+   "id": "org2ai/Wald-4B-GGUF",
+   "author": "org2ai",
+   "name": "Wald-4B",
+   "params": 4205751296,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "org2ai/Wald-4B",
+   "downloads": 94729,
+   "likes": 3,
+   "created": "2026-10-01T05:00:06.000Z",
+   "modified": "2026-10-10T04:29:19.000Z",
+   "vision": true,
+   "langs": 1,
    "code": false,
    "rec": {
     "q": "Q4_K_M",
-    "file": "LFM2-350M-Extract-Q4_K_M.gguf",
-    "size": 229310080
+    "file": "Wald-4B-v1.2-Q4_K_M.gguf",
+    "size": 2708804000
    },
    "quants": [
     {
-     "q": "Q4_0",
-     "size": 219307648
-    },
-    {
      "q": "Q4_K_M",
-     "size": 229310080
+     "size": 2708804000
     },
     {
      "q": "Q5_K_M",
-     "size": 260374144
+     "size": 3074986400
     },
     {
      "q": "Q6_K",
-     "size": 293379712
+     "size": 3464055200
     },
     {
      "q": "Q8_0",
-     "size": 379215488
-    },
-    {
-     "q": "F16",
-     "size": 711483008
+     "size": 4482402720
     }
    ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61b8e2ba285851687028d395/EsTgVtnM2IqVRKgPdfqcB.png"
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6aabebb62e6dfac640286a58/DGbbklbil5wp5zOJdZIHR.png"
   },
   {
    "id": "openbmb/MiniCPM-V-4.7-1B-DSpark-gguf",
@@ -4505,7 +4501,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "openbmb/MiniCPM-V-4.7-1B-DSpark",
-   "downloads": 92061,
+   "downloads": 94461,
    "likes": 8,
    "created": "2026-10-14T16:53:55.000Z",
    "modified": "2026-10-20T05:48:13.000Z",
@@ -4566,106 +4562,55 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1670387859384-633fe7784b362488336bbfad.png"
   },
   {
-   "id": "LiquidAI/LFM2.5-VL-450M-GGUF",
+   "id": "LiquidAI/LFM2-350M-Extract-GGUF",
    "author": "LiquidAI",
-   "name": "LFM2.5-VL-450M",
+   "name": "LFM2-350M-Extract",
    "params": 354483968,
    "arch": "lfm2",
    "ctx": 128000,
    "license": "lfm1.0",
-   "licenseLink": "https://huggingface.co/LiquidAI/LFM2.5-VL-450M-GGUF/blob/main/LICENSE",
+   "licenseLink": "https://huggingface.co/LiquidAI/LFM2-350M-Extract-GGUF/blob/main/LICENSE",
    "permissive": false,
-   "base": "LiquidAI/LFM2.5-VL-450M",
-   "downloads": 90424,
-   "likes": 76,
-   "created": "2026-04-04T12:58:32.000Z",
-   "modified": "2026-08-24T19:46:23.000Z",
-   "vision": true,
+   "base": "LiquidAI/LFM2-350M-Extract",
+   "downloads": 93187,
+   "likes": 40,
+   "created": "2025-09-05T15:50:52.000Z",
+   "modified": "2026-08-05T21:15:06.000Z",
+   "vision": false,
    "langs": 8,
    "code": false,
    "rec": {
     "q": "Q4_K_M",
-    "file": "LFM2.5-VL-450M-Q4_K_M.gguf",
-    "size": 229313568
+    "file": "LFM2-350M-Extract-Q4_K_M.gguf",
+    "size": 229310080
    },
    "quants": [
     {
      "q": "Q4_0",
-     "size": 219311264
+     "size": 219307648
     },
     {
      "q": "Q4_K_M",
-     "size": 229313568
+     "size": 229310080
     },
     {
      "q": "Q5_K_M",
-     "size": 260377632
+     "size": 260374144
     },
     {
      "q": "Q6_K",
-     "size": 293383200
+     "size": 293379712
     },
     {
      "q": "Q8_0",
-     "size": 379219104
-    },
-    {
-     "q": "BF16",
-     "size": 711486496
+     "size": 379215488
     },
     {
      "q": "F16",
-     "size": 711486624
-    },
-    {
-     "q": "F32",
-     "size": 1420324000
+     "size": 711483008
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61b8e2ba285851687028d395/EsTgVtnM2IqVRKgPdfqcB.png"
-  },
-  {
-   "id": "org2ai/Wald-4B-GGUF",
-   "author": "org2ai",
-   "name": "Wald-4B",
-   "params": 4205751296,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "org2ai/Wald-4B",
-   "downloads": 88846,
-   "likes": 3,
-   "created": "2026-10-01T05:00:06.000Z",
-   "modified": "2026-10-10T04:29:19.000Z",
-   "vision": true,
-   "langs": 1,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Wald-4B-v1.2-Q4_K_M.gguf",
-    "size": 2708804000
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 2708804000
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 3074986400
-    },
-    {
-     "q": "Q6_K",
-     "size": 3464055200
-    },
-    {
-     "q": "Q8_0",
-     "size": 4482402720
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6aabebb62e6dfac640286a58/DGbbklbil5wp5zOJdZIHR.png"
   },
   {
    "id": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
@@ -4981,6 +4926,96 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
   },
   {
+   "id": "LiquidAI/LFM2.5-2.6B-GGUF",
+   "author": "LiquidAI",
+   "name": "LFM2.5-2.6B",
+   "params": 2697198592,
+   "arch": "lfm2",
+   "ctx": 131072,
+   "license": "lfm1.0",
+   "licenseLink": "https://huggingface.co/LiquidAI/LFM2.5-2.6B-GGUF/blob/main/LICENSE",
+   "permissive": false,
+   "base": "LiquidAI/LFM2.5-2.6B",
+   "downloads": 79011,
+   "likes": 384,
+   "created": "2026-08-01T22:42:15.000Z",
+   "modified": "2026-09-22T20:42:43.000Z",
+   "vision": false,
+   "langs": 16,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "LFM2.5-2.6B-Q4_K_M.gguf",
+    "size": 1674455040
+   },
+   "quants": [
+    {
+     "q": "Q4_0",
+     "size": 1593894912
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 1674455040
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 1939744768
+    },
+    {
+     "q": "Q6_K",
+     "size": 2221615104
+    },
+    {
+     "q": "Q8_0",
+     "size": 2874779648
+    },
+    {
+     "q": "BF16",
+     "size": 5403158528
+    },
+    {
+     "q": "F16",
+     "size": 5403158528
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61b8e2ba285851687028d395/EsTgVtnM2IqVRKgPdfqcB.png"
+  },
+  {
+   "id": "GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-V2-Thinking-GGUF",
+   "author": "GnLOLot",
+   "name": "MiniCPM5-1B-Claude-Opus-Fable5-V2-Thinking",
+   "params": 1080632832,
+   "arch": "llama",
+   "ctx": 131072,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-V2-Thinking",
+   "downloads": 78267,
+   "likes": 174,
+   "created": "2026-07-13T14:28:08.000Z",
+   "modified": "2026-07-13T14:58:54.000Z",
+   "vision": false,
+   "langs": 2,
+   "code": false,
+   "rec": {
+    "q": "Q8_0",
+    "file": "MiniCPM5-1B-Claude-Opus-Fable5-V2-Thinking-Q8_0.gguf",
+    "size": 1153529184
+   },
+   "quants": [
+    {
+     "q": "Q8_0",
+     "size": 1153529184
+    },
+    {
+     "q": "F16",
+     "size": 2166551904
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/697ef6e51b9661d3b60cf978/t1huf__vktKREoT12NVzP.jpeg"
+  },
+  {
    "id": "TheBloke/Mistral-7B-Instruct-v0.2-GGUF",
    "author": "TheBloke",
    "name": "Mistral-7B-Instruct-v0.2",
@@ -5056,94 +5091,55 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6426d3f3a7723d62b53c259b/tvPikpAzKTKGN5wrpadOJ.jpeg"
   },
   {
-   "id": "LiquidAI/LFM2.5-2.6B-GGUF",
-   "author": "LiquidAI",
-   "name": "LFM2.5-2.6B",
-   "params": 2697198592,
-   "arch": "lfm2",
-   "ctx": 131072,
-   "license": "lfm1.0",
-   "licenseLink": "https://huggingface.co/LiquidAI/LFM2.5-2.6B-GGUF/blob/main/LICENSE",
-   "permissive": false,
-   "base": "LiquidAI/LFM2.5-2.6B",
-   "downloads": 75394,
-   "likes": 384,
-   "created": "2026-08-01T22:42:15.000Z",
-   "modified": "2026-09-22T20:42:43.000Z",
-   "vision": false,
-   "langs": 16,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "LFM2.5-2.6B-Q4_K_M.gguf",
-    "size": 1674455040
-   },
-   "quants": [
-    {
-     "q": "Q4_0",
-     "size": 1593894912
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 1674455040
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 1939744768
-    },
-    {
-     "q": "Q6_K",
-     "size": 2221615104
-    },
-    {
-     "q": "Q8_0",
-     "size": 2874779648
-    },
-    {
-     "q": "BF16",
-     "size": 5403158528
-    },
-    {
-     "q": "F16",
-     "size": 5403158528
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61b8e2ba285851687028d395/EsTgVtnM2IqVRKgPdfqcB.png"
-  },
-  {
-   "id": "GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-V2-Thinking-GGUF",
-   "author": "GnLOLot",
-   "name": "MiniCPM5-1B-Claude-Opus-Fable5-V2-Thinking",
-   "params": 1080632832,
-   "arch": "llama",
-   "ctx": 131072,
+   "id": "Qwen/Qwen3-Embedding-4B-GGUF",
+   "author": "Qwen",
+   "name": "Qwen3-Embedding-4B",
+   "params": 4021774336,
+   "arch": "qwen3",
+   "ctx": 40960,
    "license": "apache-2.0",
    "licenseLink": null,
    "permissive": true,
-   "base": "GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-V2-Thinking",
-   "downloads": 74888,
-   "likes": 174,
-   "created": "2026-07-13T14:28:08.000Z",
-   "modified": "2026-07-13T14:58:54.000Z",
+   "base": "Qwen/Qwen3-4B-Base",
+   "downloads": 71523,
+   "likes": 139,
+   "created": "2025-06-05T08:17:17.000Z",
+   "modified": "2025-08-03T14:37:22.000Z",
    "vision": false,
-   "langs": 2,
+   "langs": 0,
    "code": false,
    "rec": {
-    "q": "Q8_0",
-    "file": "MiniCPM5-1B-Claude-Opus-Fable5-V2-Thinking-Q8_0.gguf",
-    "size": 1153529184
+    "q": "Q4_K_M",
+    "file": "Qwen3-Embedding-4B-Q4_K_M.gguf",
+    "size": 2496703776
    },
    "quants": [
     {
+     "q": "Q4_K_M",
+     "size": 2496703776
+    },
+    {
+     "q": "Q5_0",
+     "size": 2823134496
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 2888936736
+    },
+    {
+     "q": "Q6_K",
+     "size": 3305684256
+    },
+    {
      "q": "Q8_0",
-     "size": 1153529184
+     "size": 4279660224
     },
     {
      "q": "F16",
-     "size": 2166551904
+     "size": 8049889824
     }
    ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/697ef6e51b9661d3b60cf978/t1huf__vktKREoT12NVzP.jpeg"
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6215ca5692c0ecfba9186921/hrRM50-6XcdWgg2AKpENG.jpeg"
   },
   {
    "id": "OsaurusAI/Raptor-0.7-4B-GGUF",
@@ -5156,7 +5152,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "OsaurusAI/Raptor-0.7-4B-BF16",
-   "downloads": 57651,
+   "downloads": 59209,
    "likes": 0,
    "created": "2026-11-12T13:54:30.000Z",
    "modified": "2026-11-12T14:37:41.000Z",
@@ -5195,7 +5191,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "openbmb/MiniCPM-OCR-Jev",
-   "downloads": 54701,
+   "downloads": 55307,
    "likes": 23,
    "created": "2026-10-26T09:12:41.000Z",
    "modified": "2026-11-02T04:13:25.000Z",
@@ -5282,7 +5278,7 @@
    "licenseLink": "https://huggingface.co/LiquidAI/d1-2B-GGUF/blob/main/LICENSE",
    "permissive": false,
    "base": "LiquidAI/d1-2B",
-   "downloads": 45996,
+   "downloads": 45126,
    "likes": 59,
    "created": "2026-10-27T19:03:14.000Z",
    "modified": "2026-11-04T18:33:23.000Z",
@@ -5329,7 +5325,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "tablinum/Moon-Beam-2-8B-A1B-Research",
-   "downloads": 38785,
+   "downloads": 42115,
    "likes": 4,
    "created": "2026-11-29T06:58:32.000Z",
    "modified": "2026-12-03T23:26:01.000Z",
@@ -5392,7 +5388,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "KRAFTON/Raon-1-nano",
-   "downloads": 33194,
+   "downloads": 34129,
    "likes": 65,
    "created": "2026-11-10T10:12:14.000Z",
    "modified": "2026-11-27T12:16:20.000Z",
@@ -5429,6 +5425,45 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6135bc9fa35cb05987acc322/lo1F9RqWgGUSz9n_3CItO.png"
   },
   {
+   "id": "OVHaiLLM/Olala-v1.0-mini-7A1B-GGUF",
+   "author": "OVHaiLLM",
+   "name": "Olala-v1.0-mini-7A1B",
+   "params": 6775272608,
+   "arch": "olala",
+   "ctx": 100000,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "OVHaiLLM/Olala-v1.0-mini-7A1B",
+   "downloads": 29355,
+   "likes": 67,
+   "created": "2026-10-30T10:36:56.000Z",
+   "modified": "2026-11-23T08:55:56.000Z",
+   "vision": false,
+   "langs": 37,
+   "code": false,
+   "rec": {
+    "q": "Q5_K_M",
+    "file": "Olala-v1.0-mini-7A1B-q5_k_m.gguf",
+    "size": 5990551040
+   },
+   "quants": [
+    {
+     "q": "Q5_K_M",
+     "size": 5990551040
+    },
+    {
+     "q": "Q6_K",
+     "size": 6306979040
+    },
+    {
+     "q": "BF16",
+     "size": 13594188096
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62cd7b157a036fc9941bb688/d22dF7Bz4v-4LTxgLYALu.jpeg"
+  },
+  {
    "id": "ccore/CCORE-Web-Coder-4B",
    "author": "ccore",
    "name": "CCORE-Web-Coder-4B",
@@ -5439,7 +5474,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "Qwen/Qwen3.5-4B-Base",
-   "downloads": 18840,
+   "downloads": 20793,
    "likes": 94,
    "created": "2026-11-20T19:13:07.000Z",
    "modified": "2026-11-24T19:34:46.000Z",
@@ -5468,6 +5503,45 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6087d45d1e36b13a64497da8/2r9RYvSMFhm9jh6HsiQjj.jpeg"
   },
   {
+   "id": "galinilin/cellgemma-e4b-GGUF",
+   "author": "galinilin",
+   "name": "cellgemma-e4b",
+   "params": 7730531626,
+   "arch": "gemma4",
+   "ctx": 131072,
+   "license": "apache-2.0",
+   "licenseLink": "https://ai.google.dev/gemma/apache_2",
+   "permissive": true,
+   "base": "google/cellgemma-e4b",
+   "downloads": 17802,
+   "likes": 5,
+   "created": "2026-12-01T21:51:49.000Z",
+   "modified": "2026-12-02T10:38:21.000Z",
+   "vision": false,
+   "langs": 0,
+   "code": false,
+   "rec": {
+    "q": "Q8_0",
+    "file": "cellgemma-e4b-Q8_0.gguf",
+    "size": 8578090528
+   },
+   "quants": [
+    {
+     "q": "Q6_K",
+     "size": 6795506208
+    },
+    {
+     "q": "Q8_0",
+     "size": 8578090528
+    },
+    {
+     "q": "BF16",
+     "size": 15478416928
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/68f0f8a80a3f1735a2a53c3b/NeL-6vHZKnFoq5WQBAhTE.jpeg"
+  },
+  {
    "id": "openbmb/MiniCPM-OCR-1.0-DSpark-gguf",
    "author": "openbmb",
    "name": "MiniCPM-OCR-1.0-DSpark",
@@ -5478,7 +5552,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "openbmb/MiniCPM-OCR-1.0",
-   "downloads": 17636,
+   "downloads": 17687,
    "likes": 12,
    "created": "2026-10-26T08:46:38.000Z",
    "modified": "2026-11-09T11:07:31.000Z",
@@ -5539,504 +5613,6 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1670387859384-633fe7784b362488336bbfad.png"
   },
   {
-   "id": "bartowski/Qwen3.5-4B-Qwen3.8-27B-Draft-GGUF",
-   "author": "bartowski",
-   "name": "Qwen3.5-4B-Qwen3.8-27B-Draft",
-   "params": 4205751296,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "nvidia-open-model-agreement",
-   "licenseLink": null,
-   "permissive": false,
-   "base": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
-   "downloads": 16680,
-   "likes": 5,
-   "created": "2026-11-17T17:32:22.000Z",
-   "modified": "2026-11-17T17:40:29.000Z",
-   "vision": false,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Qwen3.5-4B-Qwen3.8-27B-Draft-Q4_K_M.gguf",
-    "size": 2724766560
-   },
-   "quants": [
-    {
-     "q": "IQ2_M",
-     "size": 1589570400
-    },
-    {
-     "q": "Q2_K",
-     "size": 1727431520
-    },
-    {
-     "q": "IQ3_XXS",
-     "size": 1898931040
-    },
-    {
-     "q": "Q3_K_S",
-     "size": 1966289760
-    },
-    {
-     "q": "IQ3_XS",
-     "size": 1977369440
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 2069549920
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 2176680800
-    },
-    {
-     "q": "IQ3_M",
-     "size": 2277995360
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 2432619360
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 2547778400
-    },
-    {
-     "q": "Q4_0",
-     "size": 2634337120
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 2724766560
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 2724766560
-    },
-    {
-     "q": "Q4_1",
-     "size": 2838399840
-    },
-    {
-     "q": "Q4_K_L",
-     "size": 2887582560
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 3091532640
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 3283594080
-    },
-    {
-     "q": "Q6_K_S",
-     "size": 3544488800
-    },
-    {
-     "q": "Q6_K",
-     "size": 3687971680
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 3852405600
-    },
-    {
-     "q": "Q8_0",
-     "size": 4482401120
-    },
-    {
-     "q": "BF16",
-     "size": 8424391264
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
-  },
-  {
-   "id": "ibm-granite/granite-switch-4.1-8b-GGUF",
-   "author": "ibm-granite",
-   "name": "granite-switch-4.1-8b",
-   "params": 8974319616,
-   "arch": "graniteswitch",
-   "ctx": 131072,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "ibm-granite/granite-switch-4.1-8b",
-   "downloads": 10524,
-   "likes": 3,
-   "created": "2026-10-22T22:00:51.000Z",
-   "modified": "2026-11-12T18:56:24.000Z",
-   "vision": false,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "granite-switch-4.1-8b-Q4_K_M.gguf",
-    "size": 6412400416
-   },
-   "quants": [
-    {
-     "q": "Q2_K",
-     "size": 4661606176
-    },
-    {
-     "q": "Q3_K_S",
-     "size": 4953896736
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 5474645792
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 5927106336
-    },
-    {
-     "q": "Q4_0",
-     "size": 6012303136
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 6057654048
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 6412400416
-    },
-    {
-     "q": "Q4_1",
-     "size": 6510376736
-    },
-    {
-     "q": "Q5_0",
-     "size": 7008450336
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 7008450336
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 7214561056
-    },
-    {
-     "q": "Q5_1",
-     "size": 7506523936
-    },
-    {
-     "q": "Q6_K",
-     "size": 8066856736
-    },
-    {
-     "q": "Q8_0",
-     "size": 10096444096
-    },
-    {
-     "q": "BF16",
-     "size": 17952911296
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/639bcaa2445b133a4e942436/CEW-OjXkRkDNmTxSu8Egh.png"
-  },
-  {
-   "id": "bartowski/Qwen3.5-0.8B-Qwen3.8-27B-Draft-GGUF",
-   "author": "bartowski",
-   "name": "Qwen3.5-0.8B-Qwen3.8-27B-Draft",
-   "params": 752393024,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "nvidia-open-model-agreement",
-   "licenseLink": null,
-   "permissive": false,
-   "base": "nvidia/Qwen3.5-0.8B-Qwen3.8-27B-Draft",
-   "downloads": 8458,
-   "likes": 2,
-   "created": "2026-11-17T17:40:10.000Z",
-   "modified": "2026-11-17T17:42:27.000Z",
-   "vision": false,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Qwen3.5-0.8B-Qwen3.8-27B-Draft-Q4_K_M.gguf",
-    "size": 503507584
-   },
-   "quants": [
-    {
-     "q": "Q2_K",
-     "size": 345123456
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 407472768
-    },
-    {
-     "q": "IQ3_M",
-     "size": 420063872
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 464910976
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 480746112
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 501865088
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 503507584
-    },
-    {
-     "q": "Q4_0",
-     "size": 513739392
-    },
-    {
-     "q": "Q4_K_L",
-     "size": 528575104
-    },
-    {
-     "q": "Q4_1",
-     "size": 542448256
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 577682048
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 604469888
-    },
-    {
-     "q": "Q6_K_S",
-     "size": 640887424
-    },
-    {
-     "q": "Q6_K",
-     "size": 661330560
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 683551360
-    },
-    {
-     "q": "Q8_0",
-     "size": 811842176
-    },
-    {
-     "q": "BF16",
-     "size": 1516743040
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
-  },
-  {
-   "id": "maternion/Inkling-2-Mini-DFlash2-GGUF",
-   "author": "maternion",
-   "name": "Inkling-2-Mini-DFlash2",
-   "params": 494491136,
-   "arch": "dflash",
-   "ctx": 1048576,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "incoai/Inkling-2-Mini-DFlash2",
-   "downloads": 7899,
-   "likes": 6,
-   "created": "2026-11-26T13:35:41.000Z",
-   "modified": "2026-12-03T11:24:44.000Z",
-   "vision": false,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Inkling-2-Mini-DFlash2-Draft-Q4_K_M.gguf",
-    "size": 299939232
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 299939232
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 357164064
-    },
-    {
-     "q": "Q6_K",
-     "size": 417965472
-    },
-    {
-     "q": "Q8_0",
-     "size": 537695136
-    },
-    {
-     "q": "BF16",
-     "size": 1001164896
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6890cfc61cb75b5d76290806/cxX9tJL6azmMg9XCOI8rA.png"
-  },
-  {
-   "id": "galinilin/cellgemma-e4b-GGUF",
-   "author": "galinilin",
-   "name": "cellgemma-e4b",
-   "params": 7730531626,
-   "arch": "gemma4",
-   "ctx": 131072,
-   "license": "apache-2.0",
-   "licenseLink": "https://ai.google.dev/gemma/apache_2",
-   "permissive": true,
-   "base": "google/cellgemma-e4b",
-   "downloads": 7829,
-   "likes": 5,
-   "created": "2026-12-01T21:51:49.000Z",
-   "modified": "2026-12-02T10:38:21.000Z",
-   "vision": false,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q8_0",
-    "file": "cellgemma-e4b-Q8_0.gguf",
-    "size": 8578090528
-   },
-   "quants": [
-    {
-     "q": "Q6_K",
-     "size": 6795506208
-    },
-    {
-     "q": "Q8_0",
-     "size": 8578090528
-    },
-    {
-     "q": "BF16",
-     "size": 15478416928
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/68f0f8a80a3f1735a2a53c3b/NeL-6vHZKnFoq5WQBAhTE.jpeg"
-  },
-  {
-   "id": "bartowski/occ-ai_OCC-4B-GGUF",
-   "author": "bartowski",
-   "name": "occ-ai_OCC-4B",
-   "params": 4326350848,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": "https://huggingface.co/occ-ai/OCC-4B/blob/main/LICENSE",
-   "permissive": true,
-   "base": "occ-ai/OCC-4B",
-   "downloads": 7464,
-   "likes": 1,
-   "created": "2026-11-29T08:17:24.000Z",
-   "modified": "2026-11-29T08:24:30.000Z",
-   "vision": true,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "occ-ai_OCC-4B-Q4_K_M.gguf",
-    "size": 2804466944
-   },
-   "quants": [
-    {
-     "q": "IQ2_M",
-     "size": 1653828864
-    },
-    {
-     "q": "Q2_K",
-     "size": 1802769664
-    },
-    {
-     "q": "IQ3_XXS",
-     "size": 1975579904
-    },
-    {
-     "q": "Q3_K_S",
-     "size": 2035463424
-    },
-    {
-     "q": "IQ3_XS",
-     "size": 2050209024
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 2146956544
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 2244564224
-    },
-    {
-     "q": "IQ3_M",
-     "size": 2334717184
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 2501649664
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 2617279744
-    },
-    {
-     "q": "Q4_0",
-     "size": 2702220544
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 2786465024
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 2804466944
-    },
-    {
-     "q": "Q4_1",
-     "size": 2906283264
-    },
-    {
-     "q": "Q4_K_L",
-     "size": 2982233344
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 3154746624
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 3357007104
-    },
-    {
-     "q": "Q6_K_S",
-     "size": 3611737344
-    },
-    {
-     "q": "Q6_K",
-     "size": 3757759744
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 3920289024
-    },
-    {
-     "q": "Q8_0",
-     "size": 4610577664
-    },
-    {
-     "q": "BF16",
-     "size": 8665617408
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
-  },
-  {
    "id": "bartowski/allenai_DR-Tulu2-4B-GGUF",
    "author": "bartowski",
    "name": "allenai_DR-Tulu2-4B",
@@ -6047,7 +5623,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "allenai/DR-Tulu2-4B",
-   "downloads": 7440,
+   "downloads": 11747,
    "likes": 8,
    "created": "2026-12-01T20:25:47.000Z",
    "modified": "2026-12-01T20:33:50.000Z",
@@ -6152,6 +5728,349 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
   },
   {
+   "id": "ibm-granite/granite-switch-4.1-8b-GGUF",
+   "author": "ibm-granite",
+   "name": "granite-switch-4.1-8b",
+   "params": 8974319616,
+   "arch": "graniteswitch",
+   "ctx": 131072,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "ibm-granite/granite-switch-4.1-8b",
+   "downloads": 10769,
+   "likes": 3,
+   "created": "2026-10-22T22:00:51.000Z",
+   "modified": "2026-11-12T18:56:24.000Z",
+   "vision": false,
+   "langs": 0,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "granite-switch-4.1-8b-Q4_K_M.gguf",
+    "size": 6412400416
+   },
+   "quants": [
+    {
+     "q": "Q2_K",
+     "size": 4661606176
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 4953896736
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 5474645792
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 5927106336
+    },
+    {
+     "q": "Q4_0",
+     "size": 6012303136
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 6057654048
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 6412400416
+    },
+    {
+     "q": "Q4_1",
+     "size": 6510376736
+    },
+    {
+     "q": "Q5_0",
+     "size": 7008450336
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 7008450336
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 7214561056
+    },
+    {
+     "q": "Q5_1",
+     "size": 7506523936
+    },
+    {
+     "q": "Q6_K",
+     "size": 8066856736
+    },
+    {
+     "q": "Q8_0",
+     "size": 10096444096
+    },
+    {
+     "q": "BF16",
+     "size": 17952911296
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/639bcaa2445b133a4e942436/CEW-OjXkRkDNmTxSu8Egh.png"
+  },
+  {
+   "id": "kaitchup/Inkling-2-Mini-chimachima-kaiPTQ",
+   "author": "kaitchup",
+   "name": "Inkling-2-Mini-chimachima-kaiPTQ",
+   "params": 5649652224,
+   "arch": "inkling2_loop",
+   "ctx": 1048576,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "thinkingmachines/Inkling-2-Mini",
+   "downloads": 9790,
+   "likes": 9,
+   "created": "2026-11-23T07:04:10.000Z",
+   "modified": "2026-12-04T02:35:49.000Z",
+   "vision": true,
+   "langs": 0,
+   "code": false,
+   "rec": {
+    "q": "Q8_0",
+    "file": "dspark-Inkling-2-Mini-Q8_0.gguf",
+    "size": 402278560
+   },
+   "quants": [
+    {
+     "q": "Q8_0",
+     "size": 402278560
+    },
+    {
+     "q": "Q2_K_XXS",
+     "size": 6497879168
+    },
+    {
+     "q": "Q2_K_S",
+     "size": 7998249504
+    },
+    {
+     "q": "Q2_K_XS",
+     "size": 7998249504
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 9998677280
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 11998715360
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/64b93e6bd6c468ac7536607e/GWUPyHVq1qIm46MASrmBx.png"
+  },
+  {
+   "id": "Jackrong/Qwopus3.5-9B-Coder-Flash-v2-GGUF",
+   "author": "Jackrong",
+   "name": "Qwopus3.5-9B-Coder-Flash-v2",
+   "params": 9197093888,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "Jackrong/Qwopus3.5-9B-Coder-Flash-v2",
+   "downloads": 9584,
+   "likes": 9,
+   "created": "2026-11-23T03:59:17.000Z",
+   "modified": "2026-11-30T16:34:08.000Z",
+   "vision": false,
+   "langs": 6,
+   "code": true,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Qwopus3.5-9B-Coder-Flash-v2-Q4_K_M.gguf",
+    "size": 5780090496
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 5780090496
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 6642544256
+    },
+    {
+     "q": "Q6_K",
+     "size": 7558901376
+    },
+    {
+     "q": "Q8_0",
+     "size": 9786060416
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/66309bd090589b7c65950665/RcOk7ysh7nEt5YlHHzauj.jpeg"
+  },
+  {
+   "id": "maternion/Inkling-2-Mini-DFlash2-GGUF",
+   "author": "maternion",
+   "name": "Inkling-2-Mini-DFlash2",
+   "params": 494491136,
+   "arch": "dflash",
+   "ctx": 1048576,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "incoai/Inkling-2-Mini-DFlash2",
+   "downloads": 9411,
+   "likes": 6,
+   "created": "2026-11-26T13:35:41.000Z",
+   "modified": "2026-12-03T11:24:44.000Z",
+   "vision": false,
+   "langs": 0,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Inkling-2-Mini-DFlash2-Draft-Q4_K_M.gguf",
+    "size": 299939232
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 299939232
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 357164064
+    },
+    {
+     "q": "Q6_K",
+     "size": 417965472
+    },
+    {
+     "q": "Q8_0",
+     "size": 537695136
+    },
+    {
+     "q": "BF16",
+     "size": 1001164896
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6890cfc61cb75b5d76290806/cxX9tJL6azmMg9XCOI8rA.png"
+  },
+  {
+   "id": "bartowski/occ-ai_OCC-4B-GGUF",
+   "author": "bartowski",
+   "name": "occ-ai_OCC-4B",
+   "params": 4326350848,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": "https://huggingface.co/occ-ai/OCC-4B/blob/main/LICENSE",
+   "permissive": true,
+   "base": "occ-ai/OCC-4B",
+   "downloads": 7696,
+   "likes": 1,
+   "created": "2026-11-29T08:17:24.000Z",
+   "modified": "2026-11-29T08:24:30.000Z",
+   "vision": true,
+   "langs": 0,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "occ-ai_OCC-4B-Q4_K_M.gguf",
+    "size": 2804466944
+   },
+   "quants": [
+    {
+     "q": "IQ2_M",
+     "size": 1653828864
+    },
+    {
+     "q": "Q2_K",
+     "size": 1802769664
+    },
+    {
+     "q": "IQ3_XXS",
+     "size": 1975579904
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 2035463424
+    },
+    {
+     "q": "IQ3_XS",
+     "size": 2050209024
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 2146956544
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 2244564224
+    },
+    {
+     "q": "IQ3_M",
+     "size": 2334717184
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 2501649664
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 2617279744
+    },
+    {
+     "q": "Q4_0",
+     "size": 2702220544
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 2786465024
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 2804466944
+    },
+    {
+     "q": "Q4_1",
+     "size": 2906283264
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 2982233344
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 3154746624
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 3357007104
+    },
+    {
+     "q": "Q6_K_S",
+     "size": 3611737344
+    },
+    {
+     "q": "Q6_K",
+     "size": 3757759744
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 3920289024
+    },
+    {
+     "q": "Q8_0",
+     "size": 4610577664
+    },
+    {
+     "q": "BF16",
+     "size": 8665617408
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+  },
+  {
    "id": "bartowski/KORMo-VL_KORMo-Web-4B-GGUF",
    "author": "bartowski",
    "name": "KORMo-VL_KORMo-Web-4B",
@@ -6162,7 +6081,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "KORMo-VL/KORMo-Web-4B",
-   "downloads": 7226,
+   "downloads": 7421,
    "likes": 2,
    "created": "2026-11-17T17:46:35.000Z",
    "modified": "2026-11-17T17:53:59.000Z",
@@ -6267,49 +6186,6 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
   },
   {
-   "id": "Jackrong/Qwopus3.5-9B-Coder-Flash-v2-GGUF",
-   "author": "Jackrong",
-   "name": "Qwopus3.5-9B-Coder-Flash-v2",
-   "params": 9197093888,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "Jackrong/Qwopus3.5-9B-Coder-Flash-v2",
-   "downloads": 7215,
-   "likes": 8,
-   "created": "2026-11-23T03:59:17.000Z",
-   "modified": "2026-11-30T16:34:08.000Z",
-   "vision": false,
-   "langs": 6,
-   "code": true,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Qwopus3.5-9B-Coder-Flash-v2-Q4_K_M.gguf",
-    "size": 5780090496
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 5780090496
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 6642544256
-    },
-    {
-     "q": "Q6_K",
-     "size": 7558901376
-    },
-    {
-     "q": "Q8_0",
-     "size": 9786060416
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/66309bd090589b7c65950665/RcOk7ysh7nEt5YlHHzauj.jpeg"
-  },
-  {
    "id": "bartowski/fabriciocarraro_LFM3-1.7B-BR-GGUF",
    "author": "bartowski",
    "name": "fabriciocarraro_LFM3-1.7B-BR",
@@ -6320,7 +6196,7 @@
    "licenseLink": "https://huggingface.co/bartowski/fabriciocarraro_LFM3-1.7B-BR-GGUF/blob/main/LICENSE",
    "permissive": false,
    "base": "fabriciocarraro/LFM3-1.7B-BR",
-   "downloads": 7090,
+   "downloads": 7274,
    "likes": 0,
    "created": "2026-11-29T09:44:26.000Z",
    "modified": "2026-11-29T09:48:21.000Z",
@@ -6435,7 +6311,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "AminiTech/Soma-1X-lite",
-   "downloads": 6695,
+   "downloads": 6789,
    "likes": 4,
    "created": "2026-11-27T19:24:39.000Z",
    "modified": "2026-11-27T19:29:14.000Z",
@@ -6550,7 +6426,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-BF16",
-   "downloads": 6043,
+   "downloads": 6181,
    "likes": 8,
    "created": "2026-10-23T15:35:59.000Z",
    "modified": "2026-11-12T09:59:03.000Z",
@@ -6575,1118 +6451,6 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/63148d3b996c52bf0142cdbe/HXyNkyB0_nHI5WDNdiKHZ.png"
   },
   {
-   "id": "bartowski/Lythri_Lythri-Wink-2B-GGUF",
-   "author": "bartowski",
-   "name": "Lythri_Lythri-Wink-2B",
-   "params": 2522816415,
-   "arch": "gemma4",
-   "ctx": 131072,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "Lythri/Lythri-Wink-2B",
-   "downloads": 4926,
-   "likes": 0,
-   "created": "2026-11-17T17:42:02.000Z",
-   "modified": "2026-11-17T17:46:29.000Z",
-   "vision": false,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Lythri_Lythri-Wink-2B-Q4_K_M.gguf",
-    "size": 2489728864
-   },
-   "quants": [
-    {
-     "q": "Q4_K_L",
-     "size": 2197176160
-    },
-    {
-     "q": "IQ2_M",
-     "size": 2262969568
-    },
-    {
-     "q": "IQ3_XXS",
-     "size": 2292672800
-    },
-    {
-     "q": "Q2_K",
-     "size": 2312285984
-    },
-    {
-     "q": "IQ3_XS",
-     "size": 2355536864
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 2390977888
-    },
-    {
-     "q": "IQ3_M",
-     "size": 2391469408
-    },
-    {
-     "q": "Q4_0",
-     "size": 2472872800
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 2474596192
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 2489728864
-    },
-    {
-     "q": "Q4_1",
-     "size": 2519647072
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 2583513952
-    },
-    {
-     "q": "Q6_K",
-     "size": 2710719776
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 2808237344
-    },
-    {
-     "q": "Q8_0",
-     "size": 2957536096
-    },
-    {
-     "q": "BF16",
-     "size": 5061948000
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
-  },
-  {
-   "id": "bartowski/openharness_Qwen3.5-4B-CalibForge500-E5-20261125-GGUF",
-   "author": "bartowski",
-   "name": "openharness_Qwen3.5-4B-CalibForge500-E5-20261125",
-   "params": 4205751296,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "openharness/Qwen3.5-4B-CalibForge500-E5-20261125",
-   "downloads": 4812,
-   "likes": 1,
-   "created": "2026-11-28T01:34:56.000Z",
-   "modified": "2026-11-28T01:41:56.000Z",
-   "vision": true,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "openharness_Qwen3.5-4B-CalibForge500-E5-20261125-Q4_K_M.gguf",
-    "size": 2736583776
-   },
-   "quants": [
-    {
-     "q": "IQ2_M",
-     "size": 1585945696
-    },
-    {
-     "q": "Q2_K",
-     "size": 1734886496
-    },
-    {
-     "q": "IQ3_XXS",
-     "size": 1907696736
-    },
-    {
-     "q": "Q3_K_S",
-     "size": 1967580256
-    },
-    {
-     "q": "IQ3_XS",
-     "size": 1982325856
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 2079073376
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 2176681056
-    },
-    {
-     "q": "IQ3_M",
-     "size": 2266834016
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 2433766496
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 2549396576
-    },
-    {
-     "q": "Q4_0",
-     "size": 2634337376
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 2718581856
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 2736583776
-    },
-    {
-     "q": "Q4_1",
-     "size": 2838400096
-    },
-    {
-     "q": "Q4_K_L",
-     "size": 2914350176
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 3086863456
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 3289123936
-    },
-    {
-     "q": "Q6_K_S",
-     "size": 3543854176
-    },
-    {
-     "q": "Q6_K",
-     "size": 3689876576
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 3852405856
-    },
-    {
-     "q": "Q8_0",
-     "size": 4482401376
-    },
-    {
-     "q": "BF16",
-     "size": 8424391488
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
-  },
-  {
-   "id": "ggml-org/Mage-VL-Cowork-GGUF",
-   "author": "ggml-org",
-   "name": "Mage-VL-Cowork",
-   "params": 4411424256,
-   "arch": "qwen3",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "microsoft/Mage-VL-Cowork",
-   "downloads": 4481,
-   "likes": 4,
-   "created": "2026-11-07T18:51:10.000Z",
-   "modified": "2026-11-07T18:51:21.000Z",
-   "vision": true,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Mage-VL-Cowork-Q4_K_M.gguf",
-    "size": 2716070080
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 2716070080
-    },
-    {
-     "q": "Q8_0",
-     "size": 4693672640
-    },
-    {
-     "q": "BF16",
-     "size": 8829199040
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/63148d3b996c52bf0142cdbe/HXyNkyB0_nHI5WDNdiKHZ.png"
-  },
-  {
-   "id": "xtools-at/LFM3-1.7B-Claude-Opus-Reasoning-Distilled-GGUF",
-   "author": "xtools-at",
-   "name": "LFM3-1.7B-Claude-Opus-Reasoning-Distilled",
-   "params": 1728801600,
-   "arch": "lfm3",
-   "ctx": 262144,
-   "license": "lfm1.0",
-   "licenseLink": null,
-   "permissive": false,
-   "base": "xtools-at/LFM3-1.7B-Claude-Opus-Reasoning-Distilled",
-   "downloads": 4200,
-   "likes": 6,
-   "created": "2026-11-05T00:07:19.000Z",
-   "modified": "2026-11-05T20:14:42.000Z",
-   "vision": false,
-   "langs": 16,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "LFM3-1.7B-AgentOrange-Claude-Code-2xMerge.Q4_K_M.gguf",
-    "size": 1099627232
-   },
-   "quants": [
-    {
-     "q": "Q2_K_L",
-     "size": 813641952
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 1099627232
-    },
-    {
-     "q": "Q6_K",
-     "size": 1427637728
-    },
-    {
-     "q": "Q8_0",
-     "size": 1846237920
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6a27f989cbc5de730449235d/Xz6fliMHyU-NQHX_ot0cJ.jpeg"
-  },
-  {
-   "id": "bartowski/KORMo-VL_KORMo-Web-9B-GGUF",
-   "author": "bartowski",
-   "name": "KORMo-VL_KORMo-Web-9B",
-   "params": 8953803264,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "KORMo-VL/KORMo-Web-9B",
-   "downloads": 3733,
-   "likes": 0,
-   "created": "2026-11-21T15:11:16.000Z",
-   "modified": "2026-11-21T15:22:54.000Z",
-   "vision": true,
-   "langs": 2,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "KORMo-VL_KORMo-Web-9B-Q4_K_M.gguf",
-    "size": 5841050432
-   },
-   "quants": [
-    {
-     "q": "IQ2_M",
-     "size": 3529169728
-    },
-    {
-     "q": "Q2_K",
-     "size": 3644513088
-    },
-    {
-     "q": "IQ3_XXS",
-     "size": 4129495872
-    },
-    {
-     "q": "Q3_K_S",
-     "size": 4252408640
-    },
-    {
-     "q": "IQ3_XS",
-     "size": 4276099904
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 4480146240
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 4644870976
-    },
-    {
-     "q": "IQ3_M",
-     "size": 4846787392
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 5227633472
-    },
-    {
-     "q": "Q4_0",
-     "size": 5461203776
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 5483682624
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 5813132096
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 5841050432
-    },
-    {
-     "q": "Q4_1",
-     "size": 5923625792
-    },
-    {
-     "q": "Q4_K_L",
-     "size": 6233742144
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 6494182208
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 6886087488
-    },
-    {
-     "q": "Q6_K_S",
-     "size": 7509285696
-    },
-    {
-     "q": "Q6_K",
-     "size": 7789648704
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 8102517568
-    },
-    {
-     "q": "Q8_0",
-     "size": 9527499584
-    },
-    {
-     "q": "BF16",
-     "size": 17920694848
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
-  },
-  {
-   "id": "bartowski/moganai_MoganOCR-TR-1.5-GGUF",
-   "author": "bartowski",
-   "name": "moganai_MoganOCR-TR-1.5",
-   "params": 1881825088,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "moganai/MoganOCR-TR-1.5",
-   "downloads": 3526,
-   "likes": 0,
-   "created": "2026-11-24T10:45:33.000Z",
-   "modified": "2026-11-24T10:54:06.000Z",
-   "vision": true,
-   "langs": 2,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "moganai_MoganOCR-TR-1.5-Q4_K_M.gguf",
-    "size": 1239955968
-   },
-   "quants": [
-    {
-     "q": "IQ2_M",
-     "size": 727718400
-    },
-    {
-     "q": "Q2_K",
-     "size": 818952704
-    },
-    {
-     "q": "IQ3_XXS",
-     "size": 891107840
-    },
-    {
-     "q": "Q3_K_S",
-     "size": 912636416
-    },
-    {
-     "q": "IQ3_XS",
-     "size": 918649344
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 955316736
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 995965440
-    },
-    {
-     "q": "IQ3_M",
-     "size": 1035532800
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 1125104128
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 1169578496
-    },
-    {
-     "q": "Q4_0",
-     "size": 1228044800
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 1233336832
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 1239955968
-    },
-    {
-     "q": "Q4_1",
-     "size": 1308072448
-    },
-    {
-     "q": "Q4_K_L",
-     "size": 1314863616
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 1411570176
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 1486608896
-    },
-    {
-     "q": "Q6_K_S",
-     "size": 1585535488
-    },
-    {
-     "q": "Q6_K",
-     "size": 1641404928
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 1703369216
-    },
-    {
-     "q": "Q8_0",
-     "size": 2012011008
-    },
-    {
-     "q": "BF16",
-     "size": 3775707392
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
-  },
-  {
-   "id": "bartowski/Spellguard_Spellguard-1.0-8B-GGUF",
-   "author": "bartowski",
-   "name": "Spellguard_Spellguard-1.0-8B",
-   "params": 8190735360,
-   "arch": "qwen3",
-   "ctx": 32768,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "Spellguard/Spellguard-1.0-8B",
-   "downloads": 3083,
-   "likes": 0,
-   "created": "2026-11-22T21:02:29.000Z",
-   "modified": "2026-11-22T21:12:52.000Z",
-   "vision": false,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Spellguard_Spellguard-1.0-8B-Q4_K_M.gguf",
-    "size": 5211519584
-   },
-   "quants": [
-    {
-     "q": "IQ2_M",
-     "size": 3139902048
-    },
-    {
-     "q": "Q2_K",
-     "size": 3299580512
-    },
-    {
-     "q": "IQ3_XXS",
-     "size": 3684387424
-    },
-    {
-     "q": "Q3_K_S",
-     "size": 3870902880
-    },
-    {
-     "q": "IQ3_XS",
-     "size": 3886434912
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 4039428704
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 4230695520
-    },
-    {
-     "q": "IQ3_M",
-     "size": 4475767392
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 4688034400
-    },
-    {
-     "q": "Q4_0",
-     "size": 4865194592
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 4928043616
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 5178456672
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 5211519584
-    },
-    {
-     "q": "Q4_1",
-     "size": 5306743392
-    },
-    {
-     "q": "Q4_K_L",
-     "size": 5586123360
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 5891848800
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 6242794080
-    },
-    {
-     "q": "Q6_K_S",
-     "size": 6857960032
-    },
-    {
-     "q": "Q6_K",
-     "size": 7140354656
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 7457286752
-    },
-    {
-     "q": "Q8_0",
-     "size": 8709524064
-    },
-    {
-     "q": "BF16",
-     "size": 16388049216
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
-  },
-  {
-   "id": "bartowski/Saathimed_AxonMed-7B-Flash-GGUF",
-   "author": "bartowski",
-   "name": "Saathimed_AxonMed-7B-Flash",
-   "params": 7615616512,
-   "arch": "qwen2",
-   "ctx": 32768,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "Saathimed/AxonMed-7B-Flash",
-   "downloads": 2870,
-   "likes": 1,
-   "created": "2026-11-21T23:17:41.000Z",
-   "modified": "2026-11-21T23:27:18.000Z",
-   "vision": false,
-   "langs": 7,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Saathimed_AxonMed-7B-Flash-Q4_K_M.gguf",
-    "size": 4780817952
-   },
-   "quants": [
-    {
-     "q": "IQ2_M",
-     "size": 2975628832
-    },
-    {
-     "q": "Q2_K",
-     "size": 3104452128
-    },
-    {
-     "q": "IQ3_XXS",
-     "size": 3218882080
-    },
-    {
-     "q": "IQ3_XS",
-     "size": 3435771424
-    },
-    {
-     "q": "Q3_K_S",
-     "size": 3562616352
-    },
-    {
-     "q": "IQ3_M",
-     "size": 3650682400
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 3881391648
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 4113749536
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 4277280288
-    },
-    {
-     "q": "Q4_0",
-     "size": 4490485280
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 4491001376
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 4506426912
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 4780817952
-    },
-    {
-     "q": "Q4_1",
-     "size": 4908408352
-    },
-    {
-     "q": "Q4_K_L",
-     "size": 5185308192
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 5339061792
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 5523308064
-    },
-    {
-     "q": "Q6_K",
-     "size": 6403524128
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 6667507232
-    },
-    {
-     "q": "Q8_0",
-     "size": 8098526752
-    },
-    {
-     "q": "BF16",
-     "size": 15237854496
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
-  },
-  {
-   "id": "bartowski/WeMM-Ecom-0.8B-GGUF",
-   "author": "bartowski",
-   "name": "WeMM-Ecom-0.8B",
-   "params": 752393024,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": "https://huggingface.co/tencent/WeMM-Ecom-0.8B/blob/main/LICENSE",
-   "permissive": true,
-   "base": "tencent/WeMM-Ecom-0.8B",
-   "downloads": 2845,
-   "likes": 1,
-   "created": "2026-11-24T14:03:06.000Z",
-   "modified": "2026-11-24T14:05:39.000Z",
-   "vision": true,
-   "langs": 2,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "WeMM-Ecom-0.8B-Q4_K_M.gguf",
-    "size": 503507616
-   },
-   "quants": [
-    {
-     "q": "Q2_K",
-     "size": 345123488
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 407472800
-    },
-    {
-     "q": "IQ3_M",
-     "size": 420063904
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 464911008
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 480746144
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 501865120
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 503507616
-    },
-    {
-     "q": "Q4_0",
-     "size": 513739424
-    },
-    {
-     "q": "Q4_K_L",
-     "size": 528575136
-    },
-    {
-     "q": "Q4_1",
-     "size": 542448288
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 577682080
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 604469920
-    },
-    {
-     "q": "Q6_K_S",
-     "size": 640887456
-    },
-    {
-     "q": "Q6_K",
-     "size": 661330592
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 683551392
-    },
-    {
-     "q": "Q8_0",
-     "size": 811842208
-    },
-    {
-     "q": "BF16",
-     "size": 1516743104
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
-  },
-  {
-   "id": "ibm-granite/granite-vision-5.0-4b-GGUF",
-   "author": "ibm-granite",
-   "name": "granite-vision-5.0-4b",
-   "params": 3402836480,
-   "arch": "granite",
-   "ctx": 131072,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "ibm-granite/granite-vision-5.0-4b",
-   "downloads": 2286,
-   "likes": 18,
-   "created": "2026-12-01T22:49:13.000Z",
-   "modified": "2026-12-02T21:17:54.000Z",
-   "vision": true,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "granite-vision-5.0-4b-Q4_K_M.gguf",
-    "size": 2099508800
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 2099508800
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 2437019200
-    },
-    {
-     "q": "Q6_K",
-     "size": 2795624000
-    },
-    {
-     "q": "Q8_0",
-     "size": 3619698240
-    },
-    {
-     "q": "BF16",
-     "size": 6809663040
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/639bcaa2445b133a4e942436/CEW-OjXkRkDNmTxSu8Egh.png"
-  },
-  {
-   "id": "bartowski/Saathimed_AxonMed-7B-Thinking-GGUF",
-   "author": "bartowski",
-   "name": "Saathimed_AxonMed-7B-Thinking",
-   "params": 7615616512,
-   "arch": "qwen2",
-   "ctx": 32768,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "Saathimed/AxonMed-7B-Thinking",
-   "downloads": 2223,
-   "likes": 0,
-   "created": "2026-11-21T17:07:13.000Z",
-   "modified": "2026-11-21T17:18:04.000Z",
-   "vision": false,
-   "langs": 7,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Saathimed_AxonMed-7B-Thinking-Q4_K_M.gguf",
-    "size": 4780818272
-   },
-   "quants": [
-    {
-     "q": "IQ2_M",
-     "size": 2975629152
-    },
-    {
-     "q": "Q2_K",
-     "size": 3104452448
-    },
-    {
-     "q": "IQ3_XXS",
-     "size": 3218882400
-    },
-    {
-     "q": "IQ3_XS",
-     "size": 3435771744
-    },
-    {
-     "q": "Q3_K_S",
-     "size": 3562616672
-    },
-    {
-     "q": "IQ3_M",
-     "size": 3650682720
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 3881391968
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 4113749856
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 4277280608
-    },
-    {
-     "q": "Q4_0",
-     "size": 4490485600
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 4491001696
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 4506427232
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 4780818272
-    },
-    {
-     "q": "Q4_1",
-     "size": 4908408672
-    },
-    {
-     "q": "Q4_K_L",
-     "size": 5185308512
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 5339062112
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 5523308384
-    },
-    {
-     "q": "Q6_K",
-     "size": 6403524448
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 6667507552
-    },
-    {
-     "q": "Q8_0",
-     "size": 8098527072
-    },
-    {
-     "q": "BF16",
-     "size": 15237854784
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
-  },
-  {
-   "id": "bartowski/allenai_molmoweb2_4B-GGUF",
-   "author": "bartowski",
-   "name": "allenai_molmoweb2_4B",
-   "params": 4205751296,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "allenai/molmoweb2_4B",
-   "downloads": 1630,
-   "likes": 1,
-   "created": "2026-12-03T02:07:15.000Z",
-   "modified": "2026-12-03T02:14:11.000Z",
-   "vision": true,
-   "langs": 1,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "allenai_molmoweb2_4B-Q4_K_M.gguf",
-    "size": 2736584640
-   },
-   "quants": [
-    {
-     "q": "IQ2_M",
-     "size": 1585946560
-    },
-    {
-     "q": "Q2_K",
-     "size": 1734887360
-    },
-    {
-     "q": "IQ3_XXS",
-     "size": 1907697600
-    },
-    {
-     "q": "Q3_K_S",
-     "size": 1967581120
-    },
-    {
-     "q": "IQ3_XS",
-     "size": 1982326720
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 2079074240
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 2176681920
-    },
-    {
-     "q": "IQ3_M",
-     "size": 2266834880
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 2433767360
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 2549397440
-    },
-    {
-     "q": "Q4_0",
-     "size": 2634338240
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 2718582720
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 2736584640
-    },
-    {
-     "q": "Q4_1",
-     "size": 2838400960
-    },
-    {
-     "q": "Q4_K_L",
-     "size": 2914351040
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 3086864320
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 3289124800
-    },
-    {
-     "q": "Q6_K_S",
-     "size": 3543855040
-    },
-    {
-     "q": "Q6_K",
-     "size": 3689877440
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 3852406720
-    },
-    {
-     "q": "Q8_0",
-     "size": 4482402240
-    },
-    {
-     "q": "BF16",
-     "size": 8424392384
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
-  },
-  {
    "id": "bartowski/allenai_molmoweb2_9B-GGUF",
    "author": "bartowski",
    "name": "allenai_molmoweb2_9B",
@@ -7697,7 +6461,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "allenai/molmoweb2_9B",
-   "downloads": 1603,
+   "downloads": 5408,
    "likes": 0,
    "created": "2026-12-03T01:55:56.000Z",
    "modified": "2026-12-03T02:07:57.000Z",
@@ -7802,624 +6566,432 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
   },
   {
-   "id": "luvette/Nemotron-3.5-Bolt-E4B-unlocked-GGUF",
-   "author": "luvette",
-   "name": "Nemotron-3.5-Bolt-E4B-unlocked",
-   "params": 7518069290,
-   "arch": "gemma4",
-   "ctx": 65536,
-   "license": "openmdw-1.1",
-   "licenseLink": "https://openmdw.ai/license/1-1/",
-   "permissive": false,
-   "base": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
-   "downloads": 1415,
-   "likes": 6,
-   "created": "2026-11-21T08:55:08.000Z",
-   "modified": "2026-11-21T09:05:30.000Z",
-   "vision": false,
-   "langs": 1,
+   "id": "ggml-org/Mage-VL-Cowork-GGUF",
+   "author": "ggml-org",
+   "name": "Mage-VL-Cowork",
+   "params": 4411424256,
+   "arch": "qwen3",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "microsoft/Mage-VL-Cowork",
+   "downloads": 5072,
+   "likes": 4,
+   "created": "2026-11-07T18:51:10.000Z",
+   "modified": "2026-11-07T18:51:21.000Z",
+   "vision": true,
+   "langs": 0,
    "code": false,
    "rec": {
     "q": "Q4_K_M",
-    "file": "Nemotron-3.5-Bolt-E4B-unlocked-Q4_K_M.gguf",
-    "size": 5335293952
+    "file": "Mage-VL-Cowork-Q4_K_M.gguf",
+    "size": 2716070080
    },
    "quants": [
     {
      "q": "Q4_K_M",
-     "size": 5335293952
+     "size": 2716070080
+    },
+    {
+     "q": "Q8_0",
+     "size": 4693672640
+    },
+    {
+     "q": "BF16",
+     "size": 8829199040
     }
    ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/FRz33Tqe414AZ1Cfr1ug8.jpeg"
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/63148d3b996c52bf0142cdbe/HXyNkyB0_nHI5WDNdiKHZ.png"
   },
   {
-   "id": "Maxinger15/LunaraHome-Gemma4-E4B-GGUF",
-   "author": "Maxinger15",
-   "name": "LunaraHome-Gemma4-E4B",
-   "params": 7463013674,
-   "arch": "gemma4",
+   "id": "bartowski/openharness_Qwen3.5-4B-CalibForge500-E5-20261125-GGUF",
+   "author": "bartowski",
+   "name": "openharness_Qwen3.5-4B-CalibForge500-E5-20261125",
+   "params": 4205751296,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "openharness/Qwen3.5-4B-CalibForge500-E5-20261125",
+   "downloads": 4908,
+   "likes": 1,
+   "created": "2026-11-28T01:34:56.000Z",
+   "modified": "2026-11-28T01:41:56.000Z",
+   "vision": true,
+   "langs": 0,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "openharness_Qwen3.5-4B-CalibForge500-E5-20261125-Q4_K_M.gguf",
+    "size": 2736583776
+   },
+   "quants": [
+    {
+     "q": "IQ2_M",
+     "size": 1585945696
+    },
+    {
+     "q": "Q2_K",
+     "size": 1734886496
+    },
+    {
+     "q": "IQ3_XXS",
+     "size": 1907696736
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 1967580256
+    },
+    {
+     "q": "IQ3_XS",
+     "size": 1982325856
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 2079073376
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 2176681056
+    },
+    {
+     "q": "IQ3_M",
+     "size": 2266834016
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 2433766496
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 2549396576
+    },
+    {
+     "q": "Q4_0",
+     "size": 2634337376
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 2718581856
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 2736583776
+    },
+    {
+     "q": "Q4_1",
+     "size": 2838400096
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 2914350176
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 3086863456
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 3289123936
+    },
+    {
+     "q": "Q6_K_S",
+     "size": 3543854176
+    },
+    {
+     "q": "Q6_K",
+     "size": 3689876576
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 3852405856
+    },
+    {
+     "q": "Q8_0",
+     "size": 4482401376
+    },
+    {
+     "q": "BF16",
+     "size": 8424391488
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+  },
+  {
+   "id": "ibm-granite/granite-vision-5.0-4b-GGUF",
+   "author": "ibm-granite",
+   "name": "granite-vision-5.0-4b",
+   "params": 3402836480,
+   "arch": "granite",
    "ctx": 131072,
    "license": "apache-2.0",
    "licenseLink": null,
    "permissive": true,
-   "base": "Maxinger15/LunaraHome-Gemma4-E4B",
-   "downloads": 1366,
-   "likes": 3,
-   "created": "2026-11-29T19:24:37.000Z",
-   "modified": "2026-11-29T19:49:03.000Z",
-   "vision": false,
-   "langs": 2,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "LunaraHome-Gemma4-E4B-Q4_K_M.gguf",
-    "size": 5302268864
-   },
-   "quants": [
-    {
-     "q": "Q8_0",
-     "size": 98653088
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 5302268864
-    },
-    {
-     "q": "Q6_K",
-     "size": 6172074944
-    }
-   ],
-   "avatar": null
-  },
-  {
-   "id": "occ-ai/OCC-RAG-2B-GGUF",
-   "author": "occ-ai",
-   "name": "OCC-RAG-2B",
-   "params": 1881825088,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "occ-ai/OCC-RAG-2B",
-   "downloads": 1048,
-   "likes": 8,
-   "created": "2026-11-24T13:04:38.000Z",
-   "modified": "2026-11-24T13:42:11.000Z",
-   "vision": false,
-   "langs": 2,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "OCC-RAG-2B-Q4_K_M.gguf",
-    "size": 1285201440
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 1285201440
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 1416683040
-    },
-    {
-     "q": "Q8_0",
-     "size": 2012003872
-    },
-    {
-     "q": "BF16",
-     "size": 3775700512
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/661e44cf1d8ffc49b57ba07e/jibWvvUHa3KlYL-tXkek0.png"
-  },
-  {
-   "id": "nkthebass/tinybrainbot-360m-a75m-v6-chat",
-   "author": "nkthebass",
-   "name": "tinybrainbot-360m-a75m-v6-chat",
-   "params": 383429376,
-   "arch": "llama",
-   "ctx": 2048,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "nkthebass/tinybrainbot-360m-a75m-v6-base",
-   "downloads": 640,
-   "likes": 3,
-   "created": "2026-11-29T19:10:32.000Z",
-   "modified": "2026-11-29T19:11:17.000Z",
-   "vision": false,
-   "langs": 1,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "tinybrainbot-360m-a75m-v6-chat-Q4_K_M.gguf",
-    "size": 238510912
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 238510912
-    },
-    {
-     "q": "Q8_0",
-     "size": 408867136
-    },
-    {
-     "q": "F16",
-     "size": 768106816
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6a0235c52f181f460ba21aa7/efIWJ-nT4XrpAijZxGfzV.jpeg"
-  },
-  {
-   "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
-   "author": "nvidia",
-   "name": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
-   "params": 4647450147,
-   "arch": "gemma4",
-   "ctx": 65536,
-   "license": "openmdw-1.1",
-   "licenseLink": "https://openmdw.ai/license/1-1/",
-   "permissive": false,
-   "base": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
-   "downloads": 532,
-   "likes": 1,
-   "created": "2026-11-18T20:44:14.000Z",
-   "modified": "2026-12-04T21:38:43.000Z",
-   "vision": false,
-   "langs": 34,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf",
-    "size": 4094252352
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 4094252352
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65df9200dc3292a8983e5017/Vs5FPVCH-VZBipV3qKTuy.png"
-  },
-  {
-   "id": "bartowski/Sico-GUI-9B-GGUF",
-   "author": "bartowski",
-   "name": "Sico-GUI-9B",
-   "params": 8953803264,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "mit",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "microsoft/Sico-GUI-9B",
-   "downloads": 0,
-   "likes": 2,
-   "created": "2026-12-04T17:24:08.000Z",
-   "modified": "2026-12-04T17:36:48.000Z",
+   "base": "ibm-granite/granite-vision-5.0-4b",
+   "downloads": 4660,
+   "likes": 18,
+   "created": "2026-12-01T22:49:13.000Z",
+   "modified": "2026-12-02T21:17:54.000Z",
    "vision": true,
-   "langs": 1,
+   "langs": 0,
    "code": false,
    "rec": {
     "q": "Q4_K_M",
-    "file": "Sico-GUI-9B-Q4_K_M.gguf",
-    "size": 5800286880
+    "file": "granite-vision-5.0-4b-Q4_K_M.gguf",
+    "size": 2099508800
    },
    "quants": [
     {
-     "q": "IQ2_M",
-     "size": 3529169568
-    },
-    {
-     "q": "Q2_K",
-     "size": 3636517536
-    },
-    {
-     "q": "IQ3_XXS",
-     "size": 4148107936
-    },
-    {
-     "q": "Q3_K_S",
-     "size": 4260305568
-    },
-    {
-     "q": "IQ3_XS",
-     "size": 4268038816
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 4459076256
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 4673772192
-    },
-    {
-     "q": "IQ3_M",
-     "size": 4846361248
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 5227698848
-    },
-    {
-     "q": "Q4_0",
-     "size": 5461203616
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 5483256480
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 5800286880
-    },
-    {
      "q": "Q4_K_M",
-     "size": 5800286880
-    },
-    {
-     "q": "Q4_1",
-     "size": 5923625632
-    },
-    {
-     "q": "Q4_K_L",
-     "size": 6202022560
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 6496017056
+     "size": 2099508800
     },
     {
      "q": "Q5_K_M",
-     "size": 6886087328
-    },
-    {
-     "q": "Q6_K_S",
-     "size": 7509285536
+     "size": 2437019200
     },
     {
      "q": "Q6_K",
-     "size": 7789648544
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 8102517408
+     "size": 2795624000
     },
     {
      "q": "Q8_0",
-     "size": 9527499424
+     "size": 3619698240
     },
     {
      "q": "BF16",
-     "size": 17920694720
+     "size": 6809663040
     }
    ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/639bcaa2445b133a4e942436/CEW-OjXkRkDNmTxSu8Egh.png"
   },
   {
-   "id": "bartowski/Sico-GUI-4B-GGUF",
+   "id": "bartowski/allenai_molmoweb2_4B-GGUF",
    "author": "bartowski",
-   "name": "Sico-GUI-4B",
+   "name": "allenai_molmoweb2_4B",
    "params": 4205751296,
    "arch": "qwen35",
    "ctx": 262144,
-   "license": "mit",
+   "license": "apache-2.0",
    "licenseLink": null,
    "permissive": true,
-   "base": "microsoft/Sico-GUI-4B",
-   "downloads": 0,
-   "likes": 0,
-   "created": "2026-12-04T17:12:18.000Z",
-   "modified": "2026-12-04T17:19:26.000Z",
+   "base": "allenai/molmoweb2_4B",
+   "downloads": 4625,
+   "likes": 1,
+   "created": "2026-12-03T02:07:15.000Z",
+   "modified": "2026-12-03T02:14:11.000Z",
    "vision": true,
    "langs": 1,
    "code": false,
    "rec": {
     "q": "Q4_K_M",
-    "file": "Sico-GUI-4B-Q4_K_M.gguf",
-    "size": 2736583264
+    "file": "allenai_molmoweb2_4B-Q4_K_M.gguf",
+    "size": 2736584640
    },
    "quants": [
     {
      "q": "IQ2_M",
-     "size": 1585945184
+     "size": 1585946560
     },
     {
      "q": "Q2_K",
-     "size": 1734885984
+     "size": 1734887360
     },
     {
      "q": "IQ3_XXS",
-     "size": 1907696224
+     "size": 1907697600
     },
     {
      "q": "Q3_K_S",
-     "size": 1967579744
+     "size": 1967581120
     },
     {
      "q": "IQ3_XS",
-     "size": 1982325344
+     "size": 1982326720
     },
     {
      "q": "Q3_K_M",
-     "size": 2079072864
+     "size": 2079074240
     },
     {
      "q": "Q3_K_L",
-     "size": 2176680544
+     "size": 2176681920
     },
     {
      "q": "IQ3_M",
-     "size": 2266833504
+     "size": 2266834880
     },
     {
      "q": "IQ4_XS",
-     "size": 2433765984
+     "size": 2433767360
     },
     {
      "q": "Q4_K_S",
-     "size": 2549396064
+     "size": 2549397440
     },
     {
      "q": "Q4_0",
-     "size": 2634336864
+     "size": 2634338240
     },
     {
      "q": "IQ4_NL",
-     "size": 2718581344
+     "size": 2718582720
     },
     {
      "q": "Q4_K_M",
-     "size": 2736583264
+     "size": 2736584640
     },
     {
      "q": "Q4_1",
-     "size": 2838399584
+     "size": 2838400960
     },
     {
      "q": "Q4_K_L",
-     "size": 2914349664
+     "size": 2914351040
     },
     {
      "q": "Q5_K_S",
-     "size": 3086862944
+     "size": 3086864320
     },
     {
      "q": "Q5_K_M",
-     "size": 3289123424
+     "size": 3289124800
     },
     {
      "q": "Q6_K_S",
-     "size": 3543853664
+     "size": 3543855040
     },
     {
      "q": "Q6_K",
-     "size": 3689876064
+     "size": 3689877440
     },
     {
      "q": "Q6_K_L",
-     "size": 3852405344
+     "size": 3852406720
     },
     {
      "q": "Q8_0",
-     "size": 4482400864
+     "size": 4482402240
     },
     {
      "q": "BF16",
-     "size": 8424391040
+     "size": 8424392384
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
   },
   {
-   "id": "bartowski/Sico-GUI-0.8B-GGUF",
+   "id": "bartowski/KORMo-VL_KORMo-Web-9B-GGUF",
    "author": "bartowski",
-   "name": "Sico-GUI-0.8B",
-   "params": 752393024,
+   "name": "KORMo-VL_KORMo-Web-9B",
+   "params": 8953803264,
    "arch": "qwen35",
    "ctx": 262144,
-   "license": "mit",
+   "license": "apache-2.0",
    "licenseLink": null,
    "permissive": true,
-   "base": "microsoft/Sico-GUI-0.8B",
-   "downloads": 0,
+   "base": "KORMo-VL/KORMo-Web-9B",
+   "downloads": 3881,
    "likes": 0,
-   "created": "2026-12-04T11:34:18.000Z",
-   "modified": "2026-12-04T11:37:37.000Z",
+   "created": "2026-11-21T15:11:16.000Z",
+   "modified": "2026-11-21T15:22:54.000Z",
    "vision": true,
-   "langs": 1,
+   "langs": 2,
    "code": false,
    "rec": {
     "q": "Q4_K_M",
-    "file": "Sico-GUI-0.8B-Q4_K_M.gguf",
-    "size": 505121184
-   },
-   "quants": [
-    {
-     "q": "Q2_K",
-     "size": 344603040
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 406555040
-    },
-    {
-     "q": "IQ3_M",
-     "size": 422373792
-    },
-    {
-     "q": "IQ4_XS",
-     "size": 463063456
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 480745888
-    },
-    {
-     "q": "IQ4_NL",
-     "size": 503503264
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 505121184
-    },
-    {
-     "q": "Q4_0",
-     "size": 513739168
-    },
-    {
-     "q": "Q4_K_L",
-     "size": 531392928
-    },
-    {
-     "q": "Q4_1",
-     "size": 542448032
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 577935776
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 605714848
-    },
-    {
-     "q": "Q6_K_S",
-     "size": 641014176
-    },
-    {
-     "q": "Q6_K",
-     "size": 661076384
-    },
-    {
-     "q": "Q6_K_L",
-     "size": 683805088
-    },
-    {
-     "q": "Q8_0",
-     "size": 811841952
-    },
-    {
-     "q": "BF16",
-     "size": 1516742816
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
-  },
-  {
-   "id": "bartowski/srinath-exe_Actuate-LFM3-1.7B-GGUF",
-   "author": "bartowski",
-   "name": "srinath-exe_Actuate-LFM3-1.7B",
-   "params": 1728801600,
-   "arch": "lfm3",
-   "ctx": 262144,
-   "license": "lfm1.0",
-   "licenseLink": "https://huggingface.co/bartowski/srinath-exe_Actuate-LFM3-1.7B-GGUF/blob/main/LICENSE",
-   "permissive": false,
-   "base": "srinath-exe/Actuate-LFM3-1.7B",
-   "downloads": 0,
-   "likes": 1,
-   "created": "2026-12-03T16:59:30.000Z",
-   "modified": "2026-12-03T17:02:57.000Z",
-   "vision": false,
-   "langs": 1,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "srinath-exe_Actuate-LFM3-1.7B-Q4_K_M.gguf",
-    "size": 1115637440
+    "file": "KORMo-VL_KORMo-Web-9B-Q4_K_M.gguf",
+    "size": 5841050432
    },
    "quants": [
     {
      "q": "IQ2_M",
-     "size": 651650752
+     "size": 3529169728
     },
     {
      "q": "Q2_K",
-     "size": 701310656
+     "size": 3644513088
     },
     {
      "q": "IQ3_XXS",
-     "size": 780871360
+     "size": 4129495872
     },
     {
      "q": "Q3_K_S",
-     "size": 811501248
+     "size": 4252408640
     },
     {
      "q": "IQ3_XS",
-     "size": 812467904
+     "size": 4276099904
     },
     {
      "q": "Q3_K_M",
-     "size": 847300288
+     "size": 4480146240
     },
     {
      "q": "Q3_K_L",
-     "size": 887580352
+     "size": 4644870976
     },
     {
      "q": "IQ3_M",
-     "size": 925533888
+     "size": 4846787392
     },
     {
      "q": "IQ4_XS",
-     "size": 997304000
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 1053787840
+     "size": 5227633472
     },
     {
      "q": "Q4_0",
-     "size": 1057971904
+     "size": 5461203776
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 5483682624
     },
     {
      "q": "IQ4_NL",
-     "size": 1115637440
+     "size": 5813132096
     },
     {
      "q": "Q4_K_M",
-     "size": 1115637440
+     "size": 5841050432
     },
     {
      "q": "Q4_1",
-     "size": 1145353920
+     "size": 5923625792
     },
     {
      "q": "Q4_K_L",
-     "size": 1190389440
+     "size": 6233742144
     },
     {
      "q": "Q5_K_S",
-     "size": 1268172480
+     "size": 6494182208
     },
     {
      "q": "Q5_K_M",
-     "size": 1352451776
+     "size": 6886087488
     },
     {
      "q": "Q6_K_S",
-     "size": 1456719552
+     "size": 7509285696
     },
     {
      "q": "Q6_K",
-     "size": 1516144320
+     "size": 7789648704
     },
     {
      "q": "Q6_K_L",
-     "size": 1582933696
+     "size": 8102517568
     },
     {
      "q": "Q8_0",
-     "size": 1846238912
+     "size": 9527499584
     },
     {
      "q": "BF16",
-     "size": 3466626496
+     "size": 17920694848
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
@@ -8435,7 +7007,7 @@
    "licenseLink": null,
    "permissive": false,
    "base": "kayrab/Turkish-Llama-8b-Doktor",
-   "downloads": 0,
+   "downloads": 3833,
    "likes": 0,
    "created": "2026-12-03T17:17:35.000Z",
    "modified": "2026-12-03T17:29:26.000Z",
@@ -8540,6 +7112,121 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
   },
   {
+   "id": "bartowski/moganai_MoganOCR-TR-1.5-GGUF",
+   "author": "bartowski",
+   "name": "moganai_MoganOCR-TR-1.5",
+   "params": 1881825088,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "moganai/MoganOCR-TR-1.5",
+   "downloads": 3780,
+   "likes": 0,
+   "created": "2026-11-24T10:45:33.000Z",
+   "modified": "2026-11-24T10:54:06.000Z",
+   "vision": true,
+   "langs": 2,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "moganai_MoganOCR-TR-1.5-Q4_K_M.gguf",
+    "size": 1239955968
+   },
+   "quants": [
+    {
+     "q": "IQ2_M",
+     "size": 727718400
+    },
+    {
+     "q": "Q2_K",
+     "size": 818952704
+    },
+    {
+     "q": "IQ3_XXS",
+     "size": 891107840
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 912636416
+    },
+    {
+     "q": "IQ3_XS",
+     "size": 918649344
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 955316736
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 995965440
+    },
+    {
+     "q": "IQ3_M",
+     "size": 1035532800
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 1125104128
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 1169578496
+    },
+    {
+     "q": "Q4_0",
+     "size": 1228044800
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 1233336832
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 1239955968
+    },
+    {
+     "q": "Q4_1",
+     "size": 1308072448
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 1314863616
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 1411570176
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 1486608896
+    },
+    {
+     "q": "Q6_K_S",
+     "size": 1585535488
+    },
+    {
+     "q": "Q6_K",
+     "size": 1641404928
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 1703369216
+    },
+    {
+     "q": "Q8_0",
+     "size": 2012011008
+    },
+    {
+     "q": "BF16",
+     "size": 3775707392
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+  },
+  {
    "id": "bartowski/srinath-exe_Actuate-Spark-X2.6-4B-GGUF",
    "author": "bartowski",
    "name": "srinath-exe_Actuate-Spark-X2.6-4B",
@@ -8550,7 +7237,7 @@
    "licenseLink": null,
    "permissive": true,
    "base": "srinath-exe/Actuate-Spark-X2.6-4B",
-   "downloads": 0,
+   "downloads": 3393,
    "likes": 1,
    "created": "2026-12-03T17:08:21.000Z",
    "modified": "2026-12-03T17:15:10.000Z",
@@ -8650,6 +7337,1254 @@
     {
      "q": "BF16",
      "size": 8229922368
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+  },
+  {
+   "id": "bartowski/Spellguard_Spellguard-1.0-8B-GGUF",
+   "author": "bartowski",
+   "name": "Spellguard_Spellguard-1.0-8B",
+   "params": 8190735360,
+   "arch": "qwen3",
+   "ctx": 32768,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "Spellguard/Spellguard-1.0-8B",
+   "downloads": 3249,
+   "likes": 0,
+   "created": "2026-11-22T21:02:29.000Z",
+   "modified": "2026-11-22T21:12:52.000Z",
+   "vision": false,
+   "langs": 0,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Spellguard_Spellguard-1.0-8B-Q4_K_M.gguf",
+    "size": 5211519584
+   },
+   "quants": [
+    {
+     "q": "IQ2_M",
+     "size": 3139902048
+    },
+    {
+     "q": "Q2_K",
+     "size": 3299580512
+    },
+    {
+     "q": "IQ3_XXS",
+     "size": 3684387424
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 3870902880
+    },
+    {
+     "q": "IQ3_XS",
+     "size": 3886434912
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 4039428704
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 4230695520
+    },
+    {
+     "q": "IQ3_M",
+     "size": 4475767392
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 4688034400
+    },
+    {
+     "q": "Q4_0",
+     "size": 4865194592
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 4928043616
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 5178456672
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 5211519584
+    },
+    {
+     "q": "Q4_1",
+     "size": 5306743392
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 5586123360
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 5891848800
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 6242794080
+    },
+    {
+     "q": "Q6_K_S",
+     "size": 6857960032
+    },
+    {
+     "q": "Q6_K",
+     "size": 7140354656
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 7457286752
+    },
+    {
+     "q": "Q8_0",
+     "size": 8709524064
+    },
+    {
+     "q": "BF16",
+     "size": 16388049216
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+  },
+  {
+   "id": "bartowski/WeMM-Ecom-0.8B-GGUF",
+   "author": "bartowski",
+   "name": "WeMM-Ecom-0.8B",
+   "params": 752393024,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": "https://huggingface.co/tencent/WeMM-Ecom-0.8B/blob/main/LICENSE",
+   "permissive": true,
+   "base": "tencent/WeMM-Ecom-0.8B",
+   "downloads": 3038,
+   "likes": 1,
+   "created": "2026-11-24T14:03:06.000Z",
+   "modified": "2026-11-24T14:05:39.000Z",
+   "vision": true,
+   "langs": 2,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "WeMM-Ecom-0.8B-Q4_K_M.gguf",
+    "size": 503507616
+   },
+   "quants": [
+    {
+     "q": "Q2_K",
+     "size": 345123488
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 407472800
+    },
+    {
+     "q": "IQ3_M",
+     "size": 420063904
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 464911008
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 480746144
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 501865120
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 503507616
+    },
+    {
+     "q": "Q4_0",
+     "size": 513739424
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 528575136
+    },
+    {
+     "q": "Q4_1",
+     "size": 542448288
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 577682080
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 604469920
+    },
+    {
+     "q": "Q6_K_S",
+     "size": 640887456
+    },
+    {
+     "q": "Q6_K",
+     "size": 661330592
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 683551392
+    },
+    {
+     "q": "Q8_0",
+     "size": 811842208
+    },
+    {
+     "q": "BF16",
+     "size": 1516743104
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+  },
+  {
+   "id": "bartowski/Saathimed_AxonMed-7B-Flash-GGUF",
+   "author": "bartowski",
+   "name": "Saathimed_AxonMed-7B-Flash",
+   "params": 7615616512,
+   "arch": "qwen2",
+   "ctx": 32768,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "Saathimed/AxonMed-7B-Flash",
+   "downloads": 2945,
+   "likes": 1,
+   "created": "2026-11-21T23:17:41.000Z",
+   "modified": "2026-11-21T23:27:18.000Z",
+   "vision": false,
+   "langs": 7,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Saathimed_AxonMed-7B-Flash-Q4_K_M.gguf",
+    "size": 4780817952
+   },
+   "quants": [
+    {
+     "q": "IQ2_M",
+     "size": 2975628832
+    },
+    {
+     "q": "Q2_K",
+     "size": 3104452128
+    },
+    {
+     "q": "IQ3_XXS",
+     "size": 3218882080
+    },
+    {
+     "q": "IQ3_XS",
+     "size": 3435771424
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 3562616352
+    },
+    {
+     "q": "IQ3_M",
+     "size": 3650682400
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 3881391648
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 4113749536
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 4277280288
+    },
+    {
+     "q": "Q4_0",
+     "size": 4490485280
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 4491001376
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 4506426912
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 4780817952
+    },
+    {
+     "q": "Q4_1",
+     "size": 4908408352
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 5185308192
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 5339061792
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 5523308064
+    },
+    {
+     "q": "Q6_K",
+     "size": 6403524128
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 6667507232
+    },
+    {
+     "q": "Q8_0",
+     "size": 8098526752
+    },
+    {
+     "q": "BF16",
+     "size": 15237854496
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+  },
+  {
+   "id": "bartowski/Saathimed_AxonMed-7B-Thinking-GGUF",
+   "author": "bartowski",
+   "name": "Saathimed_AxonMed-7B-Thinking",
+   "params": 7615616512,
+   "arch": "qwen2",
+   "ctx": 32768,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "Saathimed/AxonMed-7B-Thinking",
+   "downloads": 2230,
+   "likes": 0,
+   "created": "2026-11-21T17:07:13.000Z",
+   "modified": "2026-11-21T17:18:04.000Z",
+   "vision": false,
+   "langs": 7,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Saathimed_AxonMed-7B-Thinking-Q4_K_M.gguf",
+    "size": 4780818272
+   },
+   "quants": [
+    {
+     "q": "IQ2_M",
+     "size": 2975629152
+    },
+    {
+     "q": "Q2_K",
+     "size": 3104452448
+    },
+    {
+     "q": "IQ3_XXS",
+     "size": 3218882400
+    },
+    {
+     "q": "IQ3_XS",
+     "size": 3435771744
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 3562616672
+    },
+    {
+     "q": "IQ3_M",
+     "size": 3650682720
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 3881391968
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 4113749856
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 4277280608
+    },
+    {
+     "q": "Q4_0",
+     "size": 4490485600
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 4491001696
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 4506427232
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 4780818272
+    },
+    {
+     "q": "Q4_1",
+     "size": 4908408672
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 5185308512
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 5339062112
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 5523308384
+    },
+    {
+     "q": "Q6_K",
+     "size": 6403524448
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 6667507552
+    },
+    {
+     "q": "Q8_0",
+     "size": 8098527072
+    },
+    {
+     "q": "BF16",
+     "size": 15237854784
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+  },
+  {
+   "id": "bartowski/srinath-exe_Actuate-LFM3-1.7B-GGUF",
+   "author": "bartowski",
+   "name": "srinath-exe_Actuate-LFM3-1.7B",
+   "params": 1728801600,
+   "arch": "lfm3",
+   "ctx": 262144,
+   "license": "lfm1.0",
+   "licenseLink": "https://huggingface.co/bartowski/srinath-exe_Actuate-LFM3-1.7B-GGUF/blob/main/LICENSE",
+   "permissive": false,
+   "base": "srinath-exe/Actuate-LFM3-1.7B",
+   "downloads": 2199,
+   "likes": 1,
+   "created": "2026-12-03T16:59:30.000Z",
+   "modified": "2026-12-03T17:02:57.000Z",
+   "vision": false,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "srinath-exe_Actuate-LFM3-1.7B-Q4_K_M.gguf",
+    "size": 1115637440
+   },
+   "quants": [
+    {
+     "q": "IQ2_M",
+     "size": 651650752
+    },
+    {
+     "q": "Q2_K",
+     "size": 701310656
+    },
+    {
+     "q": "IQ3_XXS",
+     "size": 780871360
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 811501248
+    },
+    {
+     "q": "IQ3_XS",
+     "size": 812467904
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 847300288
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 887580352
+    },
+    {
+     "q": "IQ3_M",
+     "size": 925533888
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 997304000
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 1053787840
+    },
+    {
+     "q": "Q4_0",
+     "size": 1057971904
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 1115637440
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 1115637440
+    },
+    {
+     "q": "Q4_1",
+     "size": 1145353920
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 1190389440
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 1268172480
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 1352451776
+    },
+    {
+     "q": "Q6_K_S",
+     "size": 1456719552
+    },
+    {
+     "q": "Q6_K",
+     "size": 1516144320
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 1582933696
+    },
+    {
+     "q": "Q8_0",
+     "size": 1846238912
+    },
+    {
+     "q": "BF16",
+     "size": 3466626496
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+  },
+  {
+   "id": "bartowski/Sico-GUI-0.8B-GGUF",
+   "author": "bartowski",
+   "name": "Sico-GUI-0.8B",
+   "params": 752393024,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "mit",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "microsoft/Sico-GUI-0.8B",
+   "downloads": 2087,
+   "likes": 0,
+   "created": "2026-12-04T11:34:18.000Z",
+   "modified": "2026-12-04T11:37:37.000Z",
+   "vision": true,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Sico-GUI-0.8B-Q4_K_M.gguf",
+    "size": 505121184
+   },
+   "quants": [
+    {
+     "q": "Q2_K",
+     "size": 344603040
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 406555040
+    },
+    {
+     "q": "IQ3_M",
+     "size": 422373792
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 463063456
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 480745888
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 503503264
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 505121184
+    },
+    {
+     "q": "Q4_0",
+     "size": 513739168
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 531392928
+    },
+    {
+     "q": "Q4_1",
+     "size": 542448032
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 577935776
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 605714848
+    },
+    {
+     "q": "Q6_K_S",
+     "size": 641014176
+    },
+    {
+     "q": "Q6_K",
+     "size": 661076384
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 683805088
+    },
+    {
+     "q": "Q8_0",
+     "size": 811841952
+    },
+    {
+     "q": "BF16",
+     "size": 1516742816
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+  },
+  {
+   "id": "FrostWolfAI/Frost-Cyber-Mini-1.0-GGUF",
+   "author": "FrostWolfAI",
+   "name": "Frost-Cyber-Mini-1.0",
+   "params": 4205751296,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "cc-by-nc-sa-4.0",
+   "licenseLink": null,
+   "permissive": false,
+   "base": "FrostWolfAI/Frost-Cyber-Mini-1.0",
+   "downloads": 1911,
+   "likes": 32,
+   "created": "2026-10-22T10:19:33.000Z",
+   "modified": "2026-11-06T10:06:25.000Z",
+   "vision": false,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "frost-cyber-mini-1.0-Q4_K_M.gguf",
+    "size": 2708803840
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 2708803840
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 3074986240
+    },
+    {
+     "q": "Q6_K",
+     "size": 3464055040
+    },
+    {
+     "q": "Q8_0",
+     "size": 4482402560
+    },
+    {
+     "q": "F16",
+     "size": 8424392960
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/ktI_n2FGclfm0c9rD20b_.png"
+  },
+  {
+   "id": "luvette/Nemotron-3.5-Bolt-E4B-unlocked-GGUF",
+   "author": "luvette",
+   "name": "Nemotron-3.5-Bolt-E4B-unlocked",
+   "params": 7518069290,
+   "arch": "gemma4",
+   "ctx": 65536,
+   "license": "openmdw-1.1",
+   "licenseLink": "https://openmdw.ai/license/1-1/",
+   "permissive": false,
+   "base": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+   "downloads": 1533,
+   "likes": 7,
+   "created": "2026-11-21T08:55:08.000Z",
+   "modified": "2026-11-21T09:05:30.000Z",
+   "vision": false,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Nemotron-3.5-Bolt-E4B-unlocked-Q4_K_M.gguf",
+    "size": 5335293952
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 5335293952
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/FRz33Tqe414AZ1Cfr1ug8.jpeg"
+  },
+  {
+   "id": "Maxinger15/LunaraHome-Gemma4-E4B-GGUF",
+   "author": "Maxinger15",
+   "name": "LunaraHome-Gemma4-E4B",
+   "params": 7463013674,
+   "arch": "gemma4",
+   "ctx": 131072,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "Maxinger15/LunaraHome-Gemma4-E4B",
+   "downloads": 1457,
+   "likes": 3,
+   "created": "2026-11-29T19:24:37.000Z",
+   "modified": "2026-11-29T19:49:03.000Z",
+   "vision": false,
+   "langs": 2,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "LunaraHome-Gemma4-E4B-Q4_K_M.gguf",
+    "size": 5302268864
+   },
+   "quants": [
+    {
+     "q": "Q8_0",
+     "size": 98653088
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 5302268864
+    },
+    {
+     "q": "Q6_K",
+     "size": 6172074944
+    }
+   ],
+   "avatar": null
+  },
+  {
+   "id": "occ-ai/OCC-RAG-2B-GGUF",
+   "author": "occ-ai",
+   "name": "OCC-RAG-2B",
+   "params": 1881825088,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "occ-ai/OCC-RAG-2B",
+   "downloads": 1390,
+   "likes": 8,
+   "created": "2026-11-24T13:04:38.000Z",
+   "modified": "2026-11-24T13:42:11.000Z",
+   "vision": false,
+   "langs": 2,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "OCC-RAG-2B-Q4_K_M.gguf",
+    "size": 1285201440
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 1285201440
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 1416683040
+    },
+    {
+     "q": "Q8_0",
+     "size": 2012003872
+    },
+    {
+     "q": "BF16",
+     "size": 3775700512
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/661e44cf1d8ffc49b57ba07e/jibWvvUHa3KlYL-tXkek0.png"
+  },
+  {
+   "id": "bartowski/Sico-GUI-9B-GGUF",
+   "author": "bartowski",
+   "name": "Sico-GUI-9B",
+   "params": 8953803264,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "mit",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "microsoft/Sico-GUI-9B",
+   "downloads": 1201,
+   "likes": 2,
+   "created": "2026-12-04T17:24:08.000Z",
+   "modified": "2026-12-04T17:36:48.000Z",
+   "vision": true,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Sico-GUI-9B-Q4_K_M.gguf",
+    "size": 5800286880
+   },
+   "quants": [
+    {
+     "q": "IQ2_M",
+     "size": 3529169568
+    },
+    {
+     "q": "Q2_K",
+     "size": 3636517536
+    },
+    {
+     "q": "IQ3_XXS",
+     "size": 4148107936
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 4260305568
+    },
+    {
+     "q": "IQ3_XS",
+     "size": 4268038816
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 4459076256
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 4673772192
+    },
+    {
+     "q": "IQ3_M",
+     "size": 4846361248
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 5227698848
+    },
+    {
+     "q": "Q4_0",
+     "size": 5461203616
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 5483256480
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 5800286880
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 5800286880
+    },
+    {
+     "q": "Q4_1",
+     "size": 5923625632
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 6202022560
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 6496017056
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 6886087328
+    },
+    {
+     "q": "Q6_K_S",
+     "size": 7509285536
+    },
+    {
+     "q": "Q6_K",
+     "size": 7789648544
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 8102517408
+    },
+    {
+     "q": "Q8_0",
+     "size": 9527499424
+    },
+    {
+     "q": "BF16",
+     "size": 17920694720
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+  },
+  {
+   "id": "nkthebass/tinybrainbot-360m-a75m-v6-chat",
+   "author": "nkthebass",
+   "name": "tinybrainbot-360m-a75m-v6-chat",
+   "params": 383429376,
+   "arch": "llama",
+   "ctx": 2048,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "nkthebass/tinybrainbot-360m-a75m-v6-base",
+   "downloads": 711,
+   "likes": 3,
+   "created": "2026-11-29T19:10:32.000Z",
+   "modified": "2026-11-29T19:11:17.000Z",
+   "vision": false,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "tinybrainbot-360m-a75m-v6-chat-Q4_K_M.gguf",
+    "size": 238510912
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 238510912
+    },
+    {
+     "q": "Q8_0",
+     "size": 408867136
+    },
+    {
+     "q": "F16",
+     "size": 768106816
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6a0235c52f181f460ba21aa7/efIWJ-nT4XrpAijZxGfzV.jpeg"
+  },
+  {
+   "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "author": "nvidia",
+   "name": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "params": 4647450147,
+   "arch": "gemma4",
+   "ctx": 65536,
+   "license": "openmdw-1.1",
+   "licenseLink": "https://openmdw.ai/license/1-1/",
+   "permissive": false,
+   "base": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+   "downloads": 533,
+   "likes": 9,
+   "created": "2026-11-18T20:44:14.000Z",
+   "modified": "2026-12-04T21:38:43.000Z",
+   "vision": false,
+   "langs": 34,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf",
+    "size": 4094252352
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 4094252352
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65df9200dc3292a8983e5017/Vs5FPVCH-VZBipV3qKTuy.png"
+  },
+  {
+   "id": "gangel/Slayer1B-1.10-Instruct-30.11-GGUF",
+   "author": "gangel",
+   "name": "Slayer1B-1.10-Instruct-30.11",
+   "params": 1073912851,
+   "arch": "slayer",
+   "ctx": 4096,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "SlayerLab/Slayer1B-1.10-Instruct-30.11",
+   "downloads": 252,
+   "likes": 3,
+   "created": "2026-12-03T22:56:09.000Z",
+   "modified": "2026-12-03T22:59:49.000Z",
+   "vision": false,
+   "langs": 2,
+   "code": false,
+   "rec": {
+    "q": "BF16",
+    "file": "Slayer1B-1.10-Instruct-30.11-BF16.gguf",
+    "size": 2149205248
+   },
+   "quants": [
+    {
+     "q": "BF16",
+     "size": 2149205248
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65df867d0e5f5f12d5c05d83/KJE_h-9T1K0x_sglDiFgE.jpeg"
+  },
+  {
+   "id": "bartowski/Sico-GUI-4B-GGUF",
+   "author": "bartowski",
+   "name": "Sico-GUI-4B",
+   "params": 4205751296,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "mit",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "microsoft/Sico-GUI-4B",
+   "downloads": 30,
+   "likes": 0,
+   "created": "2026-12-04T17:12:18.000Z",
+   "modified": "2026-12-04T17:19:26.000Z",
+   "vision": true,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Sico-GUI-4B-Q4_K_M.gguf",
+    "size": 2736583264
+   },
+   "quants": [
+    {
+     "q": "IQ2_M",
+     "size": 1585945184
+    },
+    {
+     "q": "Q2_K",
+     "size": 1734885984
+    },
+    {
+     "q": "IQ3_XXS",
+     "size": 1907696224
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 1967579744
+    },
+    {
+     "q": "IQ3_XS",
+     "size": 1982325344
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 2079072864
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 2176680544
+    },
+    {
+     "q": "IQ3_M",
+     "size": 2266833504
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 2433765984
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 2549396064
+    },
+    {
+     "q": "Q4_0",
+     "size": 2634336864
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 2718581344
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 2736583264
+    },
+    {
+     "q": "Q4_1",
+     "size": 2838399584
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 2914349664
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 3086862944
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 3289123424
+    },
+    {
+     "q": "Q6_K_S",
+     "size": 3543853664
+    },
+    {
+     "q": "Q6_K",
+     "size": 3689876064
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 3852405344
+    },
+    {
+     "q": "Q8_0",
+     "size": 4482400864
+    },
+    {
+     "q": "BF16",
+     "size": 8424391040
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+  },
+  {
+   "id": "bartowski/Tiiny_OpenFrogNano-4B-GGUF",
+   "author": "bartowski",
+   "name": "Tiiny_OpenFrogNano-4B",
+   "params": 4205751296,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "Tiiny/OpenFrogNano-4B",
+   "downloads": 0,
+   "likes": 0,
+   "created": "2026-12-05T01:00:49.000Z",
+   "modified": "2026-12-05T01:07:49.000Z",
+   "vision": true,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Tiiny_OpenFrogNano-4B-Q4_K_M.gguf",
+    "size": 2736583328
+   },
+   "quants": [
+    {
+     "q": "IQ2_M",
+     "size": 1585945248
+    },
+    {
+     "q": "Q2_K",
+     "size": 1734886048
+    },
+    {
+     "q": "IQ3_XXS",
+     "size": 1907696288
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 1967579808
+    },
+    {
+     "q": "IQ3_XS",
+     "size": 1982325408
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 2079072928
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 2176680608
+    },
+    {
+     "q": "IQ3_M",
+     "size": 2266833568
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 2433766048
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 2549396128
+    },
+    {
+     "q": "Q4_0",
+     "size": 2634336928
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 2718581408
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 2736583328
+    },
+    {
+     "q": "Q4_1",
+     "size": 2838399648
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 2914349728
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 3086863008
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 3289123488
+    },
+    {
+     "q": "Q6_K_S",
+     "size": 3543853728
+    },
+    {
+     "q": "Q6_K",
+     "size": 3689876128
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 3852405408
+    },
+    {
+     "q": "Q8_0",
+     "size": 4482400928
+    },
+    {
+     "q": "BF16",
+     "size": 8424391072
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"

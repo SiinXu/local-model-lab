@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T19:40:37.976Z",
+ "generated": "2026-12-17T23:32:42.466Z",
  "source": "https://huggingface.co/api/models",
- "count": 125,
+ "count": 126,
  "models": [
   {
    "id": "ornith-ai/Ornith-1.5-9B-GGUF",
@@ -15,7 +15,7 @@
    "permissive": true,
    "base": null,
    "downloads": 5167254,
-   "likes": 3492,
+   "likes": 3494,
    "created": "2026-08-19T00:02:44.000Z",
    "modified": "2026-08-24T02:45:24.000Z",
    "vision": true,
@@ -357,7 +357,7 @@
    "permissive": true,
    "base": "google/gemma-4-E4B-it-qat-q4_0-unquantized",
    "downloads": 2153349,
-   "likes": 23,
+   "likes": 24,
    "created": "2026-10-12T13:07:26.000Z",
    "modified": "2026-11-16T12:08:20.000Z",
    "vision": true,
@@ -396,7 +396,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-4B",
    "downloads": 1920219,
-   "likes": 657,
+   "likes": 658,
    "created": "2026-03-02T05:46:32.000Z",
    "modified": "2026-03-02T14:08:17.000Z",
    "vision": true,
@@ -931,7 +931,7 @@
    "permissive": true,
    "base": "google/gemma-4-E4B-it",
    "downloads": 1034305,
-   "likes": 724,
+   "likes": 725,
    "created": "2026-04-01T14:42:04.000Z",
    "modified": "2026-07-17T12:49:21.000Z",
    "vision": true,
@@ -1042,7 +1042,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-0.5B-Instruct",
    "downloads": 841958,
-   "likes": 173,
+   "likes": 174,
    "created": "2024-09-17T13:57:41.000Z",
    "modified": "2024-09-20T06:20:24.000Z",
    "vision": false,
@@ -1959,7 +1959,7 @@
    "permissive": false,
    "base": "LiquidAI/LFM3-1.7B",
    "downloads": 420543,
-   "likes": 386,
+   "likes": 387,
    "created": "2026-10-24T00:46:40.000Z",
    "modified": "2026-11-03T14:48:57.000Z",
    "vision": false,
@@ -2974,7 +2974,7 @@
    "permissive": false,
    "base": "LiquidAI/LFM2.5-350M",
    "downloads": 244760,
-   "likes": 122,
+   "likes": 123,
    "created": "2026-03-25T02:45:48.000Z",
    "modified": "2026-09-22T20:41:28.000Z",
    "vision": false,
@@ -3084,7 +3084,7 @@
    "permissive": false,
    "base": "LiquidAI/LFM3-VL-2B",
    "downloads": 232285,
-   "likes": 89,
+   "likes": 90,
    "created": "2026-10-19T20:29:48.000Z",
    "modified": "2026-11-03T14:49:00.000Z",
    "vision": true,
@@ -3857,7 +3857,7 @@
    "permissive": true,
    "base": "Nanbeige/Nanbeige4.3-3B",
    "downloads": 191527,
-   "likes": 429,
+   "likes": 448,
    "created": "2026-12-08T01:37:23.000Z",
    "modified": "2026-12-09T08:27:21.000Z",
    "vision": false,
@@ -3987,7 +3987,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
    "downloads": 188792,
-   "likes": 193,
+   "likes": 194,
    "created": "2024-09-18T13:58:16.000Z",
    "modified": "2024-11-12T02:56:34.000Z",
    "vision": false,
@@ -4542,7 +4542,7 @@
    "permissive": false,
    "base": "Qwen/Qwen2.5-Coder-3B-Instruct",
    "downloads": 118215,
-   "likes": 198,
+   "likes": 199,
    "created": "2024-11-09T12:46:15.000Z",
    "modified": "2024-11-11T13:42:52.000Z",
    "vision": false,
@@ -5464,7 +5464,7 @@
    "permissive": false,
    "base": "LiquidAI/d1-2B",
    "downloads": 40546,
-   "likes": 69,
+   "likes": 70,
    "created": "2026-10-27T19:03:14.000Z",
    "modified": "2026-12-17T10:49:35.000Z",
    "vision": true,
@@ -8729,6 +8729,69 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/689629378bb91239635a60ab/PaMdeM835YAVzAN0rUciz.png"
   },
   {
+   "id": "HuggingFaceSwarms/SmolSwarm-9B-GGUF",
+   "author": "HuggingFaceSwarms",
+   "name": "SmolSwarm-9B",
+   "params": 8953803264,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "HuggingFaceSwarms/SmolSwarm-9B",
+   "downloads": 4,
+   "likes": 3,
+   "created": "2026-12-15T11:41:36.000Z",
+   "modified": "2026-12-17T16:01:30.000Z",
+   "vision": true,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "SmolSwarm-9B-Q4_K_M.gguf",
+    "size": 5680522464
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 5680522464
+    },
+    {
+     "q": "Q4_K_XL",
+     "size": 5966095584
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 6577841376
+    },
+    {
+     "q": "Q5_K_XL",
+     "size": 6743680224
+    },
+    {
+     "q": "Q6_K",
+     "size": 7458301152
+    },
+    {
+     "q": "Q6_K_XL",
+     "size": 8756929760
+    },
+    {
+     "q": "Q8_0",
+     "size": 9527502048
+    },
+    {
+     "q": "Q8_K_XL",
+     "size": 12974040288
+    },
+    {
+     "q": "BF16",
+     "size": 17920697344
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/5f0c746619cb630495b814fd/8g_xfWlrft0TXpllfSxgm.png"
+  },
+  {
    "id": "bartowski/Navaneeth123456789_NavCoder-4B-GGUF",
    "author": "bartowski",
    "name": "Navaneeth123456789_NavCoder-4B",
@@ -8855,7 +8918,7 @@
    "permissive": false,
    "base": "AlicanKiraz0/NVIDIA-Nemotron-3.5-Bolt-E4B-CyberSec-16K-BF16-Abliterated",
    "downloads": 0,
-   "likes": 8,
+   "likes": 10,
    "created": "2026-12-01T15:06:02.000Z",
    "modified": "2026-12-17T17:29:19.000Z",
    "vision": true,

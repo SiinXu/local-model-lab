@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T15:00:19.245Z",
+ "generated": "2026-12-17T19:40:37.976Z",
  "source": "https://huggingface.co/api/models",
  "count": 125,
  "models": [
@@ -62,7 +62,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-9B",
    "downloads": 3408365,
-   "likes": 1199,
+   "likes": 1201,
    "created": "2026-02-28T14:04:29.000Z",
    "modified": "2026-03-02T14:08:36.000Z",
    "vision": true,
@@ -240,7 +240,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3-VL-8B-Instruct",
    "downloads": 3037813,
-   "likes": 239,
+   "likes": 240,
    "created": "2025-10-31T02:50:31.000Z",
    "modified": "2025-11-01T03:21:00.000Z",
    "vision": true,
@@ -322,7 +322,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-2B",
    "downloads": 2700104,
-   "likes": 72,
+   "likes": 73,
    "created": "2026-09-23T05:51:42.000Z",
    "modified": "2026-11-04T22:31:37.000Z",
    "vision": true,
@@ -703,7 +703,7 @@
    "permissive": true,
    "base": "google/gemma-4-E2B-it",
    "downloads": 1174010,
-   "likes": 384,
+   "likes": 385,
    "created": "2026-04-01T14:40:57.000Z",
    "modified": "2026-07-17T12:46:32.000Z",
    "vision": true,
@@ -931,7 +931,7 @@
    "permissive": true,
    "base": "google/gemma-4-E4B-it",
    "downloads": 1034305,
-   "likes": 723,
+   "likes": 724,
    "created": "2026-04-01T14:42:04.000Z",
    "modified": "2026-07-17T12:49:21.000Z",
    "vision": true,
@@ -2291,7 +2291,7 @@
    "permissive": true,
    "base": "ibm-granite/granite-4.2-3b",
    "downloads": 350697,
-   "likes": 57,
+   "likes": 58,
    "created": "2026-08-12T15:58:45.000Z",
    "modified": "2026-09-02T22:06:48.000Z",
    "vision": false,
@@ -2713,7 +2713,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3-0.6B-Base",
    "downloads": 285264,
-   "likes": 588,
+   "likes": 589,
    "created": "2025-06-05T08:34:51.000Z",
    "modified": "2025-07-14T23:19:36.000Z",
    "vision": false,
@@ -3857,7 +3857,7 @@
    "permissive": true,
    "base": "Nanbeige/Nanbeige4.3-3B",
    "downloads": 191527,
-   "likes": 428,
+   "likes": 429,
    "created": "2026-12-08T01:37:23.000Z",
    "modified": "2026-12-09T08:27:21.000Z",
    "vision": false,
@@ -4046,7 +4046,7 @@
    "permissive": true,
    "base": "empero-ai/Qwythos-9B-v2",
    "downloads": 185284,
-   "likes": 344,
+   "likes": 345,
    "created": "2026-07-09T23:19:33.000Z",
    "modified": "2026-07-12T00:58:46.000Z",
    "vision": true,
@@ -4231,7 +4231,7 @@
    "permissive": false,
    "base": "LiquidAI/LFM2.5-8B-A1B",
    "downloads": 169941,
-   "likes": 348,
+   "likes": 349,
    "created": "2026-05-24T22:16:45.000Z",
    "modified": "2026-08-24T19:41:51.000Z",
    "vision": false,
@@ -4601,7 +4601,7 @@
    "permissive": true,
    "base": "IFM/K2-Horizon-3.7B",
    "downloads": 111875,
-   "likes": 71,
+   "likes": 72,
    "created": "2026-09-03T12:50:48.000Z",
    "modified": "2026-11-22T01:06:05.000Z",
    "vision": false,
@@ -5464,7 +5464,7 @@
    "permissive": false,
    "base": "LiquidAI/d1-2B",
    "downloads": 40546,
-   "likes": 68,
+   "likes": 69,
    "created": "2026-10-27T19:03:14.000Z",
    "modified": "2026-12-17T10:49:35.000Z",
    "vision": true,
@@ -5498,53 +5498,6 @@
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61b8e2ba285851687028d395/EsTgVtnM2IqVRKgPdfqcB.png"
-  },
-  {
-   "id": "unsloth/flux-3-image-klein-pup-GGUF",
-   "author": "unsloth",
-   "name": "flux-3-image-klein-pup",
-   "params": 8953803264,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "black-forest-labs/flux-3-image-klein-pup",
-   "downloads": 39723,
-   "likes": 6,
-   "created": "2026-10-17T21:18:10.000Z",
-   "modified": "2026-11-11T04:53:19.000Z",
-   "vision": true,
-   "langs": 1,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "flux-3-image-klein-pup-Q4_K_M.gguf",
-    "size": 5629109248
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 5629109248
-    },
-    {
-     "q": "UD-Q4_K_XL",
-     "size": 5966095360
-    },
-    {
-     "q": "Q6_K",
-     "size": 7359259648
-    },
-    {
-     "q": "Q8_0",
-     "size": 9527501824
-    },
-    {
-     "q": "BF16",
-     "size": 17920697344
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/E4lkPz1TZNLzIFr_dR273.png"
   },
   {
    "id": "KRAFTON/Raon-1-nano-gguf",
@@ -6491,7 +6444,7 @@
    "permissive": true,
    "base": "Nanbeige/Nanbeige4.3-3B-Dflash2",
    "downloads": 9485,
-   "likes": 15,
+   "likes": 16,
    "created": "2026-12-09T14:01:03.000Z",
    "modified": "2026-12-10T02:09:58.000Z",
    "vision": false,
@@ -8006,7 +7959,7 @@
    "permissive": true,
    "base": null,
    "downloads": 4716,
-   "likes": 42,
+   "likes": 44,
    "created": "2026-12-05T18:41:01.000Z",
    "modified": "2026-12-12T14:43:41.000Z",
    "vision": false,
@@ -8776,32 +8729,147 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/689629378bb91239635a60ab/PaMdeM835YAVzAN0rUciz.png"
   },
   {
+   "id": "bartowski/Navaneeth123456789_NavCoder-4B-GGUF",
+   "author": "bartowski",
+   "name": "Navaneeth123456789_NavCoder-4B",
+   "params": 4022468096,
+   "arch": "qwen3",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "Navaneeth123456789/NavCoder-4B",
+   "downloads": 0,
+   "likes": 0,
+   "created": "2026-12-17T17:53:20.000Z",
+   "modified": "2026-12-17T18:00:19.000Z",
+   "vision": false,
+   "langs": 1,
+   "code": true,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Navaneeth123456789_NavCoder-4B-Q4_K_M.gguf",
+    "size": 2594498464
+   },
+   "quants": [
+    {
+     "q": "IQ2_M",
+     "size": 1493355424
+    },
+    {
+     "q": "Q2_K",
+     "size": 1587509664
+    },
+    {
+     "q": "IQ3_XXS",
+     "size": 1749383584
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 1832870304
+    },
+    {
+     "q": "IQ3_XS",
+     "size": 1844400544
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 1976568224
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 2079674784
+    },
+    {
+     "q": "IQ3_M",
+     "size": 2159444384
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 2333450144
+    },
+    {
+     "q": "Q4_0",
+     "size": 2424432544
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 2444963744
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 2590136224
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 2594498464
+    },
+    {
+     "q": "Q4_1",
+     "size": 2633492384
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 2801428384
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 2907781024
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 3110492064
+    },
+    {
+     "q": "Q6_K_S",
+     "size": 3375462304
+    },
+    {
+     "q": "Q6_K",
+     "size": 3524659104
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 3689410464
+    },
+    {
+     "q": "Q8_0",
+     "size": 4280404384
+    },
+    {
+     "q": "BF16",
+     "size": 8051284128
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+  },
+  {
    "id": "AlicanKiraz0/HaloMG-E4B-GGUF-Q8_0",
    "author": "AlicanKiraz0",
    "name": "HaloMG-E4B-GGUF-Q8_0",
-   "params": 7518069290,
+   "params": 7463013674,
    "arch": "gemma4",
    "ctx": 65536,
    "license": "openmdw-1.1",
    "licenseLink": null,
    "permissive": false,
-   "base": "AlicanKiraz0/NVIDIA-Nemotron-3.5-Bolt-E4B-CyberSec-16K-BF16",
+   "base": "AlicanKiraz0/NVIDIA-Nemotron-3.5-Bolt-E4B-CyberSec-16K-BF16-Abliterated",
    "downloads": 0,
-   "likes": 3,
+   "likes": 8,
    "created": "2026-12-01T15:06:02.000Z",
-   "modified": "2026-12-17T13:13:14.000Z",
+   "modified": "2026-12-17T17:29:19.000Z",
    "vision": true,
    "langs": 2,
    "code": false,
    "rec": {
     "q": "Q8_0",
     "file": "NVIDIA-Nemotron-3.5-Bolt-E4B-CyberSec-16K-Q8_0.gguf",
-    "size": 8005439744
+    "size": 7946924256
    },
    "quants": [
     {
      "q": "Q8_0",
-     "size": 8005439744
+     "size": 7946924256
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/672efc1e742ea2c59e45d630/UXEq8kvfjx4GlamAY4ho0.jpeg"

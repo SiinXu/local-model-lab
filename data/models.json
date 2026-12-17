@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:52:22.467Z",
+ "generated": "2026-12-17T00:53:32.388Z",
  "source": "https://huggingface.co/api/models",
  "count": 125,
  "models": [
@@ -15,7 +15,7 @@
    "permissive": true,
    "base": null,
    "downloads": 5073892,
-   "likes": 3489,
+   "likes": 3490,
    "created": "2026-08-19T00:02:44.000Z",
    "modified": "2026-08-24T02:45:24.000Z",
    "vision": true,
@@ -62,7 +62,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-9B",
    "downloads": 3287493,
-   "likes": 1195,
+   "likes": 1196,
    "created": "2026-02-28T14:04:29.000Z",
    "modified": "2026-03-02T14:08:36.000Z",
    "vision": true,
@@ -322,7 +322,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-2B",
    "downloads": 2635155,
-   "likes": 71,
+   "likes": 72,
    "created": "2026-09-23T05:51:42.000Z",
    "modified": "2026-11-04T22:31:37.000Z",
    "vision": true,
@@ -849,7 +849,7 @@
    "permissive": true,
    "base": "XHToken/Spark-X2.6-4B",
    "downloads": 1085354,
-   "likes": 342,
+   "likes": 341,
    "created": "2026-10-19T09:49:37.000Z",
    "modified": "2026-12-15T03:33:20.000Z",
    "vision": false,
@@ -884,7 +884,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3-8B",
    "downloads": 1016609,
-   "likes": 443,
+   "likes": 445,
    "created": "2025-05-03T06:33:59.000Z",
    "modified": "2025-05-21T06:31:50.000Z",
    "vision": false,
@@ -1574,7 +1574,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-Coder-7B-Instruct",
    "downloads": 550759,
-   "likes": 699,
+   "likes": 700,
    "created": "2024-09-18T11:40:39.000Z",
    "modified": "2024-11-12T07:59:32.000Z",
    "vision": false,
@@ -1959,7 +1959,7 @@
    "permissive": false,
    "base": "LiquidAI/LFM3-1.7B",
    "downloads": 417096,
-   "likes": 382,
+   "likes": 385,
    "created": "2026-10-24T00:46:40.000Z",
    "modified": "2026-11-03T14:48:57.000Z",
    "vision": false,
@@ -3991,7 +3991,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
    "downloads": 184815,
-   "likes": 192,
+   "likes": 193,
    "created": "2024-09-18T13:58:16.000Z",
    "modified": "2024-11-12T02:56:34.000Z",
    "vision": false,
@@ -4176,7 +4176,7 @@
    "permissive": true,
    "base": "Nanbeige/Nanbeige4.3-3B",
    "downloads": 172768,
-   "likes": 384,
+   "likes": 417,
    "created": "2026-12-08T01:37:23.000Z",
    "modified": "2026-12-09T08:27:21.000Z",
    "vision": false,
@@ -4219,7 +4219,7 @@
    "permissive": false,
    "base": "LiquidAI/LFM2.5-8B-A1B",
    "downloads": 170111,
-   "likes": 346,
+   "likes": 347,
    "created": "2026-05-24T22:16:45.000Z",
    "modified": "2026-08-24T19:41:51.000Z",
    "vision": false,
@@ -5326,7 +5326,7 @@
    "permissive": false,
    "base": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
    "downloads": 56960,
-   "likes": 122,
+   "likes": 123,
    "created": "2026-11-18T20:44:14.000Z",
    "modified": "2026-12-04T21:38:43.000Z",
    "vision": false,
@@ -5985,6 +5985,37 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/64b93e6bd6c468ac7536607e/GWUPyHVq1qIm46MASrmBx.png"
   },
   {
+   "id": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-GGUF",
+   "author": "nvidia",
+   "name": "NVIDIA-Nemotron-Labs-Dory1.0-4B",
+   "params": 3975229440,
+   "arch": "dory",
+   "ctx": 262144,
+   "license": "openmdw-1.1",
+   "licenseLink": "https://openmdw.ai/license/1-1/",
+   "permissive": false,
+   "base": null,
+   "downloads": 12712,
+   "likes": 121,
+   "created": "2026-10-16T16:25:01.000Z",
+   "modified": "2026-10-26T17:39:55.000Z",
+   "vision": false,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q5_K_M",
+    "file": "NVIDIA-Nemotron-Labs-Dory1.0-4B-Q5_K_M.gguf",
+    "size": 3673288864
+   },
+   "quants": [
+    {
+     "q": "Q5_K_M",
+     "size": 3673288864
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65df9200dc3292a8983e5017/Vs5FPVCH-VZBipV3qKTuy.png"
+  },
+  {
    "id": "ibm-granite/granite-vision-5.0-4b-GGUF",
    "author": "ibm-granite",
    "name": "granite-vision-5.0-4b",
@@ -6130,7 +6161,7 @@
    "permissive": true,
    "base": "allenai/molmoweb2_9B",
    "downloads": 11063,
-   "likes": 0,
+   "likes": 1,
    "created": "2026-12-03T01:55:56.000Z",
    "modified": "2026-12-03T02:07:57.000Z",
    "vision": true,
@@ -6245,7 +6276,7 @@
    "permissive": true,
    "base": "allenai/molmoweb2_4B",
    "downloads": 10806,
-   "likes": 2,
+   "likes": 3,
    "created": "2026-12-03T02:07:15.000Z",
    "modified": "2026-12-03T02:14:11.000Z",
    "vision": true,
@@ -8643,45 +8674,6 @@
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/689629378bb91239635a60ab/PaMdeM835YAVzAN0rUciz.png"
-  },
-  {
-   "id": "nkthebass/tinybrainbot-360m-a75m-v6-think",
-   "author": "nkthebass",
-   "name": "tinybrainbot-360m-a75m-v6-think",
-   "params": 383429376,
-   "arch": "llama",
-   "ctx": 2048,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": null,
-   "downloads": 809,
-   "likes": 3,
-   "created": "2026-12-09T17:57:51.000Z",
-   "modified": "2026-12-11T22:57:08.000Z",
-   "vision": false,
-   "langs": 1,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "tinybrainbot-360m-a75m-v6-think-Q4_K_M.gguf",
-    "size": 238510816
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 238510816
-    },
-    {
-     "q": "Q8_0",
-     "size": 408867040
-    },
-    {
-     "q": "F16",
-     "size": 768106720
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6a0235c52f181f460ba21aa7/efIWJ-nT4XrpAijZxGfzV.jpeg"
   },
   {
    "id": "bartowski/molmoweb2_2B-GGUF",

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T17:39:54.652Z",
+ "generated": "2026-12-18T21:51:39.963Z",
  "source": "https://huggingface.co/api/models",
- "count": 125,
+ "count": 124,
  "models": [
   {
    "id": "ornith-ai/Ornith-1.5-9B-GGUF",
@@ -15,7 +15,7 @@
    "permissive": true,
    "base": null,
    "downloads": 5140064,
-   "likes": 3495,
+   "likes": 3496,
    "created": "2026-08-19T00:02:44.000Z",
    "modified": "2026-08-24T02:45:24.000Z",
    "vision": true,
@@ -396,7 +396,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-4B",
    "downloads": 1957580,
-   "likes": 660,
+   "likes": 661,
    "created": "2026-03-02T05:46:32.000Z",
    "modified": "2026-03-02T14:08:17.000Z",
    "vision": true,
@@ -656,7 +656,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3-4B",
    "downloads": 1234559,
-   "likes": 243,
+   "likes": 244,
    "created": "2025-05-05T08:48:20.000Z",
    "modified": "2025-05-21T06:32:23.000Z",
    "vision": false,
@@ -3198,7 +3198,7 @@
    "permissive": true,
    "base": "Nanbeige/Nanbeige4.3-3B",
    "downloads": 216768,
-   "likes": 457,
+   "likes": 465,
    "created": "2026-12-08T01:37:23.000Z",
    "modified": "2026-12-09T08:27:21.000Z",
    "vision": false,
@@ -5515,7 +5515,7 @@
    "permissive": false,
    "base": "LiquidAI/d1-2B",
    "downloads": 38407,
-   "likes": 71,
+   "likes": 70,
    "created": "2026-10-27T19:03:14.000Z",
    "modified": "2026-12-17T10:49:35.000Z",
    "vision": true,
@@ -6634,53 +6634,6 @@
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/63148d3b996c52bf0142cdbe/HXyNkyB0_nHI5WDNdiKHZ.png"
-  },
-  {
-   "id": "merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF",
-   "author": "merterbak",
-   "name": "Kivilcim-Bilge-9B-Instruct-TR",
-   "params": 9031693312,
-   "arch": "qwen3",
-   "ctx": 40960,
-   "license": "bilge-community-1.0",
-   "licenseLink": "https://huggingface.co/merterbak/Kivilcim-Bilge-9B-Instruct-TR-GGUF/blob/main/LICENSE",
-   "permissive": false,
-   "base": "merterbak/Kivilcim-Bilge-9B-Instruct-TR",
-   "downloads": 8228,
-   "likes": 4,
-   "created": "2026-12-11T17:48:57.000Z",
-   "modified": "2026-12-18T15:22:30.000Z",
-   "vision": false,
-   "langs": 1,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Kivilcim-Bilge-9B-Instruct-TR-Q4_K_M.gguf",
-    "size": 5531038912
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 5531038912
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 6444676288
-    },
-    {
-     "q": "Q6_K",
-     "size": 7415416000
-    },
-    {
-     "q": "Q8_0",
-     "size": 9602704576
-    },
-    {
-     "q": "BF16",
-     "size": 18069628096
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6567aec66c1ae87d4ec42272/yDS5ldhjRCXxwWhdkYH7i.jpeg"
   },
   {
    "id": "bartowski/Sico-GUI-9B-GGUF",
@@ -8167,7 +8120,7 @@
    "permissive": true,
    "base": "HuggingFaceSwarms/SmolSwarm-9B",
    "downloads": 3670,
-   "likes": 11,
+   "likes": 14,
    "created": "2026-12-15T11:41:36.000Z",
    "modified": "2026-12-17T16:01:30.000Z",
    "vision": true,
@@ -8653,7 +8606,7 @@
    "permissive": true,
    "base": "WarCollarIndustries/Nanbeige4.3-3B-Chiseled",
    "downloads": 119,
-   "likes": 1,
+   "likes": 2,
    "created": "2026-12-18T03:23:42.000Z",
    "modified": "2026-12-18T03:30:17.000Z",
    "vision": false,

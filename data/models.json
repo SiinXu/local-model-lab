@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T01:11:29.117Z",
+ "generated": "2026-12-19T07:45:32.054Z",
  "source": "https://huggingface.co/api/models",
- "count": 123,
+ "count": 122,
  "models": [
   {
    "id": "ornith-ai/Ornith-1.5-9B-GGUF",
@@ -125,7 +125,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-9B",
    "downloads": 3487165,
-   "likes": 1208,
+   "likes": 1212,
    "created": "2026-02-28T14:04:29.000Z",
    "modified": "2026-03-02T14:08:36.000Z",
    "vision": true,
@@ -849,7 +849,7 @@
    "permissive": true,
    "base": "XHToken/Spark-X2.6-4B",
    "downloads": 1103284,
-   "likes": 344,
+   "likes": 345,
    "created": "2026-10-19T09:49:37.000Z",
    "modified": "2026-12-17T03:17:52.000Z",
    "vision": false,
@@ -1838,7 +1838,7 @@
    "permissive": true,
    "base": "microsoft/Phi-4-mini-instruct",
    "downloads": 442651,
-   "likes": 177,
+   "likes": 178,
    "created": "2025-02-28T22:22:06.000Z",
    "modified": "2025-03-03T00:53:59.000Z",
    "vision": false,
@@ -3029,7 +3029,7 @@
    "permissive": false,
    "base": "LiquidAI/LFM2.5-350M",
    "downloads": 246018,
-   "likes": 122,
+   "likes": 123,
    "created": "2026-03-25T02:45:48.000Z",
    "modified": "2026-09-22T20:41:28.000Z",
    "vision": false,
@@ -3735,7 +3735,7 @@
    "permissive": true,
    "base": "prism-ml/Ternary-Bonsai-8B-unpacked",
    "downloads": 194079,
-   "likes": 181,
+   "likes": 182,
    "created": "2026-04-18T04:58:23.000Z",
    "modified": "2026-06-10T22:41:30.000Z",
    "vision": false,
@@ -3900,7 +3900,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
    "downloads": 189319,
-   "likes": 196,
+   "likes": 197,
    "created": "2024-09-18T13:58:16.000Z",
    "modified": "2024-11-12T02:56:34.000Z",
    "vision": false,
@@ -5549,53 +5549,6 @@
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61b8e2ba285851687028d395/EsTgVtnM2IqVRKgPdfqcB.png"
-  },
-  {
-   "id": "KRAFTON/Raon-1-nano-gguf",
-   "author": "KRAFTON",
-   "name": "Raon-1-nano",
-   "params": 3130811440,
-   "arch": "raon1nano",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "KRAFTON/Raon-1-nano",
-   "downloads": 36901,
-   "likes": 70,
-   "created": "2026-11-10T10:12:14.000Z",
-   "modified": "2026-11-27T12:16:20.000Z",
-   "vision": false,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "raon-1-nano-Q4_K_M.gguf",
-    "size": 2082677632
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 2082677632
-    },
-    {
-     "q": "Q6_K",
-     "size": 2646016384
-    },
-    {
-     "q": "Q6_K_MTP",
-     "size": 2709272960
-    },
-    {
-     "q": "Q8_0",
-     "size": 3391016320
-    },
-    {
-     "q": "F16",
-     "size": 6274887040
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6135bc9fa35cb05987acc322/lo1F9RqWgGUSz9n_3CItO.png"
   },
   {
    "id": "XHToken/Spark-X2.6-1.7B-GGUF",
@@ -7419,7 +7372,7 @@
    "permissive": true,
    "base": null,
    "downloads": 5185,
-   "likes": 45,
+   "likes": 46,
    "created": "2026-12-05T18:41:01.000Z",
    "modified": "2026-12-12T14:43:41.000Z",
    "vision": false,
@@ -8005,7 +7958,7 @@
    "permissive": true,
    "base": "HuggingFaceSwarms/SmolSwarm-9B",
    "downloads": 3670,
-   "likes": 17,
+   "likes": 18,
    "created": "2026-12-15T11:41:36.000Z",
    "modified": "2026-12-17T16:01:30.000Z",
    "vision": true,

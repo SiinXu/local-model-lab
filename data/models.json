@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T14:01:32.849Z",
+ "generated": "2026-12-19T18:16:42.722Z",
  "source": "https://huggingface.co/api/models",
- "count": 121,
+ "count": 120,
  "models": [
   {
    "id": "ornith-ai/Ornith-1.5-9B-GGUF",
@@ -597,7 +597,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-1.5B-Instruct",
    "downloads": 1299105,
-   "likes": 234,
+   "likes": 235,
    "created": "2024-09-17T13:57:52.000Z",
    "modified": "2024-09-20T06:31:38.000Z",
    "vision": false,
@@ -849,7 +849,7 @@
    "permissive": true,
    "base": "XHToken/Spark-X2.6-4B",
    "downloads": 1101163,
-   "likes": 346,
+   "likes": 348,
    "created": "2026-10-19T09:49:37.000Z",
    "modified": "2026-12-17T03:17:52.000Z",
    "vision": false,
@@ -1574,7 +1574,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-Coder-7B-Instruct",
    "downloads": 558241,
-   "likes": 706,
+   "likes": 707,
    "created": "2024-09-18T11:40:39.000Z",
    "modified": "2024-11-12T07:59:32.000Z",
    "vision": false,
@@ -3198,7 +3198,7 @@
    "permissive": true,
    "base": "Nanbeige/Nanbeige4.3-3B",
    "downloads": 230833,
-   "likes": 486,
+   "likes": 488,
    "created": "2026-12-08T01:37:23.000Z",
    "modified": "2026-12-09T08:27:21.000Z",
    "vision": false,
@@ -4196,7 +4196,7 @@
    "permissive": false,
    "base": "LiquidAI/LFM2.5-8B-A1B",
    "downloads": 171538,
-   "likes": 349,
+   "likes": 350,
    "created": "2026-05-24T22:16:45.000Z",
    "modified": "2026-08-24T19:41:51.000Z",
    "vision": false,
@@ -6442,93 +6442,6 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/63148d3b996c52bf0142cdbe/HXyNkyB0_nHI5WDNdiKHZ.png"
   },
   {
-   "id": "ibm-granite/granite-speech-5.0-2b-GGUF",
-   "author": "ibm-granite",
-   "name": "granite-speech-5.0-2b",
-   "params": 1837275136,
-   "arch": "granite",
-   "ctx": 16384,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "ibm-granite/granite-speech-5.0-2b",
-   "downloads": 8619,
-   "likes": 6,
-   "created": "2026-10-14T21:06:49.000Z",
-   "modified": "2026-11-19T22:11:06.000Z",
-   "vision": true,
-   "langs": 0,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "granite-speech-5.0-2b-Q4_K_M.gguf",
-    "size": 1139247360
-   },
-   "quants": [
-    {
-     "q": "Q2_K",
-     "size": 769132320
-    },
-    {
-     "q": "Q3_K_S",
-     "size": 873891840
-    },
-    {
-     "q": "Q3_K_M",
-     "size": 948668416
-    },
-    {
-     "q": "Q3_K_L",
-     "size": 1014466560
-    },
-    {
-     "q": "Q4_0",
-     "size": 1090586880
-    },
-    {
-     "q": "Q4_K_S",
-     "size": 1096354048
-    },
-    {
-     "q": "Q4_K_M",
-     "size": 1139247360
-    },
-    {
-     "q": "Q4_1",
-     "size": 1192561024
-    },
-    {
-     "q": "Q5_0",
-     "size": 1294535168
-    },
-    {
-     "q": "Q5_K_S",
-     "size": 1294535168
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 1319602688
-    },
-    {
-     "q": "Q5_1",
-     "size": 1396509312
-    },
-    {
-     "q": "Q6_K",
-     "size": 1511230240
-    },
-    {
-     "q": "Q8_0",
-     "size": 1956155104
-    },
-    {
-     "q": "BF16",
-     "size": 3678445024
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/639bcaa2445b133a4e942436/CEW-OjXkRkDNmTxSu8Egh.png"
-  },
-  {
    "id": "bartowski/Sico-GUI-9B-GGUF",
    "author": "bartowski",
    "name": "Sico-GUI-9B",
@@ -8623,7 +8536,7 @@
    "permissive": false,
    "base": "AlicanKiraz0/NVIDIA-Nemotron-3.5-Bolt-E4B-CyberSec-16K-BF16-Abliterated",
    "downloads": 105,
-   "likes": 15,
+   "likes": 17,
    "created": "2026-12-01T15:06:02.000Z",
    "modified": "2026-12-17T17:29:19.000Z",
    "vision": true,

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20T18:15:31.111Z",
+ "generated": "2026-12-20T22:16:20.549Z",
  "source": "https://huggingface.co/api/models",
- "count": 120,
+ "count": 121,
  "models": [
   {
    "id": "ornith-ai/Ornith-1.5-9B-GGUF",
@@ -125,7 +125,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-9B",
    "downloads": 3743637,
-   "likes": 1216,
+   "likes": 1218,
    "created": "2026-02-28T14:04:29.000Z",
    "modified": "2026-03-02T14:08:36.000Z",
    "vision": true,
@@ -322,7 +322,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-2B",
    "downloads": 2766428,
-   "likes": 75,
+   "likes": 76,
    "created": "2026-09-23T05:51:42.000Z",
    "modified": "2026-11-04T22:31:37.000Z",
    "vision": true,
@@ -849,7 +849,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3-8B",
    "downloads": 1114433,
-   "likes": 447,
+   "likes": 449,
    "created": "2025-05-03T06:33:59.000Z",
    "modified": "2025-05-21T06:31:50.000Z",
    "vision": false,
@@ -1148,7 +1148,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3-VL-4B-Instruct",
    "downloads": 824951,
-   "likes": 91,
+   "likes": 92,
    "created": "2025-10-31T02:50:15.000Z",
    "modified": "2025-11-01T02:28:10.000Z",
    "vision": true,
@@ -1574,7 +1574,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-Coder-7B-Instruct",
    "downloads": 552738,
-   "likes": 710,
+   "likes": 711,
    "created": "2024-09-18T11:40:39.000Z",
    "modified": "2024-11-12T07:59:32.000Z",
    "vision": false,
@@ -1727,7 +1727,7 @@
    "permissive": true,
    "base": "microsoft/Phi-4-mini-instruct",
    "downloads": 486931,
-   "likes": 178,
+   "likes": 179,
    "created": "2025-02-28T22:22:06.000Z",
    "modified": "2025-03-03T00:53:59.000Z",
    "vision": false,
@@ -1927,7 +1927,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-7B-Instruct",
    "downloads": 424283,
-   "likes": 225,
+   "likes": 226,
    "created": "2024-09-17T13:58:24.000Z",
    "modified": "2024-09-20T06:38:28.000Z",
    "vision": false,
@@ -4707,7 +4707,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3-4B-Base",
    "downloads": 88382,
-   "likes": 142,
+   "likes": 143,
    "created": "2025-06-05T08:17:17.000Z",
    "modified": "2025-08-03T14:37:22.000Z",
    "vision": false,
@@ -4864,7 +4864,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3-8B-Base",
    "downloads": 85619,
-   "likes": 154,
+   "likes": 155,
    "created": "2025-06-05T07:59:05.000Z",
    "modified": "2025-07-15T02:30:41.000Z",
    "vision": false,
@@ -5850,7 +5850,7 @@
    "permissive": true,
    "base": "HuggingFaceSwarms/SmolSwarm-9B",
    "downloads": 18077,
-   "likes": 22,
+   "likes": 23,
    "created": "2026-12-15T11:41:36.000Z",
    "modified": "2026-12-17T16:01:30.000Z",
    "vision": true,
@@ -6322,6 +6322,61 @@
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/646f0d118ff94af23bc44aab/GXHCollpMRgvYqUXQ2BQ7.png"
+  },
+  {
+   "id": "DenizDius/Bilge-9B-Talimat-GGUF",
+   "author": "DenizDius",
+   "name": "Bilge-9B-Talimat",
+   "params": 9031693312,
+   "arch": "qwen3",
+   "ctx": 40960,
+   "license": "bilge-community-1.0",
+   "licenseLink": "https://huggingface.co/DenizDius/Bilge-9B-Talimat-GGUF/blob/main/LICENSE",
+   "permissive": false,
+   "base": "DenizDius/Bilge-9B-Talimat",
+   "downloads": 10987,
+   "likes": 3,
+   "created": "2026-12-13T00:34:46.000Z",
+   "modified": "2026-12-19T15:12:58.000Z",
+   "vision": false,
+   "langs": 2,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Bilge-9B-Talimat-Q4_K_M.gguf",
+    "size": 5531041568
+   },
+   "quants": [
+    {
+     "q": "IQ4_XS",
+     "size": 4998872864
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 5270535968
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 5531041568
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 6294273824
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 6444678944
+    },
+    {
+     "q": "Q6_K",
+     "size": 7415418656
+    },
+    {
+     "q": "Q8_0",
+     "size": 9602707232
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/T7EqvnXErDFbRp-SaXZI-.png"
   },
   {
    "id": "ibm-granite/granite-switch-4.1-8b-GGUF",
@@ -7991,49 +8046,6 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
   },
   {
-   "id": "AlperKTS/KTS-Bilge-9B-Reasoning-GGUF",
-   "author": "AlperKTS",
-   "name": "KTS-Bilge-9B-Reasoning",
-   "params": 9031693312,
-   "arch": "qwen3",
-   "ctx": 40960,
-   "license": "bilge-community-1.0",
-   "licenseLink": "https://huggingface.co/AlperKTS/KTS-Bilge-9B-Reasoning-GGUF/blob/main/LICENSE",
-   "permissive": false,
-   "base": "AlperKTS/KTS-Bilge-9B-Reasoning",
-   "downloads": 3659,
-   "likes": 3,
-   "created": "2026-12-13T19:20:23.000Z",
-   "modified": "2026-12-16T11:35:35.000Z",
-   "vision": false,
-   "langs": 2,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "KTS-Bilge-9B-Reasoning-Q4_K_M.gguf",
-    "size": 5531043264
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 5531043264
-    },
-    {
-     "q": "Q5_K_M",
-     "size": 6444680640
-    },
-    {
-     "q": "Q8_0",
-     "size": 9602708928
-    },
-    {
-     "q": "BF16",
-     "size": 18069628544
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6353fd1b6fd9f0793023c4cc/Q3gxq7HDqfHRDZI5G5ulr.png"
-  },
-  {
    "id": "bartowski/Navaneeth123456789_NavCoder-4B-GGUF",
    "author": "bartowski",
    "name": "Navaneeth123456789_NavCoder-4B",
@@ -8374,6 +8386,117 @@
     {
      "q": "BF16",
      "size": 3775708640
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"
+  },
+  {
+   "id": "bartowski/AlperKTS_KTS-Bilge-9B-Reasoning-GGUF",
+   "author": "bartowski",
+   "name": "AlperKTS_KTS-Bilge-9B-Reasoning",
+   "params": 9031693312,
+   "arch": "qwen3",
+   "ctx": 40960,
+   "license": "bilge-community-1.0",
+   "licenseLink": "https://huggingface.co/bartowski/AlperKTS_KTS-Bilge-9B-Reasoning-GGUF/blob/main/LICENSE",
+   "permissive": false,
+   "base": "AlperKTS/KTS-Bilge-9B-Reasoning",
+   "downloads": 2376,
+   "likes": 2,
+   "created": "2026-12-15T07:38:44.000Z",
+   "modified": "2026-12-15T07:54:01.000Z",
+   "vision": false,
+   "langs": 2,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "AlperKTS_KTS-Bilge-9B-Reasoning-Q4_K_M.gguf",
+    "size": 5703272064
+   },
+   "quants": [
+    {
+     "q": "IQ2_M",
+     "size": 3639895680
+    },
+    {
+     "q": "Q2_K",
+     "size": 3720652416
+    },
+    {
+     "q": "IQ3_XXS",
+     "size": 3859113600
+    },
+    {
+     "q": "IQ3_XS",
+     "size": 4107318912
+    },
+    {
+     "q": "Q3_K_S",
+     "size": 4235900544
+    },
+    {
+     "q": "IQ3_M",
+     "size": 4386240128
+    },
+    {
+     "q": "Q3_K_M",
+     "size": 4641044096
+    },
+    {
+     "q": "Q3_K_L",
+     "size": 4900042368
+    },
+    {
+     "q": "IQ4_XS",
+     "size": 5106222720
+    },
+    {
+     "q": "Q4_0",
+     "size": 5331617408
+    },
+    {
+     "q": "Q4_K_S",
+     "size": 5355734656
+    },
+    {
+     "q": "IQ4_NL",
+     "size": 5355865728
+    },
+    {
+     "q": "Q4_K_M",
+     "size": 5703272064
+    },
+    {
+     "q": "Q4_1",
+     "size": 5825660544
+    },
+    {
+     "q": "Q4_K_L",
+     "size": 6141032064
+    },
+    {
+     "q": "Q5_K_S",
+     "size": 6334383744
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 6585058944
+    },
+    {
+     "q": "Q6_K",
+     "size": 7689688704
+    },
+    {
+     "q": "Q6_K_L",
+     "size": 7975384704
+    },
+    {
+     "q": "Q8_0",
+     "size": 9602709120
+    },
+    {
+     "q": "BF16",
+     "size": 18069632352
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg"

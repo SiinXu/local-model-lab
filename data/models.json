@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T22:00:29.281Z",
+ "generated": "2026-12-20T00:48:17.605Z",
  "source": "https://huggingface.co/api/models",
  "count": 120,
  "models": [
@@ -396,7 +396,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-4B",
    "downloads": 2017417,
-   "likes": 662,
+   "likes": 663,
    "created": "2026-03-02T05:46:32.000Z",
    "modified": "2026-03-02T14:08:17.000Z",
    "vision": true,
@@ -1101,7 +1101,7 @@
    "permissive": true,
    "base": "empero-ai/Qwen3.8-4B",
    "downloads": 864275,
-   "likes": 220,
+   "likes": 221,
    "created": "2026-08-15T18:08:45.000Z",
    "modified": "2026-08-16T01:00:50.000Z",
    "vision": false,
@@ -6355,7 +6355,7 @@
    "permissive": true,
    "base": "HuggingFaceSwarms/SmolSwarm-9B",
    "downloads": 11020,
-   "likes": 19,
+   "likes": 20,
    "created": "2026-12-15T11:41:36.000Z",
    "modified": "2026-12-17T16:01:30.000Z",
    "vision": true,

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24T18:39:04.897Z",
+ "generated": "2026-12-24T23:25:51.623Z",
  "source": "https://huggingface.co/api/models",
- "count": 126,
+ "count": 128,
  "models": [
   {
    "id": "ornith-ai/Ornith-1.5-9B-GGUF",
@@ -125,7 +125,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-9B",
    "downloads": 4225382,
-   "likes": 1237,
+   "likes": 1238,
    "created": "2026-02-28T14:04:29.000Z",
    "modified": "2026-03-02T14:08:36.000Z",
    "vision": true,
@@ -279,7 +279,7 @@
    "permissive": true,
    "base": "google/gemma-4-E2B-it-qat-q4_0-unquantized",
    "downloads": 2926972,
-   "likes": 24,
+   "likes": 25,
    "created": "2026-10-12T20:52:18.000Z",
    "modified": "2026-11-16T12:08:35.000Z",
    "vision": true,
@@ -357,7 +357,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-4B",
    "downloads": 2383615,
-   "likes": 682,
+   "likes": 684,
    "created": "2026-03-02T05:46:32.000Z",
    "modified": "2026-03-02T14:08:17.000Z",
    "vision": true,
@@ -1007,7 +1007,7 @@
    "permissive": true,
    "base": "XHToken/Spark-X2.6-4B",
    "downloads": 1112222,
-   "likes": 350,
+   "likes": 351,
    "created": "2026-10-19T09:49:37.000Z",
    "modified": "2026-12-23T10:10:54.000Z",
    "vision": false,
@@ -1672,7 +1672,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-Coder-7B-Instruct",
    "downloads": 587514,
-   "likes": 720,
+   "likes": 722,
    "created": "2024-09-18T11:40:39.000Z",
    "modified": "2024-11-12T07:59:32.000Z",
    "vision": false,
@@ -1786,7 +1786,7 @@
    "permissive": false,
    "base": "LiquidAI/LFM3-1.7B",
    "downloads": 464285,
-   "likes": 395,
+   "likes": 396,
    "created": "2026-10-24T00:46:40.000Z",
    "modified": "2026-11-03T14:48:57.000Z",
    "vision": false,
@@ -2180,7 +2180,7 @@
    "permissive": true,
    "base": "ibm-granite/granite-4.2-3b",
    "downloads": 369094,
-   "likes": 61,
+   "likes": 62,
    "created": "2026-08-12T15:58:45.000Z",
    "modified": "2026-09-02T22:06:48.000Z",
    "vision": false,
@@ -2899,7 +2899,7 @@
    "permissive": true,
    "base": "XHToken/Spark-X2.5-1.7B",
    "downloads": 296713,
-   "likes": 66,
+   "likes": 67,
    "created": "2026-08-28T11:29:35.000Z",
    "modified": "2026-12-23T10:23:16.000Z",
    "vision": false,
@@ -3044,7 +3044,7 @@
    "permissive": true,
    "base": "Nanbeige/Nanbeige4.3-3B",
    "downloads": 283290,
-   "likes": 501,
+   "likes": 502,
    "created": "2026-12-08T01:37:23.000Z",
    "modified": "2026-12-09T08:27:21.000Z",
    "vision": false,
@@ -5069,7 +5069,7 @@
    "permissive": false,
    "base": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
    "downloads": 85163,
-   "likes": 134,
+   "likes": 135,
    "created": "2026-11-18T20:44:14.000Z",
    "modified": "2026-12-04T21:38:43.000Z",
    "vision": false,
@@ -5452,7 +5452,7 @@
    "permissive": true,
    "base": "HuggingFaceSwarms/SmolSwarm-9B",
    "downloads": 45799,
-   "likes": 32,
+   "likes": 33,
    "created": "2026-12-15T11:41:36.000Z",
    "modified": "2026-12-17T16:01:30.000Z",
    "vision": true,
@@ -5684,7 +5684,7 @@
    "permissive": false,
    "base": null,
    "downloads": 26381,
-   "likes": 230,
+   "likes": 263,
    "created": "2026-12-22T16:14:25.000Z",
    "modified": "2026-12-22T17:52:49.000Z",
    "vision": false,
@@ -7040,7 +7040,7 @@
    "downloads": 5998,
    "likes": 47,
    "created": "2026-12-05T18:41:01.000Z",
-   "modified": "2026-12-12T14:43:41.000Z",
+   "modified": "2026-12-24T18:54:17.000Z",
    "vision": false,
    "langs": 1,
    "code": false,
@@ -7739,7 +7739,7 @@
    "permissive": false,
    "base": "LiquidAI/LFM3-VL-2B-DFlash2",
    "downloads": 4131,
-   "likes": 18,
+   "likes": 19,
    "created": "2026-12-15T22:23:33.000Z",
    "modified": "2026-12-21T16:54:01.000Z",
    "vision": false,
@@ -8609,6 +8609,37 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6a8dcb2afa68f9625ebb9f90/DOX9wapBkESEhFTq6F4xw.jpeg"
   },
   {
+   "id": "AlicanKiraz0/AlicanKiraz0-Bilge-9B-Instruct-GGUF-Q8_0",
+   "author": "AlicanKiraz0",
+   "name": "AlicanKiraz0-Bilge-9B-Instruct-GGUF-Q8_0",
+   "params": 9031693312,
+   "arch": "qwen3",
+   "ctx": 40960,
+   "license": "bilge-community-1.0",
+   "licenseLink": "https://huggingface.co/AlicanKiraz0/AlicanKiraz0-Bilge-9B-Instruct-GGUF-Q8_0/blob/main/LICENSE",
+   "permissive": false,
+   "base": "AlicanKiraz0/AlicanKiraz0-Bilge-9B-Instruct-BF16",
+   "downloads": 181,
+   "likes": 3,
+   "created": "2026-12-23T15:41:18.000Z",
+   "modified": "2026-12-23T18:28:55.000Z",
+   "vision": false,
+   "langs": 1,
+   "code": false,
+   "rec": {
+    "q": "Q8_0",
+    "file": "AlicanKiraz0-Bilge-9B-Instruct-GGUF-Q8_0.gguf",
+    "size": 9602704256
+   },
+   "quants": [
+    {
+     "q": "Q8_0",
+     "size": 9602704256
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/672efc1e742ea2c59e45d630/UXEq8kvfjx4GlamAY4ho0.jpeg"
+  },
+  {
    "id": "bartowski/OPENZEKA_OpenZeka-Bilge-9B-V1.0-GGUF",
    "author": "bartowski",
    "name": "OPENZEKA_OpenZeka-Bilge-9B-V1.0",
@@ -8731,7 +8762,7 @@
    "permissive": false,
    "base": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic",
    "downloads": 101,
-   "likes": 32,
+   "likes": 45,
    "created": "2026-12-24T06:37:38.000Z",
    "modified": "2026-12-24T09:47:35.000Z",
    "vision": true,
@@ -8796,6 +8827,37 @@
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6b0f102a0d53e68e66ee502b/T5vofE_4m2CDsjcUZXhL0.png"
+  },
+  {
+   "id": "backbox-labs/BackBox-LLM-1.0-9B-GGUF",
+   "author": "backbox-labs",
+   "name": "BackBox-LLM-1.0-9B",
+   "params": 8953803264,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "cc-by-nd-4.0",
+   "licenseLink": null,
+   "permissive": false,
+   "base": null,
+   "downloads": 1,
+   "likes": 4,
+   "created": "2026-12-23T08:59:59.000Z",
+   "modified": "2026-12-24T13:29:26.000Z",
+   "vision": false,
+   "langs": 6,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "BackBox-LLM-1.0-9B-Q4_K_M.gguf",
+    "size": 5681010496
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 5681010496
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65b614a8d2ae98fd67e883f0/XlSGONyego_W7HjZfGj_1.png"
   }
  ]
 }

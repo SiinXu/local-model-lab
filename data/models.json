@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25T23:52:42.122Z",
+ "generated": "2026-12-26T05:39:46.305Z",
  "source": "https://huggingface.co/api/models",
- "count": 127,
+ "count": 126,
  "models": [
   {
    "id": "ornith-ai/Ornith-1.5-9B-GGUF",
@@ -357,7 +357,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-4B",
    "downloads": 2457681,
-   "likes": 686,
+   "likes": 688,
    "created": "2026-03-02T05:46:32.000Z",
    "modified": "2026-03-02T14:08:17.000Z",
    "vision": true,
@@ -472,7 +472,7 @@
    "permissive": true,
    "base": "google/gemma-4-E4B-it-qat-q4_0-unquantized",
    "downloads": 2295138,
-   "likes": 28,
+   "likes": 27,
    "created": "2026-10-12T13:07:26.000Z",
    "modified": "2026-11-16T12:08:20.000Z",
    "vision": true,
@@ -511,7 +511,7 @@
    "permissive": true,
    "base": null,
    "downloads": 2183457,
-   "likes": 683,
+   "likes": 682,
    "created": "2026-06-25T04:56:13.000Z",
    "modified": "2026-06-25T14:12:12.000Z",
    "vision": false,
@@ -597,7 +597,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3-4B",
    "downloads": 1550687,
-   "likes": 257,
+   "likes": 259,
    "created": "2025-05-05T08:48:20.000Z",
    "modified": "2025-05-21T06:32:23.000Z",
    "vision": false,
@@ -814,7 +814,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3-8B",
    "downloads": 1258434,
-   "likes": 452,
+   "likes": 454,
    "created": "2025-05-03T06:33:59.000Z",
    "modified": "2025-05-21T06:31:50.000Z",
    "vision": false,
@@ -1081,7 +1081,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-0.5B-Instruct",
    "downloads": 989980,
-   "likes": 177,
+   "likes": 178,
    "created": "2024-09-17T13:57:41.000Z",
    "modified": "2024-09-20T06:20:24.000Z",
    "vision": false,
@@ -4883,7 +4883,7 @@
    "permissive": false,
    "base": "nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
    "downloads": 88293,
-   "likes": 89,
+   "likes": 90,
    "created": "2026-03-16T13:59:13.000Z",
    "modified": "2026-03-17T00:16:31.000Z",
    "vision": false,
@@ -5532,7 +5532,7 @@
    "permissive": false,
    "base": null,
    "downloads": 58433,
-   "likes": 326,
+   "likes": 331,
    "created": "2026-12-22T16:14:25.000Z",
    "modified": "2026-12-22T17:52:49.000Z",
    "vision": false,
@@ -5563,7 +5563,7 @@
    "permissive": true,
    "base": "HuggingFaceSwarms/SmolSwarm-9B",
    "downloads": 51951,
-   "likes": 34,
+   "likes": 35,
    "created": "2026-12-15T11:41:36.000Z",
    "modified": "2026-12-17T16:01:30.000Z",
    "vision": true,
@@ -5613,53 +5613,6 @@
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/5f0c746619cb630495b814fd/8g_xfWlrft0TXpllfSxgm.png"
-  },
-  {
-   "id": "unsloth/flux-3-image-klein-pup-GGUF",
-   "author": "unsloth",
-   "name": "flux-3-image-klein-pup",
-   "params": 8953803264,
-   "arch": "qwen35",
-   "ctx": 262144,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "black-forest-labs/flux-3-image-klein-pup",
-   "downloads": 42415,
-   "likes": 6,
-   "created": "2026-10-17T21:18:10.000Z",
-   "modified": "2026-11-11T04:53:19.000Z",
-   "vision": true,
-   "langs": 1,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "flux-3-image-klein-pup-Q4_K_M.gguf",
-    "size": 5629109248
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 5629109248
-    },
-    {
-     "q": "UD-Q4_K_XL",
-     "size": 5966095360
-    },
-    {
-     "q": "Q6_K",
-     "size": 7359259648
-    },
-    {
-     "q": "Q8_0",
-     "size": 9527501824
-    },
-    {
-     "q": "BF16",
-     "size": 17920697344
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/E4lkPz1TZNLzIFr_dR273.png"
   },
   {
    "id": "LiquidAI/d1-2B-GGUF",
@@ -6113,7 +6066,7 @@
    "permissive": false,
    "base": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic",
    "downloads": 16186,
-   "likes": 82,
+   "likes": 90,
    "created": "2026-12-24T06:37:38.000Z",
    "modified": "2026-12-24T09:47:35.000Z",
    "vision": true,
@@ -6748,7 +6701,7 @@
    "permissive": true,
    "base": "Tiiny/OpenFrogNano-4B",
    "downloads": 7369,
-   "likes": 1,
+   "likes": 2,
    "created": "2026-12-05T01:00:49.000Z",
    "modified": "2026-12-05T01:07:49.000Z",
    "vision": true,

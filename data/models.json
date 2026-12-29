@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T18:54:44.516Z",
+ "generated": "2026-12-29T02:19:07.811Z",
  "source": "https://huggingface.co/api/models",
  "count": 125,
  "models": [
@@ -78,7 +78,7 @@
    "permissive": true,
    "base": null,
    "downloads": 5754621,
-   "likes": 3521,
+   "likes": 3522,
    "created": "2026-08-19T00:02:44.000Z",
    "modified": "2026-08-24T02:45:24.000Z",
    "vision": true,
@@ -125,7 +125,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-9B",
    "downloads": 4386851,
-   "likes": 1264,
+   "likes": 1265,
    "created": "2026-02-28T14:04:29.000Z",
    "modified": "2026-03-02T14:08:36.000Z",
    "vision": true,
@@ -240,7 +240,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3-VL-8B-Instruct",
    "downloads": 3206027,
-   "likes": 254,
+   "likes": 255,
    "created": "2025-10-31T02:50:31.000Z",
    "modified": "2025-11-01T03:21:00.000Z",
    "vision": true,
@@ -357,7 +357,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-4B",
    "downloads": 2758507,
-   "likes": 696,
+   "likes": 697,
    "created": "2026-03-02T05:46:32.000Z",
    "modified": "2026-03-02T14:08:17.000Z",
    "vision": true,
@@ -644,7 +644,7 @@
    "permissive": true,
    "base": "google/gemma-4-E2B-it",
    "downloads": 1577049,
-   "likes": 392,
+   "likes": 393,
    "created": "2026-04-01T14:40:57.000Z",
    "modified": "2026-07-17T12:46:32.000Z",
    "vision": true,
@@ -755,7 +755,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-1.5B-Instruct",
    "downloads": 1520757,
-   "likes": 246,
+   "likes": 247,
    "created": "2024-09-17T13:57:52.000Z",
    "modified": "2024-09-20T06:31:38.000Z",
    "vision": false,
@@ -814,7 +814,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3-8B",
    "downloads": 1386302,
-   "likes": 460,
+   "likes": 461,
    "created": "2025-05-03T06:33:59.000Z",
    "modified": "2025-05-21T06:31:50.000Z",
    "vision": false,
@@ -1046,7 +1046,7 @@
    "permissive": true,
    "base": "XHToken/Spark-X2.6-4B",
    "downloads": 1122497,
-   "likes": 353,
+   "likes": 354,
    "created": "2026-10-19T09:49:37.000Z",
    "modified": "2026-12-23T10:10:54.000Z",
    "vision": false,
@@ -1672,7 +1672,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-Coder-7B-Instruct",
    "downloads": 585857,
-   "likes": 728,
+   "likes": 729,
    "created": "2024-09-18T11:40:39.000Z",
    "modified": "2024-11-12T07:59:32.000Z",
    "vision": false,
@@ -1917,7 +1917,7 @@
    "permissive": false,
    "base": "LiquidAI/LFM3-1.7B",
    "downloads": 509382,
-   "likes": 402,
+   "likes": 403,
    "created": "2026-10-24T00:46:40.000Z",
    "modified": "2026-11-03T14:48:57.000Z",
    "vision": false,
@@ -3103,7 +3103,7 @@
    "permissive": true,
    "base": "XHToken/Spark-X2.5-1.7B",
    "downloads": 299401,
-   "likes": 68,
+   "likes": 69,
    "created": "2026-08-28T11:29:35.000Z",
    "modified": "2026-12-23T10:23:16.000Z",
    "vision": false,
@@ -4207,9 +4207,9 @@
    "permissive": false,
    "base": null,
    "downloads": 148800,
-   "likes": 492,
+   "likes": 538,
    "created": "2026-12-22T16:14:25.000Z",
-   "modified": "2026-12-22T17:52:49.000Z",
+   "modified": "2026-12-28T19:37:49.000Z",
    "vision": false,
    "langs": 1,
    "code": false,
@@ -4560,7 +4560,7 @@
    "permissive": false,
    "base": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic",
    "downloads": 113009,
-   "likes": 140,
+   "likes": 169,
    "created": "2026-12-24T06:37:38.000Z",
    "modified": "2026-12-24T09:47:35.000Z",
    "vision": true,
@@ -5650,41 +5650,6 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61b8e2ba285851687028d395/EsTgVtnM2IqVRKgPdfqcB.png"
   },
   {
-   "id": "XHToken/Spark-X2.6-1.7B-GGUF",
-   "author": "XHToken",
-   "name": "Spark-X2.6-1.7B",
-   "params": 1976092672,
-   "arch": "spark2_5",
-   "ctx": 1048576,
-   "license": "apache-2.0",
-   "licenseLink": null,
-   "permissive": true,
-   "base": "XHToken/Spark-X2.6-1.7B",
-   "downloads": 32707,
-   "likes": 74,
-   "created": "2026-10-19T09:50:22.000Z",
-   "modified": "2026-12-14T09:50:03.000Z",
-   "vision": false,
-   "langs": 2,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Spark-X2.6-1.7B-Q4_K_M.gguf",
-    "size": 1768720512
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 1768720512
-    },
-    {
-     "q": "Q8_0",
-     "size": 1820113440
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6a0ee603b6daaf98026065eb/WGs-xWH0c5Se3UQwpGSXY.png"
-  },
-  {
    "id": "openbmb/MiniCPM-OCR-Jev-gguf",
    "author": "openbmb",
    "name": "MiniCPM-OCR-Jev",
@@ -5770,6 +5735,49 @@
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1670387859384-633fe7784b362488336bbfad.png"
+  },
+  {
+   "id": "Jackrong/Qwopus3.5-9B-Coder-Flash-v2-GGUF",
+   "author": "Jackrong",
+   "name": "Qwopus3.5-9B-Coder-Flash-v2",
+   "params": 9197093888,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "Jackrong/Qwopus3.5-9B-Coder-Flash-v2",
+   "downloads": 27906,
+   "likes": 15,
+   "created": "2026-11-23T03:59:17.000Z",
+   "modified": "2026-11-30T16:34:08.000Z",
+   "vision": false,
+   "langs": 6,
+   "code": true,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "Qwopus3.5-9B-Coder-Flash-v2-Q4_K_M.gguf",
+    "size": 5780090496
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 5780090496
+    },
+    {
+     "q": "Q5_K_M",
+     "size": 6642544256
+    },
+    {
+     "q": "Q6_K",
+     "size": 7558901376
+    },
+    {
+     "q": "Q8_0",
+     "size": 9786060416
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/66309bd090589b7c65950665/RcOk7ysh7nEt5YlHHzauj.jpeg"
   },
   {
    "id": "ibm-granite/granite-vision-5.0-4b-GGUF",
@@ -8413,7 +8421,7 @@
    "permissive": false,
    "base": null,
    "downloads": 2693,
-   "likes": 13,
+   "likes": 14,
    "created": "2026-12-23T08:59:59.000Z",
    "modified": "2026-12-24T13:29:26.000Z",
    "vision": false,
@@ -8555,7 +8563,7 @@
    "permissive": false,
    "base": "Mincofficial/Minico-M2.1-1.7B",
    "downloads": 1053,
-   "likes": 8,
+   "likes": 10,
    "created": "2026-12-24T11:51:56.000Z",
    "modified": "2026-12-27T16:00:05.000Z",
    "vision": false,

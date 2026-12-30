@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:44:33.039Z",
+ "generated": "2026-12-30T00:25:08.044Z",
  "source": "https://huggingface.co/api/models",
  "count": 125,
  "models": [
@@ -125,7 +125,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-9B",
    "downloads": 4560752,
-   "likes": 1274,
+   "likes": 1275,
    "created": "2026-02-28T14:04:29.000Z",
    "modified": "2026-03-02T14:08:36.000Z",
    "vision": true,
@@ -357,7 +357,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-4B",
    "downloads": 2852415,
-   "likes": 721,
+   "likes": 723,
    "created": "2026-03-02T05:46:32.000Z",
    "modified": "2026-03-02T14:08:17.000Z",
    "vision": true,
@@ -644,7 +644,7 @@
    "permissive": true,
    "base": "google/gemma-4-E2B-it",
    "downloads": 1603443,
-   "likes": 404,
+   "likes": 405,
    "created": "2026-04-01T14:40:57.000Z",
    "modified": "2026-07-17T12:46:32.000Z",
    "vision": true,
@@ -1304,7 +1304,7 @@
      "size": 8665619744
     }
    ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/69987d75170a75bffd51a19a/halrHWh2hZXJ823MW4VRB.png"
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/69987d75170a75bffd51a19a/LXwn_sg8UYp7zfAtle6dD.png"
   },
   {
    "id": "bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF",
@@ -1480,7 +1480,7 @@
    "permissive": true,
    "base": "empero-ai/Qwen3.8-9B",
    "downloads": 759847,
-   "likes": 376,
+   "likes": 377,
    "created": "2026-08-15T18:08:44.000Z",
    "modified": "2026-08-16T01:00:49.000Z",
    "vision": false,
@@ -1513,7 +1513,7 @@
      "size": 18407320896
     }
    ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/69987d75170a75bffd51a19a/halrHWh2hZXJ823MW4VRB.png"
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/69987d75170a75bffd51a19a/LXwn_sg8UYp7zfAtle6dD.png"
   },
   {
    "id": "empero-ai/Qwen3.8-2B-Distill-GGUF",
@@ -1560,7 +1560,7 @@
      "size": 3897387392
     }
    ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/69987d75170a75bffd51a19a/halrHWh2hZXJ823MW4VRB.png"
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/69987d75170a75bffd51a19a/LXwn_sg8UYp7zfAtle6dD.png"
   },
   {
    "id": "unsloth/Phi-4-mini-instruct-GGUF",
@@ -1672,7 +1672,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-Coder-7B-Instruct",
    "downloads": 594508,
-   "likes": 730,
+   "likes": 731,
    "created": "2024-09-18T11:40:39.000Z",
    "modified": "2024-11-12T07:59:32.000Z",
    "vision": false,
@@ -2598,7 +2598,7 @@
    "permissive": true,
    "base": "Nanbeige/Nanbeige4.3-3B",
    "downloads": 336057,
-   "likes": 507,
+   "likes": 508,
    "created": "2026-12-08T01:37:23.000Z",
    "modified": "2026-12-09T08:27:21.000Z",
    "vision": false,
@@ -3843,7 +3843,7 @@
    "permissive": false,
    "base": null,
    "downloads": 173946,
-   "likes": 586,
+   "likes": 619,
    "created": "2026-12-22T16:14:25.000Z",
    "modified": "2026-12-28T19:37:49.000Z",
    "vision": false,
@@ -4277,7 +4277,7 @@
    "permissive": false,
    "base": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic",
    "downloads": 141760,
-   "likes": 190,
+   "likes": 204,
    "created": "2026-12-24T06:37:38.000Z",
    "modified": "2026-12-24T09:47:35.000Z",
    "vision": true,
@@ -5041,7 +5041,7 @@
    "permissive": false,
    "base": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
    "downloads": 96232,
-   "likes": 138,
+   "likes": 139,
    "created": "2026-11-18T20:44:14.000Z",
    "modified": "2026-12-04T21:38:43.000Z",
    "vision": false,
@@ -5668,7 +5668,7 @@
    "permissive": false,
    "base": "LiquidAI/LFM3-1.7B-DFlash2",
    "downloads": 29180,
-   "likes": 31,
+   "likes": 32,
    "created": "2026-12-15T22:23:24.000Z",
    "modified": "2026-12-21T16:52:26.000Z",
    "vision": false,
@@ -5711,7 +5711,7 @@
    "permissive": true,
    "base": "Jackrong/Qwopus3.5-9B-Coder-Flash-v2",
    "downloads": 28109,
-   "likes": 15,
+   "likes": 16,
    "created": "2026-11-23T03:59:17.000Z",
    "modified": "2026-11-30T16:34:08.000Z",
    "vision": false,
@@ -5888,7 +5888,7 @@
    "permissive": false,
    "base": "Mincofficial/Minico-M2-1.7B",
    "downloads": 26308,
-   "likes": 32,
+   "likes": 33,
    "created": "2026-12-12T23:24:13.000Z",
    "modified": "2026-12-13T00:11:45.000Z",
    "vision": false,
@@ -6100,7 +6100,7 @@
    "permissive": true,
    "base": "MentX-MedAI/MentX-MedGround-9B",
    "downloads": 12379,
-   "likes": 4,
+   "likes": 5,
    "created": "2026-12-27T02:47:13.000Z",
    "modified": "2026-12-27T02:59:40.000Z",
    "vision": true,
@@ -8630,7 +8630,7 @@
    "permissive": false,
    "base": "Mincofficial/Minico-M2.1-1.7B",
    "downloads": 1800,
-   "likes": 11,
+   "likes": 12,
    "created": "2026-12-24T11:51:56.000Z",
    "modified": "2026-12-27T16:00:05.000Z",
    "vision": false,

@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T22:39:58.750Z",
+ "generated": "2027-01-02T03:19:29.551Z",
  "source": "https://huggingface.co/api/models",
  "count": 124,
  "models": [
@@ -125,7 +125,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-9B",
    "downloads": 4927731,
-   "likes": 1298,
+   "likes": 1299,
    "created": "2026-02-28T14:04:29.000Z",
    "modified": "2026-03-02T14:08:36.000Z",
    "vision": true,
@@ -240,7 +240,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3-VL-8B-Instruct",
    "downloads": 3180189,
-   "likes": 270,
+   "likes": 271,
    "created": "2025-10-31T02:50:31.000Z",
    "modified": "2025-11-01T03:21:00.000Z",
    "vision": true,
@@ -437,7 +437,7 @@
    "permissive": true,
    "base": "Qwen/Qwen3.5-2B",
    "downloads": 2843345,
-   "likes": 102,
+   "likes": 103,
    "created": "2026-09-23T05:51:42.000Z",
    "modified": "2026-11-04T22:31:37.000Z",
    "vision": true,
@@ -1633,7 +1633,7 @@
    "permissive": true,
    "base": null,
    "downloads": 691440,
-   "likes": 404,
+   "likes": 405,
    "created": "2026-09-05T01:44:34.000Z",
    "modified": "2026-11-11T03:36:23.000Z",
    "vision": false,
@@ -1672,7 +1672,7 @@
    "permissive": false,
    "base": "tencent/Hy4.1-flash",
    "downloads": 649296,
-   "likes": 234,
+   "likes": 262,
    "created": "2026-12-26T22:14:45.000Z",
    "modified": "2026-12-28T21:44:24.000Z",
    "vision": true,
@@ -2099,7 +2099,7 @@
    "permissive": false,
    "base": "LiquidAI/LFM3-1.7B",
    "downloads": 526267,
-   "likes": 414,
+   "likes": 415,
    "created": "2026-10-24T00:46:40.000Z",
    "modified": "2026-11-03T14:48:57.000Z",
    "vision": false,
@@ -2154,7 +2154,7 @@
    "permissive": true,
    "base": "Qwen/Qwen2.5-7B-Instruct",
    "downloads": 464142,
-   "likes": 232,
+   "likes": 233,
    "created": "2024-09-17T13:58:24.000Z",
    "modified": "2024-09-20T06:38:28.000Z",
    "vision": false,
@@ -3217,7 +3217,7 @@
    "permissive": true,
    "base": "HuggingFaceTB/SmolLM2-135M-Instruct",
    "downloads": 287533,
-   "likes": 26,
+   "likes": 27,
    "created": "2024-10-31T19:25:41.000Z",
    "modified": "2024-10-31T19:41:37.000Z",
    "vision": false,
@@ -3524,7 +3524,7 @@
    "permissive": false,
    "base": null,
    "downloads": 243592,
-   "likes": 792,
+   "likes": 811,
    "created": "2026-12-22T16:14:25.000Z",
    "modified": "2026-12-31T06:12:20.000Z",
    "vision": false,
@@ -5716,7 +5716,7 @@
    "permissive": true,
    "base": null,
    "downloads": 39353,
-   "likes": 20,
+   "likes": 21,
    "created": "2026-12-22T07:05:27.000Z",
    "modified": "2026-12-25T05:42:08.000Z",
    "vision": false,
@@ -8433,53 +8433,6 @@
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6a27f989cbc5de730449235d/Xz6fliMHyU-NQHX_ot0cJ.jpeg"
   },
   {
-   "id": "Mincofficial/Minico-M1.1-GGUF",
-   "author": "Mincofficial",
-   "name": "Minico-M1.1",
-   "params": 354483968,
-   "arch": "lfm2",
-   "ctx": 128000,
-   "license": "lfm1.0",
-   "licenseLink": "https://huggingface.co/Mincofficial/Minico-M1.1-GGUF/blob/main/LICENSE",
-   "permissive": false,
-   "base": "Mincofficial/Minico-M1.1",
-   "downloads": 1328,
-   "likes": 4,
-   "created": "2026-12-25T21:41:32.000Z",
-   "modified": "2026-12-25T21:44:46.000Z",
-   "vision": false,
-   "langs": 1,
-   "code": false,
-   "rec": {
-    "q": "Q4_K_M",
-    "file": "Minico-M1.1-Q4_K_M.gguf",
-    "size": 229316128
-   },
-   "quants": [
-    {
-     "q": "Q4_K_M",
-     "size": 229316128
-    },
-    {
-     "q": "Q6_K",
-     "size": 293385760
-    },
-    {
-     "q": "Q8_0",
-     "size": 379221216
-    },
-    {
-     "q": "BF16",
-     "size": 711488736
-    },
-    {
-     "q": "F16",
-     "size": 711488736
-    }
-   ],
-   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/671933b830d3b37f71b70506/ReG3ofHFcBwId9VwEdAKU.png"
-  },
-  {
    "id": "openbmb/MiniCPM-o-5_5-VL-only-DSpark-gguf",
    "author": "openbmb",
    "name": "MiniCPM-o-5_5-VL-only-DSpark",
@@ -8635,6 +8588,37 @@
     }
    ],
    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6b266218aa81bfc37922b6a6/A8fU2Inv_3MpUSp3SN_Kz.png"
+  },
+  {
+   "id": "OpenLatentLab/LATENT-Chat",
+   "author": "OpenLatentLab",
+   "name": "LATENT-Chat",
+   "params": 1881825088,
+   "arch": "qwen35",
+   "ctx": 262144,
+   "license": "apache-2.0",
+   "licenseLink": null,
+   "permissive": true,
+   "base": "mradermacher/Qwen3.8-2B-Heretic-Max-GGUF",
+   "downloads": 100,
+   "likes": 103,
+   "created": "2026-12-31T03:31:55.000Z",
+   "modified": "2026-12-31T06:45:53.000Z",
+   "vision": false,
+   "langs": 0,
+   "code": false,
+   "rec": {
+    "q": "Q4_K_M",
+    "file": "LATENT-Chat-Q4_K_M.gguf",
+    "size": 1274397216
+   },
+   "quants": [
+    {
+     "q": "Q4_K_M",
+     "size": 1274397216
+    }
+   ],
+   "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/dkIGq3wRBZlfc0LBDWfp6.png"
   },
   {
    "id": "bartowski/worv-ai_WoRV-0-9B-GGUF",
